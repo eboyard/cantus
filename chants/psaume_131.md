@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 131 — Pour l’amour de David -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_131_Pour_l_amour_de_David.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Souviens-toi, Seigne<u>u</u>r, de David

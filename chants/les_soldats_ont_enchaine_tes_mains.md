@@ -1,4 +1,6 @@
 <!-- titre: Les soldats ont enchaîné tes mains -->
+<!-- auteur: CNPL,Michel Scouarnec -->
+<!-- compositeur: Jo Akepsimas -->
 
 <!-- ordre: C1 R C2 R C3 R C4 R C5 R C6 R C7 R C8 R -->
 

@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 12 — Vas-tu m’oublier ? -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_12_Vas-tu_m_oublier.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Combien de temps, Seigneur, vas-t<u>u</u> m’oublier,

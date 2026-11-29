@@ -1,4 +1,6 @@
 <!-- titre: J'aime ta présence -->
+<!-- auteur: Fabienne Pons -->
+<!-- compositeur: Fabienne Pons -->
 
 <!-- refrain -->
 J'aime ta présence, Jésus.

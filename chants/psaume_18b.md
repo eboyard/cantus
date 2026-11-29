@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 18b — La loi qui clarifie le regard -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_18b_La_loi_qui_clarifie_le_regard.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 La loi du Seigne<u>u</u>r est parfaite,

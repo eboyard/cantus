@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 8 — Qu’il est grand ton nom ! -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_8_Qu_il_est_grand_ton_nom.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 O Seigne<u>u</u>r, notre Dieu,

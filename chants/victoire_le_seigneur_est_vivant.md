@@ -1,4 +1,6 @@
 <!-- titre: Victoire, le Seigneur est vivant -->
+<!-- auteur: À identifier (titre seul insuffisant) -->
+<!-- compositeur: À identifier (titre seul insuffisant) -->
 
 <!-- refrain -->
 Victoire ! Victoire !

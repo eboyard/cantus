@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 13 — Pas un homme de bien ! -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_13_Pas_un_homme_de_bien.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Dans son cœur le fo<u>u</u> déclare :

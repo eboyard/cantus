@@ -1,4 +1,6 @@
 <!-- titre: Toi, notre Dame -->
+<!-- auteur: Claude Rozier -->
+<!-- compositeur: Michel Wackenheim -->
 
 <!-- refrain -->
 Toi, notre Dame, nous te chantons !

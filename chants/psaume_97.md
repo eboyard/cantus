@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 97 — La terre a vu la victoire de Dieu -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_97_La_terre_a_vu_la_victoire_de_Dieu.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Chantez au Seigne<u>u</u>r un chant nouveau,

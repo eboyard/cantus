@@ -1,4 +1,6 @@
 <!-- titre: Psaume 95 — Chantez au Seigneur un chant nouveau -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 
 Chantez au Seigneur un chant nouveau,
 chantez au Seigneur, terre entière,

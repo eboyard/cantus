@@ -1,4 +1,6 @@
 <!-- titre: Chantez, jubilez -->
+<!-- auteur: À identifier (titre seul insuffisant) -->
+<!-- compositeur: À identifier (titre seul insuffisant) -->
 
 <!-- refrain -->
 Jubilez, chantez, familiers du Seigneur,

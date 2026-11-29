@@ -1,4 +1,6 @@
 <!-- titre: Tu es grand Seigneur -->
+<!-- auteur: Communauté de l'Emmanuel ; David Julien -->
+<!-- compositeur: Communauté de l'Emmanuel ; David Julien -->
 
 <!-- refrain -->
 Tu es grand, Seigneur, ô Roi des nations !

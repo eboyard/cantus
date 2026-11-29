@@ -1,4 +1,6 @@
 <!-- titre: Messe de l'Emmanuel - Kyrie -->
+<!-- auteur: AELF ; Liturgie romaine -->
+<!-- compositeur: Communauté de l'Emmanuel ; M. Wittal -->
 
 Seigneur Jésus, envoyé par le Père
 pour guérir et sauver les hommes,

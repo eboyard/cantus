@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 136 — Si je t’oublie, Jérusalem... -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_136_Si_je_t_oublie_Jerusalem.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Au bord des fle<u>u</u>ves de Babylone

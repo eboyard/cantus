@@ -1,4 +1,6 @@
 <!-- titre: Il est vivant, tu l'as vu la première -->
+<!-- auteur: À identifier (titre seul insuffisant) -->
+<!-- compositeur: À identifier (titre seul insuffisant) -->
 
 <!-- couplet: C1 -->
 Il est vivant ! Tu l'as vu la première,

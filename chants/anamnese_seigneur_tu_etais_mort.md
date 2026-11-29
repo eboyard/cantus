@@ -1,4 +1,6 @@
 <!-- titre: Anamnèse (C 32-61) -->
+<!-- auteur: Claude Bernard -->
+<!-- compositeur: Étienne Daniel -->
 
 Seigneur, tu étais mort,
 tu es vivant, ressuscité pour notre vie.

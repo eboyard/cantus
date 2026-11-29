@@ -1,4 +1,6 @@
 <!-- titre: Gloire à Dieu (Patrick Richard) -->
+<!-- auteur: Patrick Richard -->
+<!-- compositeur: Patrick Richard -->
 
 <!-- ordre: R C1 R C2 R C3 R C4 R -->
 

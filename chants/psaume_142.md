@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 142 — Que ton souffle me guide -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_142_Que_ton_souffle_me_guide.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Seigneur, ent<u>e</u>nds ma prière ; †

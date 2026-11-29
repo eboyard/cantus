@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 144 — Tu rassasies avec bonté tout ce qui vit -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_144_Tu_rassasies_avec_bonte_tout_ce_qui_vit.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Je t’exalterai, mon Die<u>u</u>, mon Roi,

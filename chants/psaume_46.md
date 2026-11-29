@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 46 — Dieu s’élève au-dessus de tous -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_46_Dieu_s_eleve_au-dessus_de_tous.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Tous les peuples, batt<u>e</u>z des mains,

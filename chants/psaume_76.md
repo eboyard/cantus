@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 76 — Dieu oublierait-il d’avoir pitié ? -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_76_Dieu_oublierait-il_d_avoir_pitie.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Vers Dieu, je cr<u>i</u>e mon appel !

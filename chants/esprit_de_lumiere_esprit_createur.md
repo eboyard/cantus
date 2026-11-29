@@ -1,4 +1,6 @@
 <!-- titre: Esprit de lumière, Esprit créateur -->
+<!-- auteur: Communauté de l'Emmanuel (B. Pavageau) -->
+<!-- compositeur: Communauté de l'Emmanuel (B. Pavageau) -->
 <!-- ordre: C1 R C2 R P1 C3 -->
 
 <!-- refrain -->

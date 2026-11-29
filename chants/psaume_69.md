@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 69 — Viens vite à mon secours -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_69_Viens_vite_a_mon_secours.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Mon Dieu, vi<u>e</u>ns me délivrer ;

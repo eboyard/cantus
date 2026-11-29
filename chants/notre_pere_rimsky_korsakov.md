@@ -1,4 +1,6 @@
 <!-- titre: Notre Père (Rimsky-Korsakov) -->
+<!-- auteur: Liturgie orthodoxe -->
+<!-- compositeur: Nikolaï Rimski-Korsakov -->
 
 Notre Père qui es aux cieux,
 que ton nom soit sanctifié,

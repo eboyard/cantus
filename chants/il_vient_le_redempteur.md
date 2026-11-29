@@ -1,4 +1,6 @@
 <!-- titre: Il vient, le Rédempteur -->
+<!-- auteur: Communauté de l'Emmanuel -->
+<!-- compositeur: Communauté de l'Emmanuel -->
 
 <!-- refrain -->
 Il vient, le Rédempteur, réjouissez-vous tous les peuples !

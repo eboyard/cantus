@@ -1,4 +1,6 @@
 <!-- titre: Messe avec des familles - Seigneur, prends pitié -->
+<!-- auteur: Patrick Richard -->
+<!-- compositeur: Patrick Richard -->
 
 Ô Seigneur, notre ami, tu appelles au bonheur.
 Ô Seigneur, notre ami, tu connais notre cœur !

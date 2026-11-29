@@ -1,4 +1,6 @@
 <!-- titre:  Je te cherche Dieu -->
+<!-- auteur: Communauté du Chemin Neuf -->
+<!-- compositeur: Communauté du Chemin Neuf -->
 
 Je te cherche, Dieu, tu es mon Dieu,
 Et je t'appelle,

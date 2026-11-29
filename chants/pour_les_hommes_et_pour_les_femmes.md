@@ -1,4 +1,6 @@
 <!-- titre: Pour les hommes et pour les femmes -->
+<!-- auteur: Pierre-Michel Gambarelli -->
+<!-- compositeur: Jean-Pierre Kempf -->
 
 <!-- ordre: R C1 R C2 R C3 R C4 R C5 R C6 R -->
 

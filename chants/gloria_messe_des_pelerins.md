@@ -1,4 +1,6 @@
 <!-- titre: Messe des pèlerins - Gloire à Dieu -->
+<!-- auteur: AELF -->
+<!-- compositeur: Michel Wackenheim -->
 
 <!-- ordre: R C1 R C2 R C3 R -->
 

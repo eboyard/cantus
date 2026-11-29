@@ -1,4 +1,6 @@
 <!-- titre: Alléluia, louez Dieu (Psaume 148) -->
+<!-- auteur: Communauté de l'Emmanuel (E. Baranger) -->
+<!-- compositeur: Communauté de l'Emmanuel (E. Baranger) -->
 
 <!-- refrain -->
 **Alléluia, alléluia, alléluia, alléluia !**

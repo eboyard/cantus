@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 125 — Ramène nos captifs -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_125_Ramene_nos_captifs.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Quand le Seigneur ramena les capt<u>i</u>fs à Sion, &#42;

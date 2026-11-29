@@ -1,4 +1,6 @@
 <!-- titre: Berthier - J'ai vu l'eau vive -->
+<!-- auteur: AELF (Association Épiscopale de Liturgie Francophone),CFC (Commission Francophone Cistércienne) -->
+<!-- compositeur: Jacques Berthier -->
 
 J'ai vu l'eau vive jaillissant du cœur du Christ,
 **alléluia, alléluia !**

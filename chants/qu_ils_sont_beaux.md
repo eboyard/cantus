@@ -1,4 +1,6 @@
 <!-- titre: Qu'ils sont beaux -->
+<!-- auteur: Lucien Deiss -->
+<!-- compositeur: Lucien Deiss -->
 
 Qu'ils sont beaux sur toutes les montagnes
 les pieds de celui qui porte la nouvelle,

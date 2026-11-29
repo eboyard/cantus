@@ -1,4 +1,6 @@
 <!-- titre: Messe de la Visitation - Gloria -->
+<!-- auteur: AELF -->
+<!-- compositeur: Communauté de l'Emmanuel -->
 
 <!-- ordre: R C1 C2 C3 -->
 

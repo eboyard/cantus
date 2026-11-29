@@ -1,4 +1,6 @@
 <!-- titre: Corps de Jésus Christ -->
+<!-- auteur: Claude Bernard ; Christophe Le Seyec -->
+<!-- compositeur: Jean-Jo Roux ; Michel Bonnassies -->
 
 <!-- refrain -->
 Par toi dans notre chair nous vivons du même Esprit ;

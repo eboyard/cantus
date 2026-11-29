@@ -1,4 +1,6 @@
 <!-- titre: Marana Tha -->
+<!-- auteur: Bernard Decaux -->
+<!-- compositeur: Bernard Decaux -->
 
 <!-- refrain -->
 **Marana Tha, Marana Tha,**

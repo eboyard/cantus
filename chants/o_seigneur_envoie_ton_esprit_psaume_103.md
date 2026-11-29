@@ -1,4 +1,6 @@
 <!-- titre: Ô Seigneur, envoie ton Esprit (Psaume 103) -->
+<!-- auteur: AELF -->
+<!-- compositeur: À identifier (version non précisée) -->
 
 <!-- ordre: R C1 R C2 R C3 R C4 R -->
 

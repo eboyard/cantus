@@ -1,5 +1,7 @@
 <!-- type: Communion -->
 <!-- titre: Laissez-vous consumer --> 
+<!-- auteur: Marc Dannaud -->
+<!-- compositeur: Marc Dannaud -->
 
 <!-- refrain -->
 Laissez-vous consumer par le feu de l'amour de mon cœur.

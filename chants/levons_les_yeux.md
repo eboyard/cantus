@@ -1,4 +1,6 @@
 <!-- titre: Levons les yeux -->
+<!-- auteur: Communauté de l'Emmanuel (A. Dumont),Communauté de l'Emmanuel (A. Fleury) ; Joseph Gelineau -->
+<!-- compositeur: Communauté de l'Emmanuel (A. Dumont),Communauté de l'Emmanuel (A. Fleury) ; Joseph Gelineau -->
 
 <!-- refrain -->
 Levons les yeux, voici la vraie Lumière,

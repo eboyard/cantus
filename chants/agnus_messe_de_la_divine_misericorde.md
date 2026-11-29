@@ -1,4 +1,6 @@
 <!-- titre: Messe de la Divine Miséricorde - Agnus -->
+<!-- auteur: AELF -->
+<!-- compositeur: Communauté de l'Emmanuel (L.-E. de Labarthe) -->
 
 <!-- ordre: C1 C1 C2 -->
 

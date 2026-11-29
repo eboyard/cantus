@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 141 — Personne qui pense à moi -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_141_Personne_qui_pense_a_moi.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 À pleine voix, je cr<u>i</u>e vers le Seigneur !

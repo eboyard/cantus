@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 82 — Ils ont fait alliance contre toi -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_82_Ils_ont_fait_alliance_contre_toi.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Dieu, ne garde p<u>a</u>s le silence,

@@ -1,4 +1,6 @@
 <!-- titre: Aube nouvelle -->
+<!-- auteur: Michel Scouarnec -->
+<!-- compositeur: Jo Akepsimas -->
 
 <!-- refrain -->
 Pour sauver son peuple

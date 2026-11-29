@@ -1,4 +1,6 @@
 <!-- titre: Acclamez-le -->
+<!-- auteur: AELF ; Bible de Jérusalem ; Communauté de l'Emmanuel (J.-F. Léost) -->
+<!-- compositeur: Jean Huot ; Joseph Gelineau ; Communauté de l'Emmanuel (J.-F. Léost) -->
 
 <!-- refrain -->
 **Acclamez-le, bénissez-le, serviteurs du Seigneur,**

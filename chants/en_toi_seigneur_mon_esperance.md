@@ -1,4 +1,6 @@
 <!-- titre: En toi, Seigneur, mon espérance -->
+<!-- auteur: Jean Servel ; Jean Servel -->
+<!-- compositeur: Clement Cotterill Scholefield ; Populaire -->
 
 <!-- couplet: C1 -->
 En toi, Seigneur, mon espérance !

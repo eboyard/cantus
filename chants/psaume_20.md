@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 20 — Dresse-toi dans ta force -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_20_Dresse-toi_dans_ta_force.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Seigneur, le roi se réjou<u>i</u>t de ta force ;

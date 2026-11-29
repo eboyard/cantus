@@ -1,4 +1,6 @@
 <!-- titre: À la Victime pascale (Séquence de Pâques) -->
+<!-- auteur: AELF -->
+<!-- compositeur: Philippe Robert -->
 
 <!-- refrain -->
 **Le Christ, notre Pâque est ressuscité !**

@@ -1,4 +1,6 @@
 <!-- titre: Glorious - Notre Père -->
+<!-- auteur: AELF (Association Épiscopale de Liturgie Francophone) -->
+<!-- compositeur: Benjamin Pouzin,Thomas Pouzin -->
 
 Notre Père qui es aux cieux,
 Que Ton nom soit sanctifié.

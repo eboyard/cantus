@@ -1,4 +1,6 @@
 <!-- titre: Comment ne pas te louer -->
+<!-- auteur: Aurélien Bollevis Saniko ; Renouveau Congo ; Dorothée Umurerwa -->
+<!-- compositeur: Aurélien Bollevis Saniko ; Renouveau Congo ; Dorothée Umurerwa -->
 
 <!-- refrain -->
 **Comment ne pas te louer ?**

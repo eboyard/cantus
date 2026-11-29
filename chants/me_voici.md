@@ -1,4 +1,6 @@
 <!-- titre: Me voici -->
+<!-- auteur: Communauté du Chemin Neuf ; Bénédicte Ducatel ; AELF (Association Épiscopale de Liturgie Francophone) ; Vincent Buisset ; Claire Bouchadeill ; AELF (Association Épiscopale de Liturgie Francophone) -->
+<!-- compositeur: Communauté du Chemin Neuf ; Bernadette Mélois ; Patrick Richard ; Vincent Buisset ; Claire Bouchadeill ; John S. Craven -->
 
 <!-- refrain -->
 Me voici, ô mon Dieu,

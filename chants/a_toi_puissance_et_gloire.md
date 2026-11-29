@@ -1,4 +1,6 @@
 <!-- titre: À toi puissance et gloire -->
+<!-- auteur: Communauté de l'Emmanuel (E. Baranger) -->
+<!-- compositeur: Communauté de l'Emmanuel (E. Baranger) -->
 
 <!-- refrain -->
 À toi puissance et gloire,

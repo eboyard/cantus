@@ -1,4 +1,6 @@
 <!-- titre: Un grand champ à moissonner -->
+<!-- auteur: Claude Tassin -->
+<!-- compositeur: Claude Tassin -->
 
 <!-- refrain -->
 Un grand champ à moissonner, une vigne à vendanger,

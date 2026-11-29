@@ -1,4 +1,6 @@
 <!-- titre: Dans la puissance de l'Esprit -->
+<!-- auteur: AELF ; Frère Daniel Bourgeois -->
+<!-- compositeur: Jacques Berthier -->
 
 <!-- refrain -->
 Dans la puissance de l'Esprit,

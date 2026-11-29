@@ -1,4 +1,6 @@
 <!-- titre: Vous tous qui avez été baptisés dans le Christ -->
+<!-- auteur: Frère Daniel Bourgeois,Jean-Philippe Revel -->
+<!-- compositeur: André Gouzes -->
 
 <!-- refrain -->
 Vous tous qui avez été baptisés en Christ,

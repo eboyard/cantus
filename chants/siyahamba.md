@@ -1,4 +1,6 @@
 <!-- titre: Siyahamba -->
+<!-- auteur: Communauté du Chemin Neuf -->
+<!-- compositeur: Communauté du Chemin Neuf -->
 
 Siya hamb' e kukhanyen' kwenkhos',
 Siya hamb' e kukhanyen' kwenkhos'.

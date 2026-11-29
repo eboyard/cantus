@@ -1,4 +1,6 @@
 <!-- titre: Couronnée d'étoiles -->
+<!-- auteur: Communauté de l'Emmanuel (A. Dumont) -->
+<!-- compositeur: Marc Dannaud -->
 
 <!-- refrain -->
 Nous te saluons, ô toi Notre-Dame,

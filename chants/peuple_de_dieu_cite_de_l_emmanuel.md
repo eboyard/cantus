@@ -1,4 +1,6 @@
 <!-- titre: Peuple de Dieu, Cité de l'Emmanuel -->
+<!-- auteur: Robert Lebel -->
+<!-- compositeur: Robert Lebel -->
 
 <!-- refrain -->
 Peuple de Dieu, Cité de l'Emmanuel,

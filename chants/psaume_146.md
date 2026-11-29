@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 146 — Le Seigneur élève les humbles -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_146_Le_Seigneur_eleve_les_humbles.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Alléluia !

@@ -1,4 +1,6 @@
 <!-- titre: Prince humilié -->
+<!-- auteur: Glorious -->
+<!-- compositeur: Glorious -->
 
 <!-- ordre: C1 P1 R -->
 

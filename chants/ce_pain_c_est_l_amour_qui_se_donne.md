@@ -1,4 +1,6 @@
 <!-- titre: Ce pain, c'est l'amour qui se donne -->
+<!-- auteur: Michel Scouarnec -->
+<!-- compositeur: Jo Akepsimas -->
 
 <!-- refrain -->
 Ce pain, c'est l'amour qui se donne,

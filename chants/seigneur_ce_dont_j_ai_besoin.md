@@ -1,4 +1,6 @@
 <!-- titre: Seigneur, ce dont j'ai besoin -->
+<!-- auteur: Ketsia (crédit à confirmer) -->
+<!-- compositeur: Ketsia -->
 
 Seigneur, ce dont j'ai besoin,
 c'est d'un cœur brisé.

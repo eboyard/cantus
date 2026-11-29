@@ -1,4 +1,6 @@
 <!-- titre: My Lord, What a Mornin' -->
+<!-- auteur: Traditionnel (spiritual) -->
+<!-- compositeur: Traditionnel -->
 
 <!-- refrain -->
 My Lord, what a morning,

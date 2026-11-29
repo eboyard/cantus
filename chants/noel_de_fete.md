@@ -1,4 +1,6 @@
 <!-- titre: Noël de fête -->
+<!-- auteur: Jean-Marie Vincent -->
+<!-- compositeur: Compositeur non précisé dans le catalogue -->
 
 <!-- refrain -->
 Offre ton Noël de fête.

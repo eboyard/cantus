@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 38 — L’homme n’est qu’un souffle -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_38_L_homme_n_est_qu_un_souffle.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 J’ai dit : « Je garder<u>a</u>i mon chemin

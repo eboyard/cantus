@@ -1,4 +1,6 @@
 <!-- titre: Messe de la grâce - Sanctus -->
+<!-- auteur: Glorious -->
+<!-- compositeur: Glorious -->
 
 Tu es Saint, Dieu de l'univers,
 Tu es Saint, Dieu de l'univers.

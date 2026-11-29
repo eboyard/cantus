@@ -1,4 +1,6 @@
 <!-- titre: Venez, divin Messie -->
+<!-- auteur: Père Louis Barjon ; Aimon-Marie Roguet ; Didier Rimaud ; Claude Rozier -->
+<!-- compositeur: Eugène Thomas ; Claude Rozier -->
 
 <!-- refrain -->
 Venez, divin Messie,

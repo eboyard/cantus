@@ -1,4 +1,6 @@
 <!-- titre: Sortez, soyez saints -->
+<!-- auteur: Sœur Agathe -->
+<!-- compositeur: Sœur Agathe -->
 
 <!-- ordre: R C1 R C2 R C3 R C4 R -->
 

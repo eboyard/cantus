@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 94 — Aujourd’hui écouterez-vous sa parole ? -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_94_Aujourd_hui_ecouterez-vous_sa_parole.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Venez, crions de j<u>o</u>ie pour le Seigneur,

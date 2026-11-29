@@ -1,4 +1,6 @@
 <!-- titre: Panis angelicus -->
+<!-- auteur: Thomas d'Aquin -->
+<!-- compositeur: César Franck -->
 
 Panis angelicus
 fit panis hominum ;

@@ -1,4 +1,6 @@
 <!-- titre: Litanie des saints (congolaise) -->
+<!-- auteur: Communauté du Chemin Neuf -->
+<!-- compositeur: Communauté du Chemin Neuf -->
 
 **Ô, tous les Saints priez pour nous !**
 **Ô, tous les Saints priez pour nous !**

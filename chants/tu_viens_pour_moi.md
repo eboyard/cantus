@@ -1,4 +1,6 @@
 <!-- titre: Tu viens pour moi -->
+<!-- auteur: Benjamin et Thomas Pouzin -->
+<!-- compositeur: Benjamin et Thomas Pouzin -->
 
 Laisse-moi Te donner tout ce que je suis,
 laisse-moi T'apporter tout ce que je suis.

@@ -1,4 +1,6 @@
 <!-- titre: Célébrez la douceur de son nom -->
+<!-- auteur: Communauté de l'Emmanuel (B. Carraud) -->
+<!-- compositeur: Communauté de l'Emmanuel (B. Carraud) -->
 
 <!-- refrain -->
 Louez le Nom du Seigneur !

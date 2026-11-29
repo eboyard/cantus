@@ -1,4 +1,6 @@
 <!-- titre: Donne-nous, Seigneur -->
+<!-- auteur: Lucien Deiss ; AELF (Association Épiscopale de Liturgie Francophone) ; AELF (Association Épiscopale de Liturgie Francophone) -->
+<!-- compositeur: Lucien Deiss ; Jacques Berthier ; Jean-Jo Roux -->
 
 <!-- refrain -->
 Donne-nous, Seigneur, un cœur nouveau ;

@@ -1,4 +1,6 @@
 <!-- titre: L'Esprit du Seigneur -->
+<!-- auteur: Communauté du Chemin Neuf -->
+<!-- compositeur: Communauté du Chemin Neuf -->
 
 <!-- refrain -->
 L'Esprit du Seigneur est venu en moi,

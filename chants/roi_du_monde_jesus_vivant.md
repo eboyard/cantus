@@ -1,4 +1,6 @@
 <!-- titre: Roi du monde, Jésus vivant -->
+<!-- auteur: Germaine de Lioncourt -->
+<!-- compositeur: René Berthier -->
 
 <!-- ordre: R C1 R -->
 

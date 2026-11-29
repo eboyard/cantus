@@ -1,4 +1,6 @@
 <!-- titre: Agneau de Dieu qui prends nos péchés (D 261) -->
+<!-- auteur: Jean Servel -->
+<!-- compositeur: Pierre Damon -->
 
 <!-- refrain -->
 **Agneau de Dieu qui prends nos péchés.**

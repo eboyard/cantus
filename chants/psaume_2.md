@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 2 — « Tu es mon fils » -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_2_Tu_es_mon_fils.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Pourquoi ce tum<u>u</u>lte des nations,

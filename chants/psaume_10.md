@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 10 — Il garde les yeux ouverts sur le monde -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_10_Il_garde_les_yeux_ouverts_sur_le_monde.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Auprès du Seigne<u>u</u>r j’ai mon refuge. †

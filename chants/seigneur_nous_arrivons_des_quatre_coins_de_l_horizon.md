@@ -1,4 +1,6 @@
 <!-- titre: Seigneur, nous arrivons des quatre coins de l'horizon -->
+<!-- auteur: À identifier (titre seul insuffisant) -->
+<!-- compositeur: À identifier (titre seul insuffisant) -->
 
 <!-- ordre: R C1 R C2 R C3 R P1 -->
 

@@ -1,4 +1,6 @@
 <!-- titre: Messe de St Pierre et St Paul - Alléluia -->
+<!-- auteur: Patrick Richard -->
+<!-- compositeur: Patrick Richard -->
 
 <!-- ordre: R C1 R C2 R -->
 

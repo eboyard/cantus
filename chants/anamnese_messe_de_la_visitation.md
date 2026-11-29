@@ -1,4 +1,6 @@
 <!-- titre: Messe de la Visitation - Anamnèse -->
+<!-- auteur: AELF -->
+<!-- compositeur: Communauté de l'Emmanuel -->
 
 Acclamons le mystère de la foi :
 

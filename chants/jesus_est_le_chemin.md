@@ -1,4 +1,6 @@
 <!-- titre: Jésus est le chemin -->
+<!-- auteur: Gilles Du Boullay ; Sœur Agathe -->
+<!-- compositeur: Gilles Du Boullay ; Sœur Agathe -->
 
 <!-- refrain -->
 Jésus est le chemin

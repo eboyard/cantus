@@ -1,4 +1,6 @@
 <!-- titre: Merveilleux amour -->
+<!-- auteur: Seth Sykes -->
+<!-- compositeur: Seth Sykes -->
 
 <!-- refrain -->
 Merveilleux amour,

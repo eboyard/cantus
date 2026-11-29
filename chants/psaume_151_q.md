@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 151 q — Psaume autographe de David (version de Qumrân) -->
+<!-- auteur: Traduction du texte biblique à préciser -->
+<!-- compositeur: Pas de compositeur identifié -->
 <!-- informations: "https://psautier.org/Psaume_151_q_Psaume_autographe_de_David_version_de_Qumran.html\nPsaume trouvé dans le recueil des psaumes en hébreu de la grotte 11 de Qumrân. D’après la traduction d’André Lelièvre et d’Alphonse Maillot, Les Psaumes, Chants d’amour, Vol. 2 p. 477. Tous droits réservés." -->
 
 Alléluia ! De David fils de Jessé.

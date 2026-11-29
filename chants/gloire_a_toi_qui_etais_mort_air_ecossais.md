@@ -1,4 +1,6 @@
 <!-- titre: Gloire à toi qui étais mort (air écossais) -->
+<!-- auteur: AELF (Association Épiscopale de Liturgie Francophone) -->
+<!-- compositeur: Lucien Deiss -->
 
 **Gloire à toi qui étais mort,**
 **gloire à toi, Jésus !**

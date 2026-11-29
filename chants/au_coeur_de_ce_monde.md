@@ -1,4 +1,6 @@
 <!-- titre: Au cœur de ce monde -->
+<!-- auteur: Didier Rimaud -->
+<!-- compositeur: Jacques Berthier -->
 
 <!-- refrain -->
 Au cœur de ce monde, le souffle de l'Esprit

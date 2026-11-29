@@ -1,4 +1,6 @@
 <!-- titre: Prière universelle - Écoute-nous, Seigneur, exauce nos prières-->
+<!-- auteur: À identifier (titre seul insuffisant) -->
+<!-- compositeur: À identifier (titre seul insuffisant) -->
 
 <!-- refrain -->
 **Écoute-nous, écoute-nous, Seigneur,**

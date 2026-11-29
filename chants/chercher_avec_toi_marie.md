@@ -1,4 +1,6 @@
 <!-- titre: Chercher avec toi, Marie -->
+<!-- auteur: Jean-Claude Gianadda -->
+<!-- compositeur: Jean-Claude Gianadda -->
 
 <!-- refrain -->
 Chercher avec toi dans nos vies

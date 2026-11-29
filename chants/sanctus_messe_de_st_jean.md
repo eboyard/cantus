@@ -1,4 +1,6 @@
 <!-- titre: Messe de St Jean - Sanctus -->
+<!-- auteur: Liturgie romaine -->
+<!-- compositeur: Communauté de l'Emmanuel (M. Hagemann) -->
 
 **Sanctus, Sanctus, Sanctus,**
 **Dominus Deus Sabaoth.**

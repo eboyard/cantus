@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 24 — Dans ton amour, ne m’oublie pas -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_24_Dans_ton_amour_ne_m_oublie_pas.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Vers toi, Seigneur, j’él<u>è</u>ve mon âme, &#42;

@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 83 — Heureux les habitants de ta maison -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_83_Heureux_les_habitants_de_ta_maison.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 De quel amour sont aim<u>é</u>es tes demeures,

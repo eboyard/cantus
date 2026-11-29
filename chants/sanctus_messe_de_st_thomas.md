@@ -1,4 +1,6 @@
 <!-- titre: Messe de St Thomas - Sanctus -->
+<!-- auteur: AELF -->
+<!-- compositeur: Communauté de l'Emmanuel -->
 
 **Saint ! Saint ! Saint, le Seigneur,**
 **Dieu de l'univers !**

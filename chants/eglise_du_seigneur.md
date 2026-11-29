@@ -1,4 +1,6 @@
 <!-- titre: Église du Seigneur -->
+<!-- auteur: Jean-Paul Lécot ; Claude Bernard ; Christophe Sperissen -->
+<!-- compositeur: Prose ancienne ; Jean-Marie Vincent ; Michel Wackenheim -->
 
 <!-- couplet: C2 -->
 Peuple choisi pour être ami de Dieu,

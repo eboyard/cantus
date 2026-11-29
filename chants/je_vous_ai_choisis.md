@@ -1,4 +1,6 @@
 <!-- titre: Je vous ai choisis -->
+<!-- auteur: Communauté de l'Emmanuel (C. Lorenzi) ; Jean-Noël Klinguer -->
+<!-- compositeur: Communauté de l'Emmanuel (C. Lorenzi) ; Jean-Noël Klinguer -->
 
 Je vous ai choisis, je vous ai établis,
 pour que vous alliez et viviez de ma vie.

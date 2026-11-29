@@ -1,4 +1,6 @@
 <!-- titre: Messe Que tes œuvres sont belles - Agneau de Dieu, Agneau vainqueur -->
+<!-- auteur: Didier Rimaud ; CNPL -->
+<!-- compositeur: Jacques Berthier -->
 <!-- ordre: R C1 R C2 R C3 P1 P1 -->
 
 <!-- refrain -->

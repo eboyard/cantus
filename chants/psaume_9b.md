@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 9b — Tu entends le désir des pauvres -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_9b_Tu_entends_le_desir_des_pauvres.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Pourquoi, Seigne<u>u</u>r, es-tu si loin ?

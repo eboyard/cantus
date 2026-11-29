@@ -1,4 +1,6 @@
 <!-- titre: Messe de St Pierre et St Paul - Pour chanter la foi -->
+<!-- auteur: Patrick Richard -->
+<!-- compositeur: Patrick Richard -->
 
 Je crois en Dieu le Père, qui est, qui était et qui vient.
 **Je crois en Dieu le Père, qui est, qui était et qui vient.**

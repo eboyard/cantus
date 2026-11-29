@@ -1,4 +1,6 @@
 <!-- titre: Revenez à moi -->
+<!-- auteur: Jean-Louis Fradon ; Frère Daniel Bourgeois,Jean-Philippe Revel -->
+<!-- compositeur: Barbara Delattre ; André Gouzes -->
 
 <!-- refrain -->
 Revenez à moi

@@ -1,4 +1,6 @@
 <!-- titre: Réjouis-toi, Jérusalem (Avent, Noël, Épiphanie) -->
+<!-- auteur: Claude Bernard -->
+<!-- compositeur: Jacques Berthier -->
 
 <!-- ordre: R C1 R C2 R C3 R C4 R P1 P2 -->
 

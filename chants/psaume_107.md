@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 107 — Ton amour est plus grand que les cieux -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_107_Ton_amour_est_plus_grand_que_les_cieux.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Mon cœur est pr<u>ê</u>t, mon Dieu, †

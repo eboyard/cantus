@@ -1,4 +1,6 @@
 <!-- titre: Dieu tout-puissant -->
+<!-- auteur: Communauté du Chemin Neuf ; R. Couffignal ; Carl Boberg -->
+<!-- compositeur: Communauté du Chemin Neuf ; Claude Goudimel,L. Liebard ; Traditionnel -->
 
 <!-- couplet: C1 -->
 Dieu tout-puissant, quand mon cœur considère

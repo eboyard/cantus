@@ -1,4 +1,6 @@
 <!-- titre: J'ai vu des fleuves d'eau vive (aspersion, Pâques) -->
+<!-- auteur: Communauté de l'Emmanuel (M. Wittal) -->
+<!-- compositeur: Communauté de l'Emmanuel (M. Wittal) -->
 
 J'ai vu des fleuves d'eau vive,
 **Alléluia, alléluia !**

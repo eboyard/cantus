@@ -1,4 +1,6 @@
 <!-- titre: Avec ton Esprit -->
+<!-- auteur: Claude Bernard -->
+<!-- compositeur: Jean-Pascal Hervy -->
 
 <!-- refrain -->
 Avec ton Esprit,

@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 113b — À ton nom, donne la gloire ! -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_113b_A_ton_nom_donne_la_gloire.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Non pas à nous, Seigne<u>u</u>r, non pas à nous, &#42;

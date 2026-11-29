@@ -1,4 +1,6 @@
 <!-- titre: L'admirable échange -->
+<!-- auteur: AELF -->
+<!-- compositeur: Philippe Robert -->
 
 <!-- refrain -->
 Ô quel beau mystère ! Amour merveilleux !

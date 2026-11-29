@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 108 — Ils maudissent, toi, tu bénis -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_108_Ils_maudissent_toi_tu_benis.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Die<u>u</u> de ma louange,

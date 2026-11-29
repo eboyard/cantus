@@ -1,4 +1,6 @@
 <!-- titre: Nous chanterons pour toi, Seigneur -->
+<!-- auteur: Daniel Hameline -->
+<!-- compositeur: Mélodie du XVIIe siècle -->
 
 <!-- couplet: C1 -->
 Nous chanterons pour toi, Seigneur,

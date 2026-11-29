@@ -1,4 +1,6 @@
 <!-- titre: Bethel - Hosanna -->
+<!-- auteur: Jean-Marie Woehl ; Alain Christophe ; Odile de Galard ; Damien Gaumont -->
+<!-- compositeur: Jean-Marie Woehl ; Alain Christophe ; Odile de Galard ; Damien Gaumont -->
 
 **Hosanna ! Hosanna !**
 **Saint, saint le Seigneur !**

@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Cantique AT 2 — Le Seigneur seul l’a conduit -->
+<!-- auteur: AELF (texte biblique) -->
+<!-- compositeur: Pas de compositeur identifié -->
 <!-- informations: "https://psautier.org/Cantique_AT2_Le_Seigneur_seul_l_a_conduit.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des cantiques et les titres. Tous droits réservés." -->
 
 Écoutez, cie<u>u</u>x, je vais parler !

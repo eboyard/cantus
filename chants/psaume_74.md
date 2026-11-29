@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 74 — C’est Dieu qui jugera -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_74_C_est_Dieu_qui_jugera.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 À toi, Die<u>u</u>, nous rendons grâce ; †

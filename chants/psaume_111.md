@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 111 — Heureux qui craint le Seigneur -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_111_Heureux_qui_craint_le_Seigneur.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Alléluia !

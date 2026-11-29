@@ -1,4 +1,6 @@
 <!-- titre: Rendons gloire à notre Dieu -->
+<!-- auteur: Communauté de l'Emmanuel (J.-F. Léost) -->
+<!-- compositeur: Communauté de l'Emmanuel (J.-F. Léost) -->
 
 <!-- ordre: R C1 R C2 R C3 R C4 R C5 R -->
 

@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 151 s — Psaume autographe de David (version de la septante) -->
+<!-- auteur: Traduction du texte biblique à préciser -->
+<!-- compositeur: Pas de compositeur identifié -->
 <!-- informations: "https://psautier.org/Psaume_151_s_Psaume_autographe_de_David_version_de_la_septante.html\nPsaume supplémentaire trouvé dans la bible grecque de la septante LXX. Inspiré des traductions : des moines du monastère de la Théotokos et Saint-Martin, de la Traduction Œcuménique de la Bible (TOB) et du Révérend Père Placide Deseille. Tous droits réservés." -->
 
 J’étais le plus petit d’entre mes frères

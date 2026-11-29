@@ -1,4 +1,6 @@
 <!-- titre: Notre Dieu s'est fait homme -->
+<!-- auteur: Marc Dannaud -->
+<!-- compositeur: Marc Dannaud -->
 
 <!-- couplet: C1 -->
 Notre Dieu s'est fait homme pour que l'homme soit Dieu,

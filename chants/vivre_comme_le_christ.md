@@ -1,4 +1,6 @@
 <!-- titre: Vivre comme le Christ -->
+<!-- auteur: Bienheureux Père Brottier -->
+<!-- compositeur: Frère Jean-Baptiste de la Sainte-Famille -->
 
 <!-- refrain -->
 Vivre comme le Christ, toujours livré à l'amour,

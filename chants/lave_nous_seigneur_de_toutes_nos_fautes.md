@@ -1,4 +1,6 @@
 <!-- titre: Messe des pèlerins - Lave-nous, Seigneur, de toutes nos fautes -->
+<!-- auteur: Benoît Gschwind -->
+<!-- compositeur: Michel Wackenheim -->
 
 Lave-nous, Seigneur, de toutes nos fautes,
 conduis-nous, Seigneur, à la joie !

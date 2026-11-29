@@ -1,4 +1,6 @@
 <!-- titre: Source nouvelle -->
+<!-- auteur: Jean Servel -->
+<!-- compositeur: Jean Liesse -->
 
 <!-- couplet: C1 -->
 Source nouvelle, Vie éternelle,

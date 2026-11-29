@@ -1,4 +1,6 @@
 <!-- titre: Saint Joseph, écoute ma prière -->
+<!-- auteur: Jean-Claude Gianadda -->
+<!-- compositeur: Jean-Claude Gianadda -->
 
 <!-- refrain -->
 Saint-Joseph, écoute ma prière

@@ -1,4 +1,6 @@
 <!-- titre: Messe du Partage - Seigneur, prends pitié -->
+<!-- auteur: Étienne Daniel ; Pascal Daniel -->
+<!-- compositeur: Étienne Daniel ; Pascal Daniel -->
 
 De ton peuple rassemblé par ta parole,
 **Seigneur, prends pitié ! Seigneur, prends pitié !**

@@ -1,4 +1,6 @@
 <!-- titre: Avec toi, nous irons au désert -->
+<!-- auteur: Jean Servel -->
+<!-- compositeur: Joseph Gelineau -->
 
 Seigneur, avec toi nous irons au désert,
 poussés comme toi par l'Esprit.

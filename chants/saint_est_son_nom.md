@@ -1,4 +1,6 @@
 <!-- titre: Saint est son nom  -->
+<!-- auteur: AELF (Association Épiscopale de Liturgie Francophone) ; Jean-Paul Lécot ; Bible de Jérusalem ; AELF (Association Épiscopale de Liturgie Francophone) ; Communauté de l'Emmanuel (B. Laplaize),Communauté de l'Emmanuel (G. Pradère) -->
+<!-- compositeur: Michel Wackenheim ; Monseigneur Joseph Besnier,H Carol,Choral Allemand ; Joseph Gelineau ; Béthel ; Communauté de l'Emmanuel (B. Laplaize),Communauté de l'Emmanuel (G. Pradère) -->
 
 <!-- ordre: R C1 R C2 R C3 R C4 -->
 

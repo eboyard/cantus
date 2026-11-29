@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 49 — Offre à Dieu le sacrifice d’action de grâce -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_49_Offre_a_Dieu_le_sacrifice_d_action_de_grace.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Le Dieu des die<u>u</u>x, le Seigneur,

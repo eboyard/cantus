@@ -1,4 +1,6 @@
 <!-- titre: Jésus le Christ (Taizé) -->
+<!-- auteur: Bible (texte) -->
+<!-- compositeur: Jacques Berthier -->
 
 <!-- refrain -->
 Jésus le Christ, lumière intérieure,

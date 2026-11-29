@@ -1,4 +1,6 @@
 <!-- titre: Tournez les yeux vers le Seigneur -->
+<!-- auteur: Chantal Guerret-Fourneau -->
+<!-- compositeur: Chantal Guerret-Fourneau -->
 
 <!-- refrain -->
 Tournez les yeux vers le Seigneur,

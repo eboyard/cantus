@@ -1,4 +1,6 @@
 <!-- titre: Peuple fidèle -->
+<!-- auteur: Anonyme (traditionnel) -->
+<!-- compositeur: John Francis Wade (mélodie traditionnelle) -->
 <!-- ordre: C1 R C2 R R P1 -->
 
 <!-- refrain -->

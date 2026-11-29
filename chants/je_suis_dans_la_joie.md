@@ -1,4 +1,6 @@
 <!-- titre: Glorious - Je suis dans la joie -->
+<!-- auteur: Glorious -->
+<!-- compositeur: Glorious -->
 
 <!-- refrain -->
 **Je suis dans la joie, une joie immense !**

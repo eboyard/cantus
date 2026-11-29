@@ -1,4 +1,6 @@
 <!-- titre: Hosanna (Ouvrons les portes au Roi) -->
+<!-- auteur: C. Christensen ; T. Ostrini -->
+<!-- compositeur: C. Christensen ; T. Ostrini -->
 
 <!-- ordre: R C1 R C2 R C3 R -->
 

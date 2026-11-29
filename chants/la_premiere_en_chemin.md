@@ -1,4 +1,6 @@
 <!-- titre: La première en chemin, Marie -->
+<!-- auteur: Sœur Marie-Colette Guédon -->
+<!-- compositeur: Georges Lefebvre -->
 
 La première en chemin, Marie, tu nous entraînes
 à risquer notre « oui » aux imprévus de Dieu.

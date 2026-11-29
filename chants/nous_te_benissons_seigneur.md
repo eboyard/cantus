@@ -1,4 +1,6 @@
 <!-- titre: Nous te bénissons, Seigneur -->
+<!-- auteur: À identifier (titre seul insuffisant) -->
+<!-- compositeur: À identifier (titre seul insuffisant) -->
 
 <!-- refrain -->
 Nous te bénissons, Seigneur,

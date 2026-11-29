@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 30 — En tes mains je remets mon esprit -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_30_En_tes_mains_je_remets_mon_esprit.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 En toi, Seigne<u>u</u>r, j’ai mon refuge ;

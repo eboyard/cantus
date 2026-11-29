@@ -1,4 +1,6 @@
 <!-- titre: Pour renaître sous le Souffle -->
+<!-- auteur: Frère Jean-Baptiste de la Sainte-Famille -->
+<!-- compositeur: Frère Jean-Baptiste de la Sainte-Famille -->
 
 <!-- refrain -->
 Pour renaître sous le Souffle de l'Esprit de Dieu,

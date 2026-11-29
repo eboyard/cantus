@@ -1,4 +1,6 @@
 <!-- titre: Je dis oui, oui, oui -->
+<!-- auteur: À identifier (titre seul insuffisant) -->
+<!-- compositeur: À identifier (titre seul insuffisant) -->
 
 Je dis oui, oui, oui ;
 je dis oui, oui, oui ;

@@ -1,4 +1,6 @@
 <!-- titre: Quand l'heure fut venue -->
+<!-- auteur: Bas Suijkerbuijk -->
+<!-- compositeur: Bas Suijkerbuijk -->
 <!-- ordre: C1 C2 C3 C4 C5 C6 R -->
 
 <!-- refrain -->

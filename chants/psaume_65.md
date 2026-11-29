@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 65 — Voyez les hauts faits de Dieu -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_65_Voyez_les_hauts_faits_de_Dieu.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Acclamez Dieu, to<u>u</u>te la terre ; †

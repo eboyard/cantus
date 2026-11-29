@@ -1,4 +1,6 @@
 <!-- titre: Peuple de frères -->
+<!-- auteur: Michel Scouarnec -->
+<!-- compositeur: Jo Akepsimas -->
 
 <!-- refrain -->
 Peuple de frères, peuple du partage,

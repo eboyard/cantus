@@ -1,4 +1,6 @@
 <!-- titre: Victoire au Seigneur de la vie -->
+<!-- auteur: Fabienne Pons -->
+<!-- compositeur: Fabienne Pons -->
 
 <!-- refrain -->
 Victoire au Seigneur de la vie,

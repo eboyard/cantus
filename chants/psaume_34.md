@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 34 — Lève-toi pour me défendre -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_34_Leve-toi_pour_me_defendre.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Accuse, Seigne<u>u</u>r, ceux qui m’accusent,

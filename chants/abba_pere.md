@@ -1,4 +1,6 @@
 <!-- titre: Abba Père -->
+<!-- auteur: Gaëla Couix ; Samuel Olivier -->
+<!-- compositeur: Gaëla Couix ; Samuel Olivier -->
 
 <!-- ordre: C1 C2 R C3 C4 R P1 R -->
 

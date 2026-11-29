@@ -1,4 +1,6 @@
 <!-- titre: Je suis venu pour la vie -->
+<!-- auteur: Raynald Arseneault,Suzanne Toolan -->
+<!-- compositeur: Raynald Arseneault,Suzanne Toolan -->
 
 <!-- refrain -->
 Je suis venu pour la vie,

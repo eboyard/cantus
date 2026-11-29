@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 31 — Tu as enlevé ma faute -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_31_Tu_as_enleve_ma_faute.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Heureux l’homme dont la fa<u>u</u>te est enlevée, &#42;

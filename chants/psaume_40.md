@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 40 — Je saurai que tu m’aimes -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_40_Je_saurai_que_tu_m_aimes.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Heureux qui pense au pa<u>u</u>vre et au faible :

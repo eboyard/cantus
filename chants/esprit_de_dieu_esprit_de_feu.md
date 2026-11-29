@@ -1,4 +1,6 @@
 <!-- titre: Esprit de Dieu, Esprit de feu -->
+<!-- auteur: À identifier (titre seul insuffisant) -->
+<!-- compositeur: À identifier (titre seul insuffisant) -->
 
 <!-- refrain -->
 Ô Esprit Saint, viens en nous,

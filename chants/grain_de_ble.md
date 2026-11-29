@@ -1,4 +1,6 @@
 <!-- titre: Grain de blé qui tombe en terre -->
+<!-- auteur: Communauté du Chemin Neuf -->
+<!-- compositeur: Communauté du Chemin Neuf -->
 
 <!-- couplet: C1 -->
 Grain de blé qui tombe en terre,

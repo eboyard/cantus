@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 17 — Il m’a libéré, car il m’aime -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_17_Il_m_a_libere_car_il_m_aime.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Je t’aime, Seigne<u>u</u>r, ma force :

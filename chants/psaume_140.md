@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 140 — L’offrande du soir -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_140_L_offrande_du_soir.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Seigneur, je t’appelle : acco<u>u</u>rs vers moi !

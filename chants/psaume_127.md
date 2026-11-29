@@ -1,4 +1,6 @@
 <!-- titre: Psaume 127 — Heureux qui craint le Seigneur -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 
 Heu<u>reux</u> qui <u>craint</u> le Sei<u>gneur</u>
 et <u>marche</u> selon ses <u>voies</u> !

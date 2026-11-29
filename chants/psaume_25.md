@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 25 — J’aime la maison que tu habites -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_25_J_aime_la_maison_que_tu_habites.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Seigneur, rends-moi justice :

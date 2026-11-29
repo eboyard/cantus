@@ -1,4 +1,6 @@
 <!-- titre: La nuit qu'il fut livré -->
+<!-- auteur: P. Dorlay -->
+<!-- compositeur: César Geoffray,Mélodie Celtique -->
 
 <!-- couplet: C1 -->
 La nuit qu'il fut livré, le Seigneur prit du pain :

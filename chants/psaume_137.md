@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 137 — Le Seigneur fait tout pour moi -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_137_Le_Seigneur_fait_tout_pour_moi.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 De tout mon cœur, Seigne<u>u</u>r, je te rends grâce :

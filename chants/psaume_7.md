@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 7 — Toi qui scrutes les cœurs et les reins -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_7_Toi_qui_scrutes_les_coeurs_et_les_reins.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Seigneur mon Dieu, tu <u>e</u>s mon refuge !

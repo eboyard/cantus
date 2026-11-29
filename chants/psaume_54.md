@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 54 — J’ai hâte d’avoir un abri -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_54_J_ai_hate_d_avoir_un_abri.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Mon Dieu, éco<u>u</u>te ma prière,

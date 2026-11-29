@@ -1,4 +1,6 @@
 <!-- titre: Vivons en enfants de lumière -->
+<!-- auteur: CFC (Commission Francophone Cistércienne) -->
+<!-- compositeur: Jacques Berthier -->
 
 <!-- refrain -->
 Vivons en enfants de lumière

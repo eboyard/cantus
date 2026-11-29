@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 87 — Dans cette nuit où je crie -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_87_Dans_cette_nuit_ou_je_crie.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Seigneur, mon Die<u>u</u> et mon salut,

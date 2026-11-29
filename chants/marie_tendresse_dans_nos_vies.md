@@ -1,4 +1,6 @@
 <!-- titre: Marie, tendresse dans nos vies -->
+<!-- auteur: Jean-Claude Gianadda -->
+<!-- compositeur: Jean-Claude Gianadda -->
 
 <!-- refrain -->
 Marie, tendresse dans nos vies,

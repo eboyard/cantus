@@ -1,4 +1,6 @@
 <!-- titre: Tu nous appelles -->
+<!-- auteur: Raymond Fau ; Sœur Agathe ; Baudoin Delvaux ; Raymond Fau ; Benoît Gschwind -->
+<!-- compositeur: Raymond Fau,Gaëtan De Courrèges ; Michel Duvet,Sœur Agathe ; Patrick Richard ; Raymond Fau ; Bertrand Bayle -->
 
 <!-- refrain -->
 Tu nous appelles à t'aimer

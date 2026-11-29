@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 23 — C’est lui, le roi de gloire -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_23_C_est_lui_le_roi_de_gloire.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Au Seigneur, le m<u>o</u>nde et sa richesse,

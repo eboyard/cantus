@@ -526,6 +526,17 @@ est absent ou vide, le nom du fichier sert de titre comme auparavant.
 Ce tag n'apparaît pas dans les paroles ni sur les diapositives. Il peut
 précéder ou suivre la directive `ordre`, avant les paroles.
 
+Les crédits des paroles et de la musique se renseignent séparément :
+
+```markdown
+<!-- auteur: Didier Rimaud -->
+<!-- compositeur: Jacques Berthier -->
+```
+
+Ces métadonnées sont conservées lors de l’édition et restent masquées dans les
+paroles et les exports. Les crédits du carnet ont été repris du tableau
+`auteurs-compositeurs-chants.md`, y compris ses variantes et mentions à confirmer.
+
 Installer les dépendances puis lancer l'application en local :
 
 ```powershell

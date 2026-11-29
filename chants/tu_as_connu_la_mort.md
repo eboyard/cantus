@@ -1,4 +1,6 @@
 <!-- titre: Tu as connu la mort -->
+<!-- auteur: AELF -->
+<!-- compositeur: Michel Wackenheim -->
 
 Tu as connu la mort,
 tu es ressuscité.

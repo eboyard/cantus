@@ -1,4 +1,6 @@
 <!-- titre: Glorious - Ave Maria -->
+<!-- auteur: AELF (Association Épiscopale de Liturgie Francophone) -->
+<!-- compositeur: Benjamin Pouzin,Thomas Pouzin -->
 
 Je te salue Marie, comblée de grâce,
 le Seigneur est avec toi.

@@ -1,4 +1,6 @@
 <!-- titre: Christ aujourd'hui nous appelle -->
+<!-- auteur: Claude Bernard -->
+<!-- compositeur: Michel Wackenheim -->
 
 <!-- refrain -->
 Christ aujourd'hui nous appelle,

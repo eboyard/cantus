@@ -1,4 +1,6 @@
 <!-- titre:  C'est par ta grâce-->
+<!-- auteur: Communauté de l'Emmanuel (L. Pavageau) -->
+<!-- compositeur: Communauté de l'Emmanuel (L. Pavageau) -->
 
 <!-- ordre: C1 R C2 R -->
 

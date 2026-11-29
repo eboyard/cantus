@@ -1,4 +1,6 @@
 <!-- titre: Il est ressuscité -->
+<!-- auteur: Communauté de la Roche d'Or ; Mannick ; AELF (Association Épiscopale de Liturgie Francophone) ; Populaire -->
+<!-- compositeur: Communauté de la Roche d'Or ; Jo Akepsimas ; Michel Wackenheim ; Jean-Claude Gianadda -->
 
 Il est ressuscité,
 il est ressuscité.

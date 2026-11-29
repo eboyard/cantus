@@ -1,4 +1,6 @@
 <!-- titre: Tu entends mon cri -->
+<!-- auteur: Communauté du Chemin Neuf -->
+<!-- compositeur: Communauté du Chemin Neuf -->
 
 <!-- refrain -->
 Tu entends mon cri, tendre Père,

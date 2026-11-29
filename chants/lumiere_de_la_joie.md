@@ -1,4 +1,6 @@
 <!-- titre: Lumière de la joie -->
+<!-- auteur: Communauté de l'Emmanuel -->
+<!-- compositeur: Alexis Fleury -->
 
 <!-- ordre: C1 R C2 R -->
 

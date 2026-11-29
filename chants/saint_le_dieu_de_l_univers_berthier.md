@@ -1,4 +1,6 @@
 <!-- titre: Berthier - Saint, le Dieu de l'univers -->
+<!-- auteur: Didier Rimaud -->
+<!-- compositeur: Jacques Berthier ... Interprété par le chœur mixte de la Primatiale de Lyon. -->
 
 **Saint est le Seigneur, le Dieu de l'univers !**
 **Hosanna au plus haut des cieux.**

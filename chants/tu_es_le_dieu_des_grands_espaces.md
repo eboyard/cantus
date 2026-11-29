@@ -1,4 +1,6 @@
 <!-- titre: Tu es le Dieu des grands espaces -->
+<!-- auteur: Noël Colombier -->
+<!-- compositeur: Noël Colombier -->
 
 <!-- refrain -->
 Tu es le Dieu des grands espaces et des larges horizons,

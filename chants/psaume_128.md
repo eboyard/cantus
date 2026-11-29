@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 128 — Ils ne m’ont pas soumis -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_128_Ils_ne_m_ont_pas_soumis.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Que de mal ils m’ont f<u>a</u>it dès ma jeunesse,

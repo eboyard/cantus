@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 112 — Béni soit le nom du Seigneur -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_112_Beni_soit_le_nom_du_Seigneur.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Alléluia !

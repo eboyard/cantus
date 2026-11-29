@@ -1,4 +1,6 @@
 <!-- titre: Gloria des pèlerins (refrain) -->
+<!-- auteur: AELF -->
+<!-- compositeur: Michel Wackenheim -->
 
 <!-- refrain -->
 **Gloire à Dieu au plus haut des cieux**

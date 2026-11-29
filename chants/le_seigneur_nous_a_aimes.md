@@ -1,4 +1,6 @@
 <!-- titre: Le Seigneur nous a aimés -->
+<!-- auteur: Maurice Debaisieux -->
+<!-- compositeur: Maurice Debaisieux -->
 
 <!-- ordre: C1 R C2 R C3 R C4 R C5 R C6 R -->
 

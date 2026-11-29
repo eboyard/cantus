@@ -1,4 +1,6 @@
 <!-- titre: Si l'espérance t'a fait marcher -->
+<!-- auteur: Michel Scouarnec -->
+<!-- compositeur: Jo Akepsimas -->
 
 <!-- ordre: C1 C2 C3 C4 C5 C6 C7 C1 -->
 

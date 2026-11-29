@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 60 — Tu es pour moi un refuge -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_60_Tu_es_pour_moi_un_refuge.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Dieu, entends ma plainte,

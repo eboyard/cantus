@@ -1,4 +1,6 @@
 <!-- titre: Messe de San Lorenzo - Sanctus -->
+<!-- auteur: AELF ; Liturgie romaine -->
+<!-- compositeur: Charles-Éric Hauguel -->
 
 **Sanctus, Sanctus, Dominus,**
 **Sanctus, Sanctus, Dominus,**

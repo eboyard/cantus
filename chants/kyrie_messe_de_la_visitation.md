@@ -1,4 +1,6 @@
 <!-- titre: Messe de la Visitation - Kyrie -->
+<!-- auteur: AELF -->
+<!-- compositeur: Communauté de l'Emmanuel -->
 
 <!-- ordre: C1 R C2 P1 C3 R -->
 

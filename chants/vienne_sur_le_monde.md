@@ -1,4 +1,6 @@
 <!-- titre: Vienne sur le monde -->
+<!-- auteur: Claude Bernard -->
+<!-- compositeur: Laurent Grzybowski -->
 
 <!-- refrain -->
 Vienne sur le monde le Souffle Créateur !

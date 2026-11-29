@@ -1,4 +1,6 @@
 <!-- titre: Litanie Credo (Symbole de Nicée) -->
+<!-- auteur: Liturgie romaine (Credo de Nicée) -->
+<!-- compositeur: Philippe Robert -->
 
 Je crois en un seul Dieu, le Père tout-puissant,
 créateur du ciel et de la terre,

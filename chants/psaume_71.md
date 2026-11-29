@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 71 — Les rois se prosterneront devant lui -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_71_Les_rois_se_prosterneront_devant_lui.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Dieu, donne au r<u>o</u>i tes pouvoirs,

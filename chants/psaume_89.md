@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 89 — Apprends-nous la mesure de nos jours -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_89_Apprends-nous_la_mesure_de_nos_jours.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 D’âge en <u>â</u>ge, Seigneur,

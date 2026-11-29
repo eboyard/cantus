@@ -1,5 +1,7 @@
 <!-- type: Chant d’entrée -->
 <!-- titre: Joyeuse Lumière -->
+<!-- auteur: AELF ; Frère Daniel Bourgeois ; Jean-Philippe Revel ; Joseph Gelineau -->
+<!-- compositeur: André Gouzes ; Joseph Gelineau -->
 
 <!--refrain-->
 Joyeuse Lumière, splendeur éternelle du Père,

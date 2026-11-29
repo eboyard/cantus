@@ -1,4 +1,6 @@
 <!-- titre: Tu es devenu enfant de Dieu -->
+<!-- auteur: Frère Daniel Bourgeois,Jean-Philippe Revel -->
+<!-- compositeur: André Gouzes -->
 
 <!-- refrain -->
 Tu es devenu enfant de Dieu

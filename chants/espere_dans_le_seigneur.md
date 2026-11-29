@@ -1,4 +1,6 @@
 <!-- titre: Espère dans le Seigneur -->
+<!-- auteur: Communauté du Chemin Neuf -->
+<!-- compositeur: Communauté du Chemin Neuf -->
 
 <!-- refrain -->
 Espère dans le Seigneur,

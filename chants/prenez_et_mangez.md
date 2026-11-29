@@ -1,4 +1,6 @@
 <!-- titre: Prenez et mangez -->
+<!-- auteur: Marcel Dazin ; Communauté de l'Emmanuel (A. Broeders) ; Jean Servel -->
+<!-- compositeur: Marcel Dazin ; Communauté de l'Emmanuel (A. Broeders) ; Robert Marthouret dit Jef -->
 
 <!-- ordre: R C1 R C2 R C3 R -->
 

@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 78 — Épargne ceux qui doivent mourir -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_78_Epargne_ceux_qui_doivent_mourir.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Dieu, les païens ont envah<u>i</u> ton domaine ; †

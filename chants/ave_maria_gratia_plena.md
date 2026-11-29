@@ -1,4 +1,6 @@
 <!-- titre: Ave Maria Gratia Plena -->
+<!-- auteur: Anonyme -->
+<!-- compositeur: Communauté de l'Emmanuel (L.-M. Gaisne) -->
 
 <!-- refrain -->
 Ave Maria gratia plena,

@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 88 — Où donc est ton premier amour ? -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_88_Ou_donc_est_ton_premier_amour.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 L’amour du Seigneur, sans f<u>i</u>n je le chante ;

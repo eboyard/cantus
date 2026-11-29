@@ -1,4 +1,6 @@
 <!-- titre: Messe du FRAT - Agnus -->
+<!-- auteur: Laurent Grzybowski -->
+<!-- compositeur: Jo Akepsimas -->
 
 <!-- ordre: C1 C1 C2 -->
 

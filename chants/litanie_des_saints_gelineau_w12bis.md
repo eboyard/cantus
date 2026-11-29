@@ -1,4 +1,6 @@
 <!-- titre: Litanies des saints (Gelineau W12bis) -->
+<!-- auteur: Liturgie romaine -->
+<!-- compositeur: Joseph Gelineau -->
 
 Seigneur, prends pitié.
 Ô Christ, prends pitié.

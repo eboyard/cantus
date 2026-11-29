@@ -1,4 +1,6 @@
 <!-- titre: En famille, en peuple, en Église -->
+<!-- auteur: Patrick Richard -->
+<!-- compositeur: Patrick Richard -->
 
 <!-- refrain -->
 En famille, en peuple, en Église,

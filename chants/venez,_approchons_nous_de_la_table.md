@@ -1,4 +1,6 @@
 <!-- titre: Venez, approchons-nous de la table du Christ -->
+<!-- auteur: Communauté de l'Emmanuel (A. Dumont) -->
+<!-- compositeur: Communauté de l'Emmanuel (A. Dumont) -->
 
 <!-- ordre: R C1 R C2 R C3 R C4 R C5 R C6 R C7 R C8 R C9 -->
 

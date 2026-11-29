@@ -1,4 +1,6 @@
 <!-- titre: Messe de la grâce - Agnus -->
+<!-- auteur: Glorious -->
+<!-- compositeur: Glorious -->
 
 Agneau de Dieu, toi qui enlève
 Le péché de notre monde,

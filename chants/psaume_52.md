@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 52 — N’ont-ils donc pas compris ? -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_52_N_ont-ils_donc_pas_compris.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Dans son cœur, le fo<u>u</u> déclare :

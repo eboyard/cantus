@@ -1,4 +1,6 @@
 <!-- titre: Croix de lumière -->
+<!-- auteur: Communauté de l'Emmanuel (Gilles du Boullay) -->
+<!-- compositeur: Gilles du Boullay -->
 
 <!-- refrain -->
 Croix de lumière, croix glorieuse,

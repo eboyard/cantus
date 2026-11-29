@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 154 — Sauve ton serviteur des prédateurs -->
+<!-- auteur: Traduction du texte biblique à préciser -->
+<!-- compositeur: Pas de compositeur identifié -->
 <!-- informations: "https://psautier.org/Psaume_154_Sauve_ton_serviteur_des_predateurs.html\nLe texte original est en syriaque, conservé dans des manuscrits chrétiens orientaux, qui présente des parallèles avec des manuscrits trouvés à Qumrân et certaines traditions juives anciennes. Traduit de l’anglais par Alexandre Vialle, d’après : William Wright, Some Apocryphal Psalms in Syriac, in Proceedings of the Society of Biblical Archaeology, vol. 9 (1886–1887), pp. 257–258, 264–266" -->
 
 Ô Dieu, ô Dieu, viens à mon secours ; aide-moi et sauve-moi ;

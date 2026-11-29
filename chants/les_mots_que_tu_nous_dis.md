@@ -1,4 +1,6 @@
 <!-- titre: Les mots que tu nous dis -->
+<!-- auteur: Claude Duchesneau ; Hubert Bourel -->
+<!-- compositeur: Michel Chapuis,Claude Duchesneau ; Hubert Bourel -->
 
 <!-- couplet: C1 -->
 Les mots que tu nous dis surprennent nos attentes.

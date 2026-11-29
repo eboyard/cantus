@@ -1,4 +1,6 @@
 <!-- titre: Messe de Prier - Gloire à Dieu -->
+<!-- auteur: AELF -->
+<!-- compositeur: Philippe Warnier -->
 
 **Gloire à Dieu, au plus haut des cieux,**
 **et paix sur la terre aux hommes qu'il aime.**

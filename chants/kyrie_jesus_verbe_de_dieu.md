@@ -1,4 +1,6 @@
 <!-- titre: Jésus, Verbe de Dieu (Kyrie) -->
+<!-- auteur: Didier Rimaud -->
+<!-- compositeur: Jacques Berthier -->
 
 <!-- refrain -->
 **Kyrie, Christe, Kyrie eleison !**

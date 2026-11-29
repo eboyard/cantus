@@ -1,4 +1,6 @@
 <!-- titre: Tu fais ta demeure en nous -->
+<!-- auteur: Communauté de l'Emmanuel (S.-M. Drouineau) -->
+<!-- compositeur: Communauté de l'Emmanuel (S.-M. Drouineau) -->
 
 <!-- refrain -->
 Tu es là présent, livré pour nous.

@@ -1,4 +1,6 @@
 <!-- titre: Alléluia, le Seigneur règne -->
+<!-- auteur: E. Sijp -->
+<!-- compositeur: E. Sijp -->
 
 <!-- refrain -->
 Alléluia, le Seigneur règne,

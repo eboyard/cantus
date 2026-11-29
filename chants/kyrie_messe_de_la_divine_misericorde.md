@@ -1,4 +1,6 @@
 <!-- titre: Messe de la Divine Miséricorde - Kyrie -->
+<!-- auteur: AELF -->
+<!-- compositeur: Communauté de l'Emmanuel (L.-E. de Labarthe) -->
 
 <!-- ordre: C1 R C2 P1 C3 R -->
 

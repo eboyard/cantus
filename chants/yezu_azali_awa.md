@@ -1,4 +1,6 @@
 <!-- titre: Yezu azali awa -->
+<!-- auteur: Communauté du Chemin Neuf ; Renouveau Zaïre -->
+<!-- compositeur: Communauté du Chemin Neuf ; Renouveau Zaïre -->
 
 <!-- refrain -->
 Alléluia,

@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 133 — Au long des nuits -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_133_Au_long_des_nuits.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Vous tous, béniss<u>e</u>z le Seigneur,

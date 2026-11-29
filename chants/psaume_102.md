@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 102 — La tendresse du père pour ses fils -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_102_La_tendresse_du_pere_pour_ses_fils.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Bénis le Seigne<u>u</u>r, ô mon âme,

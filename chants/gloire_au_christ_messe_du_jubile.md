@@ -1,4 +1,6 @@
 <!-- titre: Messe du Jubilé - Gloire au Christ -->
+<!-- auteur: Madeleine Dubé -->
+<!-- compositeur: Madeleine Dubé -->
 
 Gloire au Christ,
 Parole éternelle du Dieu vivant.

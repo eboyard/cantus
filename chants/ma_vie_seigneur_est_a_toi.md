@@ -1,4 +1,6 @@
 <!-- titre: Ma vie, Seigneur, est à toi -->
+<!-- auteur: Jacques Chapuis -->
+<!-- compositeur: Jacques Chapuis -->
 
 <!-- ordre: C1 R C2 R C3 R C4 R -->
 
