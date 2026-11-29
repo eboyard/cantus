@@ -40,6 +40,37 @@ Le gras et le soulignement des strophes conservées restent présents. Régéné
 les exports après un changement. Les paroles du carnet restent disponibles en entier.
 Les anciens brouillons qui n’avaient aucun verset sélectionnable reprennent le psaume entier.
 
+## Créer un brouillon avec ChatGPT
+
+Vous avez reçu une liste de chants ou un message de préparation ? Dans
+**Préparer la célébration**, ouvrez **Créer un brouillon avec ChatGPT** et
+collez ce message dans **Liste de chants ou textes partagée**. Vous pouvez
+préciser les moments et les couplets, par exemple « Communion : Tu fais ta
+demeure en nous, couplets 1 et 3 », ou inclure un texte complet à reprendre.
+
+Retirez les informations personnelles inutiles : le message et les titres du
+carnet sont transmis à OpenAI pour l’analyse. Saisissez le **Code d’accès à
+l’assistance** fourni par votre administrateur, puis cliquez sur **Proposer un
+brouillon**. Si le bouton est désactivé, l’administrateur doit configurer cet accès.
+
+Vérifiez les chants et leurs versions dans la proposition. Choisissez une
+correspondance pour les éléments non reconnus ou décochez **Garder cet élément**.
+Les paroles des chants proviennent du carnet ; seuls les textes complets présents
+dans votre message peuvent être ajoutés comme textes libres. Un titre absent ou
+une référence biblique seule reste à compléter. L’assistance ne recherche pas les
+paroles sur Internet. Vérifiez aussi les rubriques et les couplets proposés.
+
+Cliquez sur **Insérer le brouillon dans la préparation** pour ajouter la liste à
+la fin de votre sélection. Pour repartir de la proposition, choisissez d’abord
+**Remplacer la liste actuelle**. Les éléments non résolus doivent être corrigés
+ou retirés avant insertion. Le nom et la date de la célébration restent à choisir
+dans Cantus. Ajustez ensuite l’ordre et les couplets dans l’éditeur habituel.
+
+La proposition seule ne change pas votre feuille. Après insertion, elle est
+sauvegardée avec votre préparation et disponible pour tous les exports. L’analyse
+ne publie rien et ne modifie pas le carnet. Si elle échoue, votre sélection est
+conservée ; vous pouvez la poursuivre manuellement ou réessayer.
+
 ## Sauvegarder et reprendre une préparation
 
 La préparation est sauvegardée automatiquement après chaque modification :

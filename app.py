@@ -34,6 +34,8 @@ from scripts.sheet_library import reading_texts_from_contents
 from scripts.preparation_item import PreparationItem, items_from_columns, move_item, remove_item
 from scripts.preparation_store import FIELDS as PREPARATION_FIELDS, encode_preparation, decode_preparation, load_preparation, save_preparation
 
+from scripts.ai_preparation import DEFAULT_MODEL, MAX_INPUT, propose_preparation, proposal_selection
+
 
 ROOT = Path(__file__).resolve().parent
 SONGS_DIR = ROOT / "chants"
@@ -235,6 +237,105 @@ def show_published_sheet_picker(catalog: dict[str, tuple[str, Path]]) -> None:
         st.info("Aucune feuille disponible. Actualisez depuis GitHub pour rechercher les feuilles publiées.")
     if not remote or remote[0] != source_signature:
         st.caption("Les feuilles de cette copie du projet sont proposées. Actualisez depuis GitHub pour récupérer les dernières publications.")
+
+
+def openai_setting(name: str, default: str = "") -> str:
+    environment = {"api_key": "OPENAI_API_KEY", "model": "OPENAI_MODEL",
+                   "access_password": "CANTUS_AI_PASSWORD"}
+    if value := os.environ.get(environment[name]):
+        return value
+    try:
+        return str(st.secrets["openai"].get(name, default))
+    except (FileNotFoundError, KeyError):
+        return default
+
+
+def show_ai_preparation(catalog: dict[str, tuple[str, Path]]) -> None:
+    with st.expander("Créer un brouillon avec ChatGPT"):
+        st.write("Collez la liste de chants ou le message partagé par un utilisateur. Vérifiez les correspondances avant d’insérer la proposition dans votre préparation.")
+        st.caption("L’analyse transmet à OpenAI le message et les titres du catalogue, avec les repères de couplets. Les paroles du carnet ne sont pas transmises. Retirez les informations personnelles inutiles du message.")
+        api_key = openai_setting("api_key")
+        password = openai_setting("access_password")
+        if not api_key or not password:
+            st.info("L’assistance nécessite une clé API OpenAI et un code d’accès configurés par l’administrateur (voir README).")
+        with st.form("ai_request"):
+            source = st.text_area("Liste de chants ou textes partagée", height=180, max_chars=MAX_INPUT,
+                                  placeholder="Entrée : Venez chantons notre Dieu\nCommunion : Tu fais ta demeure en nous\nEnvoi : Que ma bouche chante ta louange", key="ai_source")
+            code = st.text_input("Code d’accès à l’assistance", type="password", key="ai_access_code")
+            analyze = st.form_submit_button("Proposer un brouillon", disabled=not api_key or not password)
+        if analyze:
+            st.session_state.pop("ai_proposal", None)
+            for key in list(st.session_state):
+                if key.startswith("ai_review_"):
+                    del st.session_state[key]
+            try:
+                if not api_key or not password or not hmac.compare_digest(code.encode("utf-8"), password.encode("utf-8")):
+                    raise ValueError("Le code d’accès à l’assistance est incorrect.")
+                with st.spinner("Analyse de la liste et recherche dans le carnet…"):
+                    items = propose_preparation(source, catalog, api_key, model=openai_setting("model", DEFAULT_MODEL))
+                st.session_state.ai_proposal = (source, items)
+            except (ValueError, OSError) as error:
+                st.error(str(error))
+        proposal = st.session_state.get("ai_proposal")
+        if not proposal:
+            return
+        original_source, items = proposal
+        if source != original_source:
+            st.info("Le message a changé. Relancez l’analyse pour actualiser la proposition.")
+            return
+        if not items:
+            st.info("Aucun chant ou texte identifié. Précisez les titres dans votre message.")
+            return
+        st.markdown("**Vérifier la proposition**")
+        st.caption("L’ordre et les répétitions du message sont conservés. Corrigez les versions, les rubriques et les éléments non reconnus. Vous pourrez ensuite déplacer les éléments et ajuster les couplets dans la préparation.")
+        reviewed = []
+        options = sorted(catalog, key=lambda key: (catalog[key][0].casefold(), key))
+        for index, item in enumerate(items):
+            prefix = f"ai_review_{index}"
+            st.write(f"{index + 1}. {item['title']}")
+            if item["note"]:
+                st.info(item["note"])
+            if not st.checkbox("Garder cet élément", value=True, key=prefix + "_keep"):
+                continue
+            candidate = dict(item)
+            if item["kind"] == "text":
+                st.text(item["text"])
+            else:
+                if item["kind"] == "unresolved":
+                    st.warning("Correspondance à choisir dans le carnet, ou élément à retirer.")
+                selected_key = st.selectbox("Chant ou texte du carnet", [None, *options],
+                                            index=options.index(item["key"]) + 1 if item["key"] in options else 0,
+                                            format_func=lambda key: "À résoudre" if key is None else f"{catalog[key][0]} — {key}",
+                                            key=prefix + "_song")
+                if selected_key is not None:
+                    candidate.update(kind="song", key=selected_key,
+                                     verses=item["verses"] if selected_key == item["key"] else None)
+                else:
+                    candidate.update(kind="unresolved", key="", verses=None)
+                if candidate["verses"] is not None:
+                    st.caption("Couplets proposés : " + (", ".join(candidate["verses"]) or "refrain seul"))
+            candidate["moment"] = st.selectbox("Moment de la célébration", ["", *MOMENTS],
+                                               index=["", *MOMENTS].index(item["moment"]), key=prefix + "_moment")
+            reviewed.append(candidate)
+        mode = st.radio("Insertion dans la préparation", ["Ajouter à la fin", "Remplacer la liste actuelle"], key="ai_review_mode")
+        if st.button("Insérer le brouillon dans la préparation", key="ai_apply"):
+            try:
+                selection = proposal_selection(reviewed, original_source, catalog)
+                documents = {**st.session_state.get("reading_texts", {}), **selection["reading_texts"]}
+                imported_catalog = {**catalog, **reading_catalog(documents, ROOT)}
+                additions = items_from_columns(selection["song_order"], selection["song_moments"],
+                                               selection["song_verses"], imported_catalog)
+                previous = ensure_preparation_items(catalog) if mode == "Ajouter à la fin" else []
+                combined = previous + additions
+                encode_preparation({"preparation_items": combined, "reading_texts": documents})
+                st.session_state.reading_texts = documents
+                set_preparation_items(combined)
+                clear_moment_widgets()
+                for key in ("generated_song_sheet", "generated_print_sheet", "generated_presentation", "pages_export", "pages_publication", "ai_proposal"):
+                    st.session_state.pop(key, None)
+                st.rerun()
+            except (ValueError, OSError) as error:
+                st.error(str(error))
 
 
 def show_song_editor(selected: str, path: Path, title: str) -> bool:
@@ -717,6 +818,7 @@ def _show_preparation() -> None:
                  + ". Restaurez les fichiers ou chargez une autre préparation.")
         return
     day = show_aelf_import(catalog)
+    show_ai_preparation(catalog)
     aelf_context = st.session_state.get("selected_aelf_context")
     celebration = st.session_state.celebration_title
     selected = st.selectbox(

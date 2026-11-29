@@ -121,6 +121,53 @@ la version 2 conserve son format d’objets `path`, `moment`, `verses`.
 Les identifiants d’interface sont recréés à la réouverture. Les générateurs d’exports
 reçoivent des vues temporaires dérivées de la liste d’objets après l’édition.
 
+### Brouillon à partir d’une liste avec ChatGPT
+
+Dans **Préparer la célébration**, ouvrir **Créer un brouillon avec ChatGPT**,
+coller le message partagé (liste de chants, rubriques, couplets ou textes complets),
+saisir le **Code d’accès à l’assistance**, puis cliquer sur **Proposer un brouillon**.
+Vérifier chaque correspondance : le carnet fournit les paroles, les versions ambiguës
+ou absentes restent à résoudre. Une simple référence de lecture ne déclenche aucune
+recherche de texte. Les textes complets sont repris exclusivement du message fourni ;
+leur contenu est vérifié avant insertion. L’ordre et les répétitions sont conservés.
+
+Corriger les correspondances et les moments, décocher les éléments à retirer, puis
+cliquer sur **Insérer le brouillon dans la préparation**. Par défaut, la proposition
+s’ajoute à la fin ; **Remplacer la liste actuelle** permet de repartir de celle-ci.
+Les éléments non résolus empêchent l’insertion tant qu’ils ne sont pas corrigés ou
+retirés. Les couplets se règlent ensuite dans l’éditeur habituel. La date et le nom
+de célébration restent ceux choisis dans Cantus. Aucun chant du carnet n’est créé
+ou modifié, aucune feuille n’est publiée. La préparation insérée bénéficie de la
+sauvegarde et des exports habituels ; une proposition en attente reste dans la session.
+
+L’administrateur doit configurer ces secrets Streamlit côté serveur (dans
+`.streamlit/secrets.toml` en local, ou **Settings → Secrets** sur l’hébergement) :
+
+```toml
+[openai]
+api_key = "VOTRE_CLE_API_OPENAI"
+model = "gpt-4.1-mini"
+access_password = "UN_CODE_LONG_RESERVE_AUX_PREPARATEURS"
+```
+
+Les variables `OPENAI_API_KEY`, `OPENAI_MODEL` et `CANTUS_AI_PASSWORD` sont
+prioritaires. Le modèle configurable doit prendre en charge Responses et les
+sorties structurées JSON. La clé et le code sont tous deux nécessaires pour
+activer le bouton. Le code est vérifié côté serveur avant chaque analyse, car
+les requêtes consomment le quota API du compte configuré. Garder ces secrets
+hors du dépôt et des fichiers partagés.
+
+Le message (20 000 caractères maximum), les titres, clés et repères de couplets
+du catalogue sont transmis à OpenAI uniquement au clic sur **Proposer un brouillon**.
+Les paroles du carnet et les secrets de publication ne sont pas envoyés. Retirer
+les informations personnelles inutiles avant le collage. L’appel utilise `store=false`,
+sans outils externes, sans publication et sans nouvelle tentative automatique.
+Une erreur réseau, un refus, une réponse tronquée ou invalide conserve la préparation.
+Les tests simulent l’API ; un essai réel nécessite une clé et un accès API configurés.
+
+Références : [premier appel API](https://developers.openai.com/api/docs/quickstart),
+[sorties structurées](https://developers.openai.com/api/docs/guides/structured-outputs).
+
 ### Sauvegarde des préparations
 
 Chaque préparation dispose d’un identifiant aléatoire dans le paramètre d’URL
