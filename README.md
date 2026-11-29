@@ -205,6 +205,8 @@ Le champ **Rechercher un chant par titre ou paroles**, disponible dans la prépa
 et dans le **carnet de chants**, filtre tout le catalogue à partir d’un titre ou
 d’une phrase des paroles. Les accents, majuscules, ponctuations et retours à la
 ligne sont ignorés. Effacer le champ réaffiche tous les chants.
+Dans le **carnet de chants**, cette recherche s’étend aussi aux noms des auteurs
+et compositeurs renseignés dans les métadonnées des chants.
 L’onglet **carnet de chants** permet ensuite de vérifier les paroles sans l’ajouter à une
 célébration. Les parties sont affichées dans l’ordre de projection, avec les
 reprises du refrain et la mise en forme Markdown. La préparation en cours est

@@ -82,7 +82,7 @@ class SongEditorTests(unittest.TestCase):
                 next(button for button in app.button if button.label == "Modifier").click().run()
                 app.text_input(key="song_edit_password").set_value("code-test")
                 self.assertEqual([field.label for field in app.text_input],
-                                 ["Rechercher un chant par titre ou paroles", "Code de publication"])
+                                 ["Rechercher un chant par titre, paroles, auteur ou compositeur", "Code de publication"])
                 self.assertEqual([field.label for field in app.text_area], ["Contenu Markdown"])
                 original = song.read_text(encoding="utf-8")
                 self.assertEqual(app.text_area[0].value, original)

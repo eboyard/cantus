@@ -22,7 +22,7 @@ from scripts.song_selection import selected_song_parts, with_liturgical_introduc
 from scripts.word_song_sheet import create_word_song_sheet, DEFAULT_PLACE, MIME as WORD_MIME
 from scripts.github_pages import prepare_pages_export
 from scripts.github_publish import publish_sheet
-from scripts.song_editor import SongDraft, create_song, load_song, new_song_path, save_song, serialize_song
+from scripts.song_editor import SongDraft, create_song, load_song, new_song_path, parse_song, save_song, serialize_song
 from scripts.song_types import MOMENTS, celebration_moments, moment_insertion_index, read_song_type, song_type, set_song_type
 from scripts.lyrics_format import lyrics_html
 from scripts.song_search import search_songs
@@ -379,13 +379,13 @@ def show_song_creator() -> bool:
     return True
 
 
-def show_song_search(catalog: dict[str, tuple[str, Path]], key: str) -> list[str]:
+def show_song_search(catalog: dict[str, tuple[str, Path]], key: str, *, include_credits: bool = False) -> list[str]:
     query = st.text_input(
-        "Rechercher un chant par titre ou paroles", key=key,
-        placeholder="Saisissez un titre ou une phrase du chant",
+        "Rechercher un chant par titre, paroles, auteur ou compositeur" if include_credits else "Rechercher un chant par titre ou paroles", key=key,
+        placeholder="Titre, paroles, auteur ou compositeur" if include_credits else "Saisissez un titre ou une phrase du chant",
         help="Accents, majuscules, ponctuation et retours à la ligne sont ignorés. Effacez le champ pour retrouver tous les chants.",
     )
-    matches = search_songs(catalog, query)
+    matches = search_songs(catalog, query, include_credits=include_credits)
     if query.strip():
         if matches:
             st.caption(f"{len(matches)} chant(s) trouvé(s).")
@@ -410,7 +410,7 @@ def show_lyrics() -> None:
         st.info("Aucun chant n’a été trouvé dans le catalogue.")
         return
 
-    matches = show_song_search(catalog, "lyrics_search")
+    matches = show_song_search(catalog, "lyrics_search", include_credits=True)
     if st.session_state.get("lyrics_song") not in matches:
         st.session_state.lyrics_song = None
     selected = st.selectbox(
@@ -435,6 +435,9 @@ def show_lyrics() -> None:
     if show_song_editor(selected, path, title):
         return
     try:
+        credits = parse_song(path.read_text(encoding="utf-8-sig"), title)
+        st.caption(f"Auteur : {credits.author or 'Non renseigné'}")
+        st.caption(f"Compositeur : {credits.composer or 'Non renseigné'}")
         st.caption(f"Type du chant : {read_song_type(path) or 'Non renseigné'}")
         slides = read_slides(path)
     except (OSError, ValueError) as error:

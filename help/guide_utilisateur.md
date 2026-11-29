@@ -193,8 +193,9 @@ créez à nouveau les fichiers souhaités pour télécharger une version à jour
 ## Consulter les paroles d’un chant
 
 1. Ouvrez l’onglet **carnet de chants**.
-2. Dans **Rechercher un chant par titre ou paroles**, saisissez un titre ou une
-   phrase des paroles, puis sélectionnez un résultat dans **Choisir un chant à consulter**.
+2. Dans **Rechercher un chant par titre, paroles, auteur ou compositeur**, saisissez
+   un titre, une phrase des paroles ou le nom d’un auteur ou compositeur, puis
+   sélectionnez un résultat dans **Choisir un chant à consulter**.
    La recherche ignore les accents, les majuscules, la ponctuation et les retours
    à la ligne. Effacez le champ pour afficher de nouveau tout le catalogue.
 3. Vérifiez les paroles affichées. Les parties sont séparées par un trait et

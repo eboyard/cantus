@@ -12,7 +12,8 @@ class LyricsTests(unittest.TestCase):
         with TemporaryDirectory() as directory:
             song = Path(directory) / "chant.md"
             song.write_text(
-                "<!-- titre: Chant -->\n<!-- ordre: C1 R C2 R -->\n"
+                "<!-- titre: Chant -->\n<!-- auteur: Didier Rimaud -->\n"
+                '<!-- compositeur: "Jacques Berthier" -->\n<!-- ordre: C1 R C2 R -->\n'
                 "<!-- refrain -->\n**Refrain**\nDeuxième ligne\n---\n"
                 "Premier couplet\n---\nDeuxième couplet", encoding="utf-8",
             )
@@ -26,6 +27,8 @@ class LyricsTests(unittest.TestCase):
                 self.assertIsNone(app.selectbox[0].value)
                 app.selectbox(key="lyrics_song").select("a").run()
                 self.assertFalse(app.exception)
+                self.assertIn("Auteur : Didier Rimaud", [item.value for item in app.caption])
+                self.assertIn("Compositeur : Jacques Berthier", [item.value for item in app.caption])
                 self.assertEqual([item.value for item in app.markdown], [
                     "Premier couplet", "**Refrain**  \nDeuxième ligne",
                     "Deuxième couplet", "**Refrain**  \nDeuxième ligne",
@@ -56,6 +59,8 @@ class LyricsTests(unittest.TestCase):
                 app.run()
                 self.assertFalse(app.exception)
                 self.assertIn("aucune parole", app.info[0].value)
+                self.assertIn("Auteur : Non renseigné", [item.value for item in app.caption])
+                self.assertIn("Compositeur : Non renseigné", [item.value for item in app.caption])
 
 
 if __name__ == "__main__":
