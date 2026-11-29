@@ -1,4 +1,6 @@
 <!-- titre: J'ai vu l'eau vive (Keur Moussa) -->
+<!-- auteur: CFC (Commission Francophone Cistércienne) ; CFC (Commission Francophone Cistércienne) -->
+<!-- compositeur: Philippe Robert ; Michel Wackenheim -->
 
 <!-- ordre: C1 R C2 R C3 R C4 R C5 R -->
 

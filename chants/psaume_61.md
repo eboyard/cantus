@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 61 — Je n’ai de repos qu’en Dieu -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_61_Je_n_ai_de_repos_qu_en_Dieu.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Je n’ai de rep<u>o</u>s qu’en Dieu seul,

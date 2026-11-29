@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 149 — Louez-le dans l’assemblée de ses fidèles -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_149_Louez-le_dans_l_assemblee_de_ses_fideles.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Alléluia !

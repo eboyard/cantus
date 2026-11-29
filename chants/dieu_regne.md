@@ -1,4 +1,6 @@
 <!-- titre: Dieu règne -->
+<!-- auteur: Lucien Deiss -->
+<!-- compositeur: Lucien Deiss -->
 
 <!-- refrain -->
 Alléluia ! Alléluia ! Alléluia !

@@ -1,4 +1,6 @@
 <!-- titre: Ouvre mes yeux -->
+<!-- auteur: À identifier (titre seul insuffisant) -->
+<!-- compositeur: À identifier (titre seul insuffisant) -->
 
 <!-- couplet: C1 -->
 Ouvre mes yeux, Seigneur,

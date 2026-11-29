@@ -1,4 +1,6 @@
 <!-- titre: Messe de St Jean - Anamnèse -->
+<!-- auteur: AELF ; Liturgie romaine -->
+<!-- compositeur: Communauté de l'Emmanuel (M. Hagemann) -->
 
 Proclamons le mystère de la foi !
 

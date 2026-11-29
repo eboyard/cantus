@@ -1,4 +1,6 @@
 <!-- titre: Messe de St Giniez - Gloire à Dieu -->
+<!-- auteur: AELF -->
+<!-- compositeur: Communauté de l'Emmanuel (M. Wittal ; J.-B. de Beauchêne ; M. Hagemann) -->
 
 <!-- refrain -->
 **Gloire à Dieu au plus haut des cieux,**

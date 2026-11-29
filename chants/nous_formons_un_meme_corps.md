@@ -1,4 +1,6 @@
 <!-- titre: Nous formons un même corps -->
+<!-- auteur: Jean-Paul Lécot -->
+<!-- compositeur: Jean-Paul Lécot -->
 
 <!-- refrain -->
 Nous formons un même corps,

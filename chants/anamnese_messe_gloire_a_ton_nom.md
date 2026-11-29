@@ -1,4 +1,6 @@
 <!-- titre: Messe Gloire à ton Nom - Anamnèse -->
+<!-- auteur: AELF ; Marie-Louise Valentin -->
+<!-- compositeur: Marie-Louise Valentin -->
 
 Proclamons le mystère de la foi :
 

@@ -1,4 +1,6 @@
 <!-- titre: Puisque tu fais miséricorde -->
+<!-- auteur: Marc Dannaud -->
+<!-- compositeur: Marc Dannaud -->
 
 <!-- ordre: R C1 R C2 R C3 R C4 R C5 R C6 R C7 R C8 R C9 R -->
 

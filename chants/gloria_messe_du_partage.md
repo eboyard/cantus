@@ -1,4 +1,6 @@
 <!-- titre: Messe du Partage - Gloire à Dieu -->
+<!-- auteur: AELF -->
+<!-- compositeur: Étienne Daniel ; Pascal Daniel -->
 
 Gloire à Dieu au plus haut des cieux
 **et paix sur la terre aux hommes qu'il aime.**

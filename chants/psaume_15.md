@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 15 — Seigneur, mon partage -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_15_Seigneur_mon_partage.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Garde-m<u>o</u>i, mon Dieu :

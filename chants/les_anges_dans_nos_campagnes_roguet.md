@@ -1,4 +1,6 @@
 <!-- titre: Les anges dans nos campagnes (version Roguet) -->
+<!-- auteur: Aimon-Marie Roguet ... Les anges dans nos campagnes ... ref.47376 - MP3 extrait de Nous avons chanté Noël (plage 05) ; Aimon-Marie Roguet ... Les anges dans nos campagnes ... Et l'écho de nos montagnes -->
+<!-- compositeur: François-Auguste Gevaert ; François-Auguste Gevaert -->
 
 <!-- refrain -->
 **Gloria in excelsis Deo,**

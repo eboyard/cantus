@@ -1,4 +1,6 @@
 <!-- titre: Tu nous invites à la fête -->
+<!-- auteur: Raymond Fau -->
+<!-- compositeur: Odette Vercruysse -->
 
 <!-- refrain -->
 Tu nous invites à la fête,

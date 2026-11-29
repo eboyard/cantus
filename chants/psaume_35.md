@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 35 — Par ta lumière, nous voyons la lumière -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_35_Par_ta_lumiere_nous_voyons_la_lumiere.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 C’est le péch<u>é</u> qui parle

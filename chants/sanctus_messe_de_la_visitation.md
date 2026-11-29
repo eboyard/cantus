@@ -1,4 +1,6 @@
 <!-- titre: Messe de la Visitation - Sanctus -->
+<!-- auteur: AELF -->
+<!-- compositeur: Communauté de l'Emmanuel -->
 
 <!-- ordre: R C1 C2 -->
 

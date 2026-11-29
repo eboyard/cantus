@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 113a — La mer voit et s’enfuit -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_113a_La_mer_voit_et_s_enfuit.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Alléluia !

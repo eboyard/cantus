@@ -1,4 +1,6 @@
 <!-- titre: Mes yeux ne voient que du pain -->
+<!-- auteur: Noël-André Chefneux -->
+<!-- compositeur: Noël-André Chefneux -->
 
 <!-- pont: P1 -->
 Prenez et mangez : ceci est mon corps.

@@ -1,4 +1,6 @@
 <!-- titre: Pardon, Seigneur, pardon -->
+<!-- auteur: À identifier (titre seul insuffisant) -->
+<!-- compositeur: À identifier (titre seul insuffisant) -->
 
 <!-- refrain -->
 Ô relève-nous, nous sommes tombés si bas.

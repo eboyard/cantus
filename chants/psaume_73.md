@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 73 — Il n’y a plus de prophètes ! -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_73_Il_n_y_a_plus_de_prophetes.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Pourquoi, Dieu, nous rejet<u>e</u>r sans fin ?

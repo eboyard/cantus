@@ -1,4 +1,6 @@
 <!-- titre: Ô Père, je suis ton enfant -->
+<!-- auteur: Bassieux -->
+<!-- compositeur: Jean Humenry -->
 
 <!-- ordre: R C1 R C2 R C3 R C4 R C5 P1 -->
 

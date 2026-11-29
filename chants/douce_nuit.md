@@ -1,4 +1,6 @@
 <!-- titre: Douce nuit -->
+<!-- auteur: Joseph Mohr -->
+<!-- compositeur: Franz Xaver Gruber -->
 
 Douce nuit, sainte nuit !
 Dans les cieux ! L'astre luit.

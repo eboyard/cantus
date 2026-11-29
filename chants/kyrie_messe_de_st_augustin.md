@@ -1,4 +1,6 @@
 <!-- titre: Messe de Saint Augustin - Kyrie -->
+<!-- auteur: AELF ; Liturgie romaine -->
+<!-- compositeur: Communauté de l'Emmanuel (B. Carraud) -->
 
 Seigneur Jésus envoyé par le Père pour guérir et sauver tous les hommes : prends pitié de nous !  
 **Kyrie Kyrie eleison !** (bis)

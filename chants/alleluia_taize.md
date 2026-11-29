@@ -1,4 +1,6 @@
 <!-- titre: Alléluia dit de Taizé -->
+<!-- auteur: Anonyme -->
+<!-- compositeur: Pierre Damon -->
 <!-- ordre: R C1 R -->
 
 <!-- refrain -->

@@ -1,4 +1,6 @@
 <!-- titre: Louange et gloire à ton Nom -->
+<!-- auteur: Communauté de l'Emmanuel (E. Baranger) -->
+<!-- compositeur: Communauté de l'Emmanuel (E. Baranger) -->
 
 <!-- ordre: C1 R C2 R C3 R C4 R -->
 

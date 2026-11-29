@@ -1,4 +1,6 @@
 <!-- titre: Ô Père, Dieu du ciel et de la terre -->
+<!-- auteur: Communauté de l'Emmanuel (Rohan Lobo) -->
+<!-- compositeur: Communauté de l'Emmanuel (Rohan Lobo) -->
 
 <!-- ordre: R C1 R C2 R P1 -->
 

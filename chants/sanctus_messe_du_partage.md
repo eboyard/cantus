@@ -1,4 +1,6 @@
 <!-- titre: Messe du Partage - Saint le Seigneur -->
+<!-- auteur: AELF -->
+<!-- compositeur: Étienne Daniel ; Pascal Daniel -->
 
 **Saint, saint, saint, le Seigneur,**
 **Dieu de l'univers.**

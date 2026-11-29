@@ -1,4 +1,6 @@
 <!-- titre: Acclamez votre Dieu -->
+<!-- auteur: Communauté de l'Emmanuel (B. Carraud) -->
+<!-- compositeur: Communauté de l'Emmanuel (B. Carraud) -->
 
 <!-- refrain -->
 **Acclamez votre Dieu, sur toute la terre,**

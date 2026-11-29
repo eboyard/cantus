@@ -1,4 +1,6 @@
 <!-- titre: Bethel - Anamnèse -->
+<!-- auteur: Jean-Marie Woehl ; Alain Christophe ; Odile de Galard ; Damien Gaumont -->
+<!-- compositeur: Jean-Marie Woehl ; Alain Christophe ; Odile de Galard ; Damien Gaumont -->
 
 <!-- ordre: R C1 R -->
 

@@ -1,4 +1,6 @@
 <!-- titre:  Habiter le seuil de ta maison-->
+<!-- auteur: Communauté du Chemin Neuf -->
+<!-- compositeur: Communauté du Chemin Neuf -->
 
 <!-- ordre: R C1 R C2 R C3 R -->
 

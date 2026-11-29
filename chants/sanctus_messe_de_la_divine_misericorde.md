@@ -1,4 +1,6 @@
 <!-- titre: Messe de la Divine Miséricorde - Sanctus -->
+<!-- auteur: AELF -->
+<!-- compositeur: Communauté de l'Emmanuel (L.-E. de Labarthe) -->
 
 <!-- ordre: R C1 P1 C2 P1 -->
 

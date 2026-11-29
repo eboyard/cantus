@@ -1,4 +1,6 @@
 <!-- titre:  Psaume 22 23 -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 
 Le Seigneur est mon berger :
 je ne manque de rien.

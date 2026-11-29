@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 103 — Quelle profusion dans tes œuvres ! -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_103_Quelle_profusion_dans_tes_oeuvres.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Bénis le Seigne<u>u</u>r, ô mon âme ;

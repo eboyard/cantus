@@ -1,4 +1,6 @@
 <!-- titre: Il est temps de quitter vos tombeaux -->
+<!-- auteur: Communauté de l'Emmanuel (V. Hendricks) -->
+<!-- compositeur: Communauté de l'Emmanuel (V. Hendricks) -->
 
 <!-- refrain -->
 Il est temps de quitter vos tombeaux,

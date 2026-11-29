@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 77 — Qu’ils n’oublient pas... -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_77_Qu_ils_n_oublient_pas.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Écoute ma l<u>o</u>i, ô mon peuple,

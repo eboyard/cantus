@@ -1,4 +1,6 @@
 <!-- titre: Ô Éternel -->
+<!-- auteur: Communauté du Chemin Neuf (C. Brun) -->
+<!-- compositeur: Mélodie hébraïque traditionnelle -->
 
 <!-- ordre: C1 R C2 R -->
 

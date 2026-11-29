@@ -16,7 +16,7 @@ from scripts.song_editor import SongDraft, load_song, parse_song, save_song, ser
 class SongEditorTests(unittest.TestCase):
     def test_metadata_preserves_order_and_does_not_enter_projection(self):
         lyrics = "<!-- ordre: C1 R -->\n<!-- refrain -->\nRefrain\n---\n<!-- couplet: C1 -->\nCouplet"
-        draft = SongDraft("Été", lyrics, "Auteur", "Do Sol\nFa Do", "Do", "Licence\nSource")
+        draft = SongDraft("Été", lyrics, "Auteur", "Do Sol\nFa Do", "Do", "Licence\nSource", composer="Compositeur")
         document = serialize_song(draft)
         self.assertEqual(parse_song(document), draft)
         self.assertEqual(build_slides(document), ["Couplet", "Refrain"])
@@ -26,12 +26,15 @@ class SongEditorTests(unittest.TestCase):
             with self.subTest(song=path.name):
                 document = path.read_text(encoding="utf-8-sig")
                 draft = parse_song(document, path.stem)
+                self.assertEqual(parse_song(serialize_song(draft)), draft)
                 self.assertEqual(build_slides(serialize_song(draft)), build_slides(document))
 
     def test_invalid_draft_is_rejected(self):
         for draft in (SongDraft("", "texte"), SongDraft("A\nB", "texte"),
                       SongDraft("Titre", ""), SongDraft("Titre", "<!-- ordre: C2 -->\nTexte"),
-                      SongDraft("Titre", "Texte", information="-->\nTexte")):
+                      SongDraft("Titre", "Texte", information="-->\nTexte"),
+                      SongDraft("Titre", "Texte", composer="-->\nTexte"),
+                      SongDraft("Titre", "<!-- compositeur: Nom -->\nTexte")):
             with self.subTest(draft=draft), self.assertRaises(ValueError):
                 serialize_song(draft)
 
@@ -79,7 +82,7 @@ class SongEditorTests(unittest.TestCase):
                 next(button for button in app.button if button.label == "Modifier").click().run()
                 app.text_input(key="song_edit_password").set_value("code-test")
                 self.assertEqual([field.label for field in app.text_input],
-                                 ["Rechercher un chant par titre ou paroles", "Code de publication"])
+                                 ["Rechercher un chant par titre, paroles, auteur ou compositeur", "Code de publication"])
                 self.assertEqual([field.label for field in app.text_area], ["Contenu Markdown"])
                 original = song.read_text(encoding="utf-8")
                 self.assertEqual(app.text_area[0].value, original)

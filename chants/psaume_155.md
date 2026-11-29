@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 155 — Dieu m’a délivré des prédateurs -->
+<!-- auteur: Traduction du texte biblique à préciser -->
+<!-- compositeur: Pas de compositeur identifié -->
 <!-- informations: "https://psautier.org/Psaume_155_Dieu_m_a_delivre_des_predateurs.html\nLe texte original est en syriaque, conservé dans des manuscrits chrétiens orientaux, qui présente des parallèles avec des manuscrits trouvés à Qumrân et certaines traditions juives anciennes. Traduit de l’anglais par Alexandre Vialle, d’après : William Wright, Some Apocryphal Psalms in Syriac, in Proceedings of the Society of Biblical Archaeology, vol. 9 (1886–1887), pp. 257–258, 264–266." -->
 
 Louez le Seigneur, vous toutes les nations ;

@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 39 — Voici, je viens -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_39_Voici_je_viens.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 D’un gr<u>a</u>nd espoir

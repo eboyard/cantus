@@ -1,4 +1,6 @@
 <!-- titre: Si le Père vous appelle -->
+<!-- auteur: Didier Rimaud -->
+<!-- compositeur: Jacques Berthier -->
 
 <!-- ordre: C1 R C2 R C3 R C4 R C5 R -->
 

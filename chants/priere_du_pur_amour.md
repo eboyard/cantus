@@ -1,4 +1,6 @@
 <!-- titre: Prière du pur amour -->
+<!-- auteur: Communauté de l'Emmanuel -->
+<!-- compositeur: Communauté de l'Emmanuel -->
 
 <!-- refrain -->
 Je vous aime, ô mon Dieu,

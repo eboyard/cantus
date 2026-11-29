@@ -1,4 +1,6 @@
 <!-- titre: Ce que Dieu a choisi -->
+<!-- auteur: À identifier (titre seul insuffisant) -->
+<!-- compositeur: À identifier (titre seul insuffisant) -->
 
 Ce qu'il y a de fou dans le monde
 Voilà ce que Dieu a choisi

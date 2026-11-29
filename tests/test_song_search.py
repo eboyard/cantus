@@ -10,6 +10,28 @@ from ui_helpers import preparation_value, set_preparation_value
 
 
 class SongSearchTests(unittest.TestCase):
+    def test_carnet_search_matches_credits_and_refreshes_after_edit(self):
+        with TemporaryDirectory() as directory:
+            song = Path(directory) / "chant.md"
+            song.write_text('<!-- auteur: Hélène Martin -->\n<!-- compositeur: "Jacques Berthier" -->\n'
+                            '<!-- informations: Source privée -->\nParoles du chant', encoding="utf-8-sig")
+            catalog = {"song": ("Chant", song)}
+            with patch("app.song_catalog", return_value=catalog):
+                app = AppTest.from_string("from app import show_lyrics\nshow_lyrics()").run()
+                for query in ("HELENE MARTIN", "berthier"):
+                    app.text_input(key="lyrics_search").set_value(query).run()
+                    self.assertFalse(app.exception)
+                    self.assertEqual(app.selectbox(key="lyrics_song").options, ["Chant"])
+                app.selectbox(key="lyrics_song").select("song").run()
+                self.assertIn("Compositeur : Jacques Berthier", [item.value for item in app.caption])
+                app.text_input(key="lyrics_search").set_value("Source privée").run()
+                self.assertEqual(app.selectbox(key="lyrics_song").options, [])
+                song.write_text("<!-- compositeur: Autre nom -->\nParoles du chant", encoding="utf-8")
+                app.text_input(key="lyrics_search").set_value("berthier").run()
+                self.assertEqual(app.selectbox(key="lyrics_song").options, [])
+                app.text_input(key="lyrics_search").set_value("autre nom").run()
+                self.assertEqual(app.selectbox(key="lyrics_song").options, ["Chant"])
+
     def test_phrase_search_ignores_formatting_and_metadata(self):
         with TemporaryDirectory() as directory:
             song = Path(directory) / "chant.md"

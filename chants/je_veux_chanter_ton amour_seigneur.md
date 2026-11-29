@@ -1,4 +1,6 @@
 <!-- titre: Je veux chanter ton amour Seigneur -->
+<!-- auteur: Marc Dannaud -->
+<!-- compositeur: Marc Dannaud -->
 
 <!-- ordre: R C1 R C2 -->
 

@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 22 — Tu es avec moi -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_22_Tu_es_avec_moi.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Le Seigne<u>u</u>r est mon berger :

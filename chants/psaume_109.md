@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 109 — Siège à ma droite -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_109_Siege_a_ma_droite.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Oracle du Seigne<u>u</u>r à mon seigneur :

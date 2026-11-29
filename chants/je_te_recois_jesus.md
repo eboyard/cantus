@@ -1,4 +1,6 @@
 <!-- titre: Je te reçois, Jésus -->
+<!-- auteur: Marie-Françoise Penhard ; Michel Penhard -->
+<!-- compositeur: Marie-Françoise Penhard ; Michel Penhard -->
 
 <!-- refrain -->
 Je te reçois, Jésus, dans cette hostie,

@@ -1,4 +1,6 @@
 <!-- titre: Messe de St Augustin - Gloria -->
+<!-- auteur: AELF -->
+<!-- compositeur: Communauté de l'Emmanuel (B. Carraud) -->
 
 **Gloria gloria in excelsis Deo... (bis)**
 Et paix sur la terre aux hommes qu’Il aime  

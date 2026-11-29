@@ -1,5 +1,7 @@
 <!-- type: Prières universelles -->
 <!-- titre: Toi qui es Lumière -->
+<!-- auteur: Raymond Fau -->
+<!-- compositeur: Raymond Fau -->
 <!-- refrain -->
 Toi qui es lumière, Toi qui es l'amour,
 Mets dans nos ténèbres, ton Esprit d'amour.

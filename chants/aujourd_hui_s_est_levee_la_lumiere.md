@@ -1,4 +1,6 @@
 <!-- titre: Aujourd'hui s'est levée la lumière -->
+<!-- auteur: Thierry Malet -->
+<!-- compositeur: Communauté de l'Emmanuel (F. Tillet) -->
 
 <!-- refrain -->
 Aujourd'hui s'est levée la lumière,

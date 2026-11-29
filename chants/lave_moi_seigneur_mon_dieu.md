@@ -1,4 +1,6 @@
 <!-- titre: Lave-moi, Seigneur mon Dieu -->
+<!-- auteur: Communauté de l'Emmanuel (M.-C. Petit) ; AELF -->
+<!-- compositeur: M.-C. Petit ; Claire Lebert-Lauvergne -->
 
 <!-- refrain -->
 Lave-moi, Seigneur mon Dieu,

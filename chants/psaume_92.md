@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 92 — Depuis toujours, tu es -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_92_Depuis_toujours_tu_es.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Le Seigne<u>u</u>r est roi ;

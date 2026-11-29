@@ -1,4 +1,6 @@
 <!-- titre: Devenez ce que vous recevez -->
+<!-- auteur: Jean-Louis Fradon -->
+<!-- compositeur: Bruno Ben -->
 
 <!-- refrain -->
 Devenez ce que vous recevez,

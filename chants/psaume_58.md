@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 58 — Des meurtriers, sauve-moi -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_58_Des_meurtriers_sauve-moi.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Délivre-moi de mes ennem<u>i</u>s, mon Dieu ;

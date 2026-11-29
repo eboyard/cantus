@@ -1,4 +1,6 @@
 <!-- titre: Ouvrez vos cœurs -->
+<!-- auteur: À identifier (titre seul insuffisant) -->
+<!-- compositeur: À identifier (titre seul insuffisant) -->
 
 Ouvrez vos cœurs au souffle de Dieu ;
 Sa vie se greffe aux âmes qu'il touche ;

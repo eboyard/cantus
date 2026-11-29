@@ -1,4 +1,6 @@
 <!-- titre: Messe des pèlerins - Saint, le Seigneur, Dieu de l'univers -->
+<!-- auteur: AELF ; Benoît Gschwind -->
+<!-- compositeur: Michel Wackenheim -->
 
 **Saint ! Saint ! Saint, le Seigneur,**
 **Dieu de l'univers !**

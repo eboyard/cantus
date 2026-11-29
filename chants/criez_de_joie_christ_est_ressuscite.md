@@ -1,4 +1,6 @@
 <!-- titre: Criez de joie, Christ est ressuscité -->
+<!-- auteur: Cissy Suijkerbuijk ; Communauté de l'Emmanuel (E. Perrot) -->
+<!-- compositeur: Cissy Suijkerbuijk ; Communauté de l'Emmanuel (E. Perrot) -->
 
 <!-- refrain -->
 **Criez de joie, Christ est ressuscité !**

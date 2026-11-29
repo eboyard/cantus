@@ -1,4 +1,6 @@
 <!-- titre: Ô Seigneur, je viens vers Toi -->
+<!-- auteur: À identifier (titre seul insuffisant) -->
+<!-- compositeur: À identifier (titre seul insuffisant) -->
 
 <!-- refrain -->
 Ô Seigneur, je viens vers Toi,

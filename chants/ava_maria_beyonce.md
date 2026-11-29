@@ -1,4 +1,6 @@
 <!-- titre: Ave Maria - Beyonce -->
+<!-- auteur: Beyoncé Knowles ; Amanda Ghost ; Ian Dench ; Makeba Riddick ; Tor Erik Hermansen ; Mikkel S. Eriksen -->
+<!-- compositeur: Beyoncé Knowles ; Amanda Ghost ; Ian Dench ; Makeba Riddick ; Tor Erik Hermansen ; Mikkel S. Eriksen -->
 
 She was lost in so many different ways
 Out in the darkness with no guide

@@ -1,4 +1,6 @@
 <!-- titre: Mon Père, je m'abandonne à toi -->
+<!-- auteur: Charles de Foucauld -->
+<!-- compositeur: Communauté de l'Emmanuel (J.-F. Léost) -->
 
 <!-- ordre: C1 R C2 R -->
 

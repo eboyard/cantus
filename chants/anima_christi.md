@@ -1,4 +1,6 @@
 <!-- titre: Anima Christi -->
+<!-- auteur: Anonyme -->
+<!-- compositeur: Jacques Berthier -->
 
 <!-- refrain -->
 Anima Christi, sanctifica me.

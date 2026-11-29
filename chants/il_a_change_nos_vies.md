@@ -1,4 +1,6 @@
 <!-- titre: Il a changé nos vies -->
+<!-- auteur: Communauté de l'Emmanuel -->
+<!-- compositeur: Communauté de l'Emmanuel -->
 
 <!-- refrain -->
 **Il a changé nos vies, il a changé nos cœurs,**

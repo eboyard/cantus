@@ -1,4 +1,6 @@
 <!-- titre: Entends la prière -->
+<!-- auteur: Benoît Gschwind (titre complet à confirmer) -->
+<!-- compositeur: Bertrand Bayle -->
 
 **Entends la prière**
 **d'un peuple qui peine,**

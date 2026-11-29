@@ -1,4 +1,6 @@
 <!-- titre: Je te loue avec mon cœur -->
+<!-- auteur: À identifier (titre seul insuffisant) -->
+<!-- compositeur: À identifier (titre seul insuffisant) -->
 <!-- ordre: R C1 P1 P2 -->
 
 <!-- refrain -->

@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 132 — Vivre ensemble, être unis -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_132_Vivre_ensemble_etre_unis.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Oui, il est bon, il est do<u>u</u>x pour des frères &#42;

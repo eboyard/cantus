@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 19 — Il donne la victoire à son messie -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_19_Il_donne_la_victoire_a_son_messie.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Que le Seigneur te réponde au jo<u>u</u>r de détresse,

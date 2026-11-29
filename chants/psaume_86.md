@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 86 — En toi, ville de Dieu, toutes nos sources -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_86_En_toi_ville_de_Dieu_toutes_nos_sources.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Elle est fondée sur les mont<u>a</u>gnes saintes. †

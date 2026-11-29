@@ -1,4 +1,6 @@
 <!-- titre: Rien que pour aujourd'hui -->
+<!-- auteur: Communauté de l'Emmanuel (B. Carraud),Communauté de l'Emmanuel (G. Pradère) -->
+<!-- compositeur: Communauté de l'Emmanuel (B. Carraud) -->
 
 <!-- refrain -->
 Rien que pour aujourd'hui, viens régner en mon cœur !

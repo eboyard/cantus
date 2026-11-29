@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 72 — Longtemps, j’ai cherché à savoir -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_72_Longtemps_j_ai_cherche_a_savoir.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Vraiment, Dieu est b<u>o</u>n pour Israël,

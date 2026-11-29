@@ -1,4 +1,6 @@
 <!-- titre: N'aie pas peur -->
+<!-- auteur: Georges Lefebvre -->
+<!-- compositeur: Georges Lefebvre -->
 
 <!-- refrain -->
 N'aie pas peur,

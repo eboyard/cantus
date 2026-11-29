@@ -1,4 +1,6 @@
 <!-- titre:  Que vive mon âme à te louer -->
+<!-- auteur: Bénédicte Ducatel -->
+<!-- compositeur: Bénédicte Ducatel -->
 
 <!-- refrain -->
 Que vive mon âme à te louer !

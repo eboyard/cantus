@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 3 — Du Seigneur vient le salut -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_3_Du_Seigneur_vient_le_salut.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Seigneur, qu’ils sont nombre<u>u</u>x mes adversaires,

@@ -1,4 +1,6 @@
 <!-- titre: Messe Gloire à ton Nom - Agneau de Dieu -->
+<!-- auteur: AELF ; Marie-Louise Valentin -->
+<!-- compositeur: Marie-Louise Valentin -->
 
 Agneau de Dieu, qui enlèves le péché du monde,
 prends pitié de nous.

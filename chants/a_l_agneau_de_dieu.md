@@ -1,4 +1,6 @@
 <!-- titre: À l'Agneau de Dieu -->
+<!-- auteur: Claude Duchesneau ; Communauté du Chemin Neuf ; Claude Bernard -->
+<!-- compositeur: Claude Duchesneau ; Communauté du Chemin Neuf ; Michel Wackenheim -->
 
 <!-- refrain -->
 À l'Agneau de Dieu soit la gloire,

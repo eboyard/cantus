@@ -1,4 +1,6 @@
 <!-- titre: Naître et renaître -->
+<!-- auteur: Georges Lefebvre -->
+<!-- compositeur: Georges Lefebvre -->
 
 <!-- refrain -->
 Naître et renaître,

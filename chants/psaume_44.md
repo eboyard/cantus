@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 44 — Ton Dieu t’a consacré -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_44_Ton_Dieu_t_a_consacre.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 D’heureuses paroles jaill<u>i</u>ssent de mon cœur

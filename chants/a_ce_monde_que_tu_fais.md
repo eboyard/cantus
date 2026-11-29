@@ -1,4 +1,6 @@
 <!-- titre: À ce monde que tu fais -->
+<!-- auteur: Didier Rimaud -->
+<!-- compositeur: Christian Métayer ; Jacques Berthier -->
 
 <!-- refrain -->
 Viennent les cieux nouveaux et la nouvelle terre

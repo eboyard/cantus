@@ -1,4 +1,6 @@
 <!-- titre: Changez vos cœurs -->
+<!-- auteur: Jean-Paul Lécot -->
+<!-- compositeur: Jean-Paul Lécot -->
 
 <!-- refrain -->
 Changez vos cœurs, croyez à la bonne nouvelle.

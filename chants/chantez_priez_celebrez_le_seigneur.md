@@ -1,4 +1,6 @@
 <!-- titre: Chantez, priez, célébrez le Seigneur -->
+<!-- auteur: Hubert Bourel -->
+<!-- compositeur: Hubert Bourel -->
 
 <!-- ordre: R C1 R C2 -->
 

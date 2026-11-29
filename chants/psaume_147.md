@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 147 — Pas un peuple qu’il ait ainsi traité -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_147_Pas_un_peuple_qu_il_ait_ainsi_traite.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Glorifie le Seigne<u>u</u>r, Jérusalem !

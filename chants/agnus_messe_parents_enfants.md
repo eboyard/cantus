@@ -1,4 +1,6 @@
 <!-- titre: Messe pour les parents et les enfants - Agnus -->
+<!-- auteur: AELF -->
+<!-- compositeur: Christophe Morandeau -->
 
 <!-- ordre: C1 C1 C2 -->
 

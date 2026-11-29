@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 129 — Près du Seigneur, abonde le rachat -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_129_Pres_du_Seigneur_abonde_le_rachat.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Des profondeurs je crie vers t<u>o</u>i, Seigneur,

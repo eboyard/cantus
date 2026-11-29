@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 56 — Que ta gloire domine la terre -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_56_Que_ta_gloire_domine_la_terre.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Pitié, mon Die<u>u</u>, pitié pour moi !

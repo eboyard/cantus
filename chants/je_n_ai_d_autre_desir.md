@@ -1,4 +1,6 @@
 <!-- titre: Je n'ai d'autre désir -->
+<!-- auteur: Communauté du Chemin Neuf -->
+<!-- compositeur: Communauté du Chemin Neuf -->
 
 <!-- couplet: C1 -->
 Je n'ai d'autre désir que de t'appartenir,

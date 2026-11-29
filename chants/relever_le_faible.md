@@ -1,4 +1,6 @@
 <!-- titre: Relever le faible -->
+<!-- auteur: Benjamin et Thomas Pouzin -->
+<!-- compositeur: Benjamin et Thomas Pouzin -->
 
 <!-- refrain -->
 Tu viens relever le faible,

@@ -1,4 +1,6 @@
 <!-- titre: Viens, Saint-Esprit -->
+<!-- auteur: Elisabeth Bourbouze ; Fonds commun -->
+<!-- compositeur: Elisabeth Bourbouze ; Jacques Berthier -->
 
 Viens, Saint-Esprit,
 viens par ton vent remplir le temple que je suis.

@@ -1,4 +1,6 @@
 <!-- titre: Je te donne tout -->
+<!-- auteur: À identifier (titre seul insuffisant) -->
+<!-- compositeur: À identifier (titre seul insuffisant) -->
 
 <!-- refrain -->
 Mon coeur est tout à toi,

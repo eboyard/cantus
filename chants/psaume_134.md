@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 134 — Tout ce que veut le Seigneur, il le fait -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_134_Tout_ce_que_veut_le_Seigneur_il_le_fait.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Alléluia !

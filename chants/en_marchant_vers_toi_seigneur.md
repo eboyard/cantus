@@ -1,4 +1,6 @@
 <!-- titre: En marchant vers Toi, Seigneur -->
+<!-- auteur: Jean-Paul Lécot -->
+<!-- compositeur: Jean-Paul Lécot -->
 
 <!-- refrain -->
 En marchant vers toi, Seigneur,

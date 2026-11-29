@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 117 — Le jour que le Seigneur a fait -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_117_Le_jour_que_le_Seigneur_a_fait.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Alléluia !

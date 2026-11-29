@@ -1,4 +1,6 @@
 <!-- titre: Souffle, souffle de Dieu -->
+<!-- auteur: Patti Ridings ; Didier Rimaud -->
+<!-- compositeur: Patti Ridings ; Jacques Berthier -->
 
 <!-- refrain -->
 Souffle, souffle de Dieu,

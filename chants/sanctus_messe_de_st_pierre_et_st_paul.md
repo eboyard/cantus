@@ -1,4 +1,6 @@
 <!-- titre: Messe de St Pierre et St Paul - Saint le Seigneur -->
+<!-- auteur: AELF ; Patrick Richard -->
+<!-- compositeur: Patrick Richard -->
 
 **Saint ! Saint ! Le Seigneur,**
 **Dieu de l'univers !**

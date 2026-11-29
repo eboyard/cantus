@@ -1,4 +1,6 @@
 <!-- titre: Messe du Partage - Doxologie -->
+<!-- auteur: AELF -->
+<!-- compositeur: Étienne Daniel ; Pascal Daniel -->
 
 Par lui, avec lui et en lui,
 **Amen !**

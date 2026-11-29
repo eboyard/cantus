@@ -1,4 +1,6 @@
 <!-- titre: Comme lui -->
+<!-- auteur: Robert Lebel -->
+<!-- compositeur: Robert Lebel -->
 
 <!-- refrain -->
 Comme lui, savoir dresser la table,

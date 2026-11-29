@@ -1,4 +1,6 @@
 <!-- titre: Seigneur Jésus, lumière des nations (Kyrie) -->
+<!-- auteur: Bénédictines du Sacré-Cœur de Montmartre -->
+<!-- compositeur: Philippe Robert -->
 
 Seigneur Jésus, lumière des nations
 annoncée par les prophètes :

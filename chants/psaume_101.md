@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 101 — Ils passent. Tu demeures -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_101_Ils_passent_Tu_demeures.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Seigneur, ent<u>e</u>nds ma prière :

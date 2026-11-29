@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 123 — Le filet s’est rompu -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_123_Le_filet_s_est_rompu.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Sans le Seigneur qui ét<u>a</u>it pour nous,

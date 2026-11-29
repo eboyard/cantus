@@ -1,4 +1,6 @@
 <!-- titre: Saint le Seigneur (Louange eucharistique C 230, Messe de la Louange) -->
+<!-- auteur: Claude Bernard -->
+<!-- compositeur: Bertrand Bayle -->
 
 <!-- ordre: P1 C1 P1 C2 P1 -->
 

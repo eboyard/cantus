@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 37 — Ne m’abandonne jamais -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_37_Ne_m_abandonne_jamais.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Seigneur, corrige-m<u>o</u>i sans colère

@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 48 — L’homme comblé ne dure pas -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_48_L_homme_comble_ne_dure_pas.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Écoutez cec<u>i</u>, tous les peuples,

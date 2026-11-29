@@ -1,4 +1,6 @@
 <!-- titre: Messe de la grâce - Kyrie -->
+<!-- auteur: Glorious -->
+<!-- compositeur: Glorious -->
 <!-- ordre: C1 C2 C1 -->
 
 <!-- couplet: C1 -->

@@ -1,4 +1,6 @@
 <!-- titre: Vous qui avez soif, venez à moi -->
+<!-- auteur: Communauté de l'Emmanuel (M. Wittal) -->
+<!-- compositeur: Communauté de l'Emmanuel (M. Wittal) -->
 
 <!-- refrain -->
 Vous qui avez soif,

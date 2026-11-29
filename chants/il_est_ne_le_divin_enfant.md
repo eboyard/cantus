@@ -1,4 +1,6 @@
 <!-- titre: Il est né le divin enfant -->
+<!-- auteur: Traditionnel ; Anonyme -->
+<!-- compositeur: Traditionnel ; Anonyme,André Gouzes -->
 
 <!-- ordre: R C1 R -->
 

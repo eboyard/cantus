@@ -1,4 +1,6 @@
 <!-- titre: Béatitudes -->
+<!-- auteur: Pierre Pradelles ; Mannick ; AELF (Association Épiscopale de Liturgie Francophone) ; Noël Colombier ; Gertrude Miglietti -->
+<!-- compositeur: Pierre Pradelles ; Jo Akepsimas ; David Julien ; Noël Colombier ; Christian Metayer -->
 
 <!-- couplet: C1 -->
 Le Royaume appartient aux humbles gens,

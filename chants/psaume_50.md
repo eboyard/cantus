@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 50 — Renouvelle mon esprit -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_50_Renouvelle_mon_esprit.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Pitié pour moi, mon Die<u>u</u>, dans ton amour,

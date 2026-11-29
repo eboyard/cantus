@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 27 — Ne reste pas sans me répondre -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_27_Ne_reste_pas_sans_me_repondre.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Seigneur, mon rocher, c’est t<u>o</u>i que j’appelle : †

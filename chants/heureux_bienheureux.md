@@ -1,4 +1,6 @@
 <!-- titre: Heureux, bienheureux (Béatitudes) -->
+<!-- auteur: Communauté de l'Emmanuel -->
+<!-- compositeur: Communauté de l'Emmanuel -->
 
 <!-- refrain -->
 Heureux, bienheureux

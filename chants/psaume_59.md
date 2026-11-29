@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 59 — Porte-nous secours dans l’épreuve -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_59_Porte-nous_secours_dans_l_epreuve.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Dieu, tu nous as rejet<u>é</u>s, brisés ;

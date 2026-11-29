@@ -1,4 +1,6 @@
 <!-- titre: Le Seigneur est ma lumière -->
+<!-- auteur: Frère Jean-Baptiste Du Jonchay,Fraternité de Tibériade ; AELF (Association Épiscopale de Liturgie Francophone) ; AELF (Association Épiscopale de Liturgie Francophone) ; AELF (Association Épiscopale de Liturgie Francophone) ; AELF (Association Épiscopale de Liturgie Francophone) ; AELF (Association Épiscopale de Liturgie Francophone) ; AELF (Association Épiscopale de Liturgie Francophone) -->
+<!-- compositeur: Frère Jean-Baptiste Du Jonchay,Fraternité de Tibériade ; Jacques Berthier ; Michel Wackenheim ; John S. Craven ; Jean-Marc Duménil ; Paul Décha,Jean-Paul Lécot ; André Gouzes -->
 
 <!-- refrain -->
 Le Seigneur est ma lumière et mon salut,

@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 79 — Fais-nous revenir -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 
 Berger d’Israël, écoute,
 resplendis au-dessus des Kéroubim !

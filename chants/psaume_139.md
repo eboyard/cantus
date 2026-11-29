@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 139 — Contre l’homme violent, défends-moi -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_139_Contre_l_homme_violent_defends-moi.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Délivre-moi, Seigneur, de l’h<u>o</u>mme mauvais,

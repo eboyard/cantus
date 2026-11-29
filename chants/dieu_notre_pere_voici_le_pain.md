@@ -1,4 +1,6 @@
 <!-- titre: Dieu notre Père, voici le pain -->
+<!-- auteur: Grégory Notebaert -->
+<!-- compositeur: Grégory Notebaert -->
 
 Dieu notre Père, voici le pain.
 Dieu notre Père, voici le vin.

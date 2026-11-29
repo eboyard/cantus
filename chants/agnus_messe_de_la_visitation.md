@@ -1,4 +1,6 @@
 <!-- titre: Messe de la Visitation - Agnus -->
+<!-- auteur: AELF -->
+<!-- compositeur: Communauté de l'Emmanuel -->
 
 <!-- ordre: C1 C1 C2 -->
 

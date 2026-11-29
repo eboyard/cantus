@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 9a — Tu as jugé avec justice -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_9a_Tu_as_juge_avec_justice.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 De tout mon cœur, Seigne<u>u</u>r, je rendrai grâce,

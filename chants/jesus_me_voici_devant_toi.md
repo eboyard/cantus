@@ -1,4 +1,6 @@
 <!-- titre: Jésus, me voici devant toi -->
+<!-- auteur: Jean-Claude Gianadda -->
+<!-- compositeur: Jean-Claude Gianadda -->
 
 <!-- refrain -->
 Jésus, me voici devant toi

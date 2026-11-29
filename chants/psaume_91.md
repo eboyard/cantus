@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 91 — Tes œuvres me comblent de joie -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_91_Tes_oeuvres_me_comblent_de_joie.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Qu’il est bon de rendre gr<u>â</u>ce au Seigneur,

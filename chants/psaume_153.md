@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 153 — Délivre-moi et enseigne-moi ta loi -->
+<!-- auteur: Traduction du texte biblique à préciser -->
+<!-- compositeur: Pas de compositeur identifié -->
 <!-- informations: "https://psautier.org/Psaume_153_Delivre-moi_et_enseigne-moi_ta_loi.html\nLe texte original est en syriaque, conservé dans des manuscrits chrétiens orientaux, qui présente des parallèles avec des manuscrits trouvés à Qumrân et certaines traditions juives anciennes. Traduit de l’anglais par Alexandre Vialle, d’après : William Wright, Some Apocryphal Psalms in Syriac, in Proceedings of the Society of Biblical Archaeology, vol. 9 (1886–1887), pp. 257–258, 264–266" -->
 
 Ô Seigneur, je t’ai crié ; écoute-moi.

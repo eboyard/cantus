@@ -1,4 +1,6 @@
 <!-- titre: Messe de Saint François-Xavier - Kyrie -->
+<!-- auteur: Communauté du Chemin Neuf ; Patricia Lebrun -->
+<!-- compositeur: Communauté du Chemin Neuf ; Patricia Lebrun -->
 
 Pardonne-moi, Seigneur, j'ai renié ton Nom,
 Pardonne-moi, Seigneur, j'ai quitté ta maison,

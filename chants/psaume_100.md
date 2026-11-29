@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 100 — Par le chemin le plus parfait -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_100_Par_le_chemin_le_plus_parfait.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Je chanterai just<u>i</u>ce et bonté : &#42;

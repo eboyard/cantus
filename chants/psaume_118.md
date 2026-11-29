@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 118 — De quel amour j’aime ta loi ! -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_118_De_quel_amour_j_aime_ta_loi.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Heureux les hommes int<u>è</u>gres dans leurs voies

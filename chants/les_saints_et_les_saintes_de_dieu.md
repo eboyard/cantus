@@ -1,4 +1,6 @@
 <!-- titre: Les saints et les saintes de Dieu -->
+<!-- auteur: Communauté de l'Emmanuel (I. Izzi) -->
+<!-- compositeur: Communauté de l'Emmanuel (I. Izzi) -->
 
 <!-- refrain -->
 Les saints et les saintes de Dieu

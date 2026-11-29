@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 43 — Ne nous rejette pas -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_43_Ne_nous_rejette_pas.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Dieu, nous av<u>o</u>ns entendu dire, †

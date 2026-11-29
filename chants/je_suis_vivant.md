@@ -1,4 +1,6 @@
 <!-- titre: Je suis vivant -->
+<!-- auteur: Mannick -->
+<!-- compositeur: Michel Wackenheim -->
 
 <!-- refrain -->
 Je suis vivant, voyez mes mains, touchez mes plaies.

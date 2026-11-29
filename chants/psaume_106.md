@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 106 — Reconnaître l’amour du Seigneur -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_106_Reconnaitre_l_amour_du_Seigneur.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Alléluia !

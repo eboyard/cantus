@@ -1,4 +1,6 @@
 <!-- titre: Source de tout amour -->
+<!-- auteur: E. Gobilliard ; Communauté de l'Emmanuel (S.-M. Drouineau) -->
+<!-- compositeur: Marco Frisina ; Communauté de l'Emmanuel (S.-M. Drouineau) -->
 
 <!-- ordre: R C1 R C2 R C3 R -->
 

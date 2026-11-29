@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 120 — Le Seigneur, ton gardien -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_120_Le_Seigneur_ton_gardien.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Je lève les ye<u>u</u>x vers les montagnes :

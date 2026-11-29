@@ -1,4 +1,6 @@
 <!-- titre: Que chante pour toi -->
+<!-- auteur: Communauté du Chemin Neuf -->
+<!-- compositeur: Communauté du Chemin Neuf -->
 
 <!-- refrain -->
 Que chante pour toi la bouche des enfants,

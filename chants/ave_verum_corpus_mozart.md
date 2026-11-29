@@ -1,4 +1,6 @@
 <!-- titre: Ave verum corpus (Mozart) -->
+<!-- auteur: Anonyme (texte latin liturgique) -->
+<!-- compositeur: Wolfgang Amadeus Mozart -->
 
 Ave verum corpus natum
 De Maria Virgine,

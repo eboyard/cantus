@@ -1,4 +1,6 @@
 <!-- titre: Mon âme chante le Seigneur (Magnificat) -->
+<!-- auteur: AELF -->
+<!-- compositeur: Compositeur non précisé (plusieurs mises en musique) -->
 <!-- ordre: R C1 C2 C3 C4 C5 C6 C7 C8 -->
 
 <!-- refrain -->

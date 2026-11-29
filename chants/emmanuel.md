@@ -1,4 +1,6 @@
 <!-- titre: Glorious - Emmanuel -->
+<!-- auteur: Glorious -->
+<!-- compositeur: Glorious -->
 
 <!-- ordre: C1 R C2 R -->
 

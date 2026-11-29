@@ -25,7 +25,7 @@ BACKGROUND_COLOR = RGBColor(0, 0, 64)
 FONT_NAME = "Comic Sans MS"
 TITLE_TAG = re.compile(r"^[ \t]*<!--[ \t]*titre[ \t]*:(.*?)-->[ \t]*\r?$", re.MULTILINE | re.IGNORECASE | re.DOTALL)
 METADATA_TAG = re.compile(
-    r"^[ \t]*<!--[ \t]*(auteur|accords|tonalite|informations|type|lecture_avant|lecture_apres|evangile_intro)[ \t]*:([^\r\n]*?)-->[ \t]*\r?$",
+    r"^[ \t]*<!--[ \t]*(auteur|compositeur|accords|tonalite|informations|type|lecture_avant|lecture_apres|evangile_intro)[ \t]*:([^\r\n]*?)-->[ \t]*\r?$",
     re.MULTILINE | re.IGNORECASE,
 )
 

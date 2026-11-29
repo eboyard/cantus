@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 64 — Tu visites la terre -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_64_Tu_visites_la_terre.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Il est bea<u>u</u> de te louer,

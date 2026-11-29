@@ -20,6 +20,7 @@ class SongDraft:
     chords: str = ""
     key: str = ""
     information: str = ""
+    composer: str = ""
 
 
 def parse_song(document: str, fallback_title: str = "") -> SongDraft:
@@ -39,6 +40,7 @@ def parse_song(document: str, fallback_title: str = "") -> SongDraft:
         METADATA_TAG.sub("", TITLE_TAG.sub("", document)).strip(),
         metadata.get("auteur", ""), metadata.get("accords", ""),
         metadata.get("tonalite", ""), metadata.get("informations", ""),
+        metadata.get("compositeur", ""),
     )
 
 
@@ -47,7 +49,7 @@ def serialize_song(draft: SongDraft) -> str:
         raise ValueError("Le titre doit tenir sur une ligne et ne peut pas contenir de commentaire HTML.")
     # Les métadonnées sont des commentaires invisibles dans les exports.
     lines = [f"<!-- titre: {draft.title.strip()} -->"]
-    for name, value in (("auteur", draft.author), ("accords", draft.chords),
+    for name, value in (("auteur", draft.author), ("compositeur", draft.composer), ("accords", draft.chords),
                         ("tonalite", draft.key), ("informations", draft.information)):
         if "<!--" in value or "-->" in value:
             raise ValueError("Les informations du chant ne peuvent pas contenir de commentaire HTML.")

@@ -1,4 +1,6 @@
 <!-- titre: Aimer, c'est tout donner -->
+<!-- auteur: Patrick Richard ; Sainte Thérèse de Lisieux -->
+<!-- compositeur: Jean-Pierre Husson, Patrick Richard ; Gérard Croissant -->
 
 <!-- refrain -->
 Aimer, c'est tout donner,

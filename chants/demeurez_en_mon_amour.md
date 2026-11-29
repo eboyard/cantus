@@ -1,4 +1,6 @@
 <!-- titre: Demeurez en mon amour -->
+<!-- auteur: Sœur Agathe -->
+<!-- compositeur: Sœur Agathe -->
 
 <!-- refrain -->
 Demeurez en mon amour,

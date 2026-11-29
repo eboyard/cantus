@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 124 — Il entoure son peuple -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_124_Il_entoure_son_peuple.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Qui s’appu<u>i</u>e sur le Seigneur

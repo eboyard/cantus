@@ -1,4 +1,6 @@
 <!-- titre: Lumière dans nos vies, Emmanuel -->
+<!-- auteur: Communauté de l'Emmanuel,Communauté de l'Emmanuel (L. Pavageau) -->
+<!-- compositeur: Communauté de l'Emmanuel,Communauté de l'Emmanuel (L. Pavageau) -->
 
 <!-- refrain -->
 Lumière dans nos vies, Emmanuel,

@@ -1,4 +1,6 @@
 <!-- titre: Messe du FRAT - Gloire à Dieu -->
+<!-- auteur: Milon -->
+<!-- compositeur: Jo Akepsimas -->
 
 <!-- ordre: R C1 R C2 R C3 R C4 R -->
 

@@ -1,4 +1,6 @@
 <!-- titre: Préparez, à travers le désert -->
+<!-- auteur: Didier Rimaud -->
+<!-- compositeur: Jacques Berthier -->
 
 <!-- ordre: R C1 R C2 R C3 R C4 R -->
 

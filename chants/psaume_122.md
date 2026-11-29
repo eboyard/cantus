@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 122 — Les yeux levés vers toi -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_122_Les_yeux_leves_vers_toi.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Vers toi j’ai les ye<u>u</u>x levés,

@@ -1,4 +1,6 @@
 <!-- titre: Pardonne-nous encor -->
+<!-- auteur: À identifier (titre seul insuffisant) -->
+<!-- compositeur: À identifier (titre seul insuffisant) -->
 
 <!-- ordre: C1 R C2 R C3 R -->
 

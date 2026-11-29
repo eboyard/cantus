@@ -1,4 +1,6 @@
 <!-- titre: Minuit, Chrétiens -->
+<!-- auteur: Placide Cappeau -->
+<!-- compositeur: Adolphe Adam -->
 
 <!-- couplet: C1 -->
 Minuit, Chrétiens, c'est l'heure solennelle,

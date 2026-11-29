@@ -1,4 +1,6 @@
 <!-- titre: Regardez l'humilité de Dieu -->
+<!-- auteur: A.-S. Rahm -->
+<!-- compositeur: A.-S. Rahm -->
 
 <!-- refrain -->
 Regardez l'humilité de Dieu,

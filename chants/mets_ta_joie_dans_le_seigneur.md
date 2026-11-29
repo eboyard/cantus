@@ -1,4 +1,6 @@
 <!-- titre: Mets ta joie dans le Seigneur -->
+<!-- auteur: Communauté du Chemin Neuf -->
+<!-- compositeur: Mélodie traditionnelle hébraïque -->
 
 <!-- refrain -->
 Mets ta joie dans le Seigneur,

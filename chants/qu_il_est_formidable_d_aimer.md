@@ -1,4 +1,6 @@
 <!-- titre: Qu'il est formidable d'aimer -->
+<!-- auteur: Jean-Claude Gianadda -->
+<!-- compositeur: Jean-Claude Gianadda -->
 
 <!-- ordre: C1 R C2 R C3 R C4 R -->
 

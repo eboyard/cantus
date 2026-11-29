@@ -1,4 +1,6 @@
 <!-- titre: Esprit Saint, Esprit Saint, viens descends ! -->
+<!-- auteur: Communauté du Chemin Neuf ; Philippe Warnier ; Michel Lemasson ; Communauté de l'Emmanuel -->
+<!-- compositeur: Communauté du Chemin Neuf ; Laurent Grzybowski ; Michel Lemasson ; Communauté de l'Emmanuel (P. Marţiu) -->
 
 <!-- refrain -->
 Esprit Saint, Esprit Saint,

@@ -1,4 +1,6 @@
 <!-- titre: Que vienne ton règne -->
+<!-- auteur: Communauté de l'Emmanuel -->
+<!-- compositeur: Communauté de l'Emmanuel -->
 
 <!-- ordre: R C1 P1 R C2 P2 R C3 P3 P4 R -->
 

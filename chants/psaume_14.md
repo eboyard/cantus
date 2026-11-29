@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 14 — Qui séjournera sous ta tente ? -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_14_Qui_sejournera_sous_ta_tente.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Seigneur, qui séjourner<u>a</u> sous ta tente ?

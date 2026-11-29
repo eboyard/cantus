@@ -1,4 +1,6 @@
 <!-- titre: Alléluia (Missa pro Europa) -->
+<!-- auteur: En-Calcat (Frère David) -->
+<!-- compositeur: Jacques Berthier -->
 
 <!-- refrain -->
 **Alléluia, alléluia !**

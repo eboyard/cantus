@@ -1,4 +1,6 @@
 <!-- titre: Geste de paix -->
+<!-- auteur: Pierre Pradelles -->
+<!-- compositeur: Pierre Pradelles -->
 
 La paix, elle aura ton visage,
 La paix, elle aura tous les âges,

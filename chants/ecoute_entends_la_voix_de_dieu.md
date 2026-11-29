@@ -1,4 +1,6 @@
 <!-- titre: Écoute, entends la voix de Dieu -->
+<!-- auteur: Claude Bernard -->
+<!-- compositeur: Jo Akepsimas -->
 
 Écoute,
 entends la voix de Dieu :

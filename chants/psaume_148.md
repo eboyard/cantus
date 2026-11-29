@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 148 — Du haut des cieux, depuis la terre, louez-le -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_148_Du_haut_des_cieux_depuis_la_terre_louez-le.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Alléluia !

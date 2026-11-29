@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 104 — Dieu fidèle à sa parole -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_104_Dieu_fidele_a_sa_parole.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Alléluia !

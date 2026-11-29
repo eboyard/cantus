@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 130 — Comme un petit enfant -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_130_Comme_un_petit_enfant.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Seigneur, je n’ai p<u>a</u>s le cœur fier

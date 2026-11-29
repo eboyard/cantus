@@ -1,4 +1,6 @@
 <!-- titre: Seigneur, que ta Parole -->
+<!-- auteur: Jean Servel -->
+<!-- compositeur: Ya Le Gall,Joseph Marthouret -->
 
 <!-- couplet: C1 -->
 Seigneur, que ta Parole réveille notre foi !

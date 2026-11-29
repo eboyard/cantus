@@ -1,4 +1,6 @@
 <!-- titre: Merveille, Dieu nous aime -->
+<!-- auteur: Jean-Paul Lécot -->
+<!-- compositeur: D. Machetta -->
 
 <!-- refrain -->
 Merveille, Dieu nous aime,

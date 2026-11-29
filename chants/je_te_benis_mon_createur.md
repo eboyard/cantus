@@ -1,4 +1,6 @@
 <!-- titre: Je te bénis, mon Créateur -->
+<!-- auteur: Fraternité des jeunes du Chemin Neuf -->
+<!-- compositeur: Fraternité des jeunes du Chemin Neuf -->
 
 <!-- ordre: C1 R C2 R C3 R C4 R -->
 

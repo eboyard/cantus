@@ -1,4 +1,6 @@
 <!-- titre: Voici le Corps et le Sang du Seigneur -->
+<!-- auteur: Marc Dannaud -->
+<!-- compositeur: Marc Dannaud -->
 
 <!-- refrain -->
 Voici le Corps et le Sang du Seigneur,

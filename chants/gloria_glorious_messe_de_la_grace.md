@@ -1,4 +1,6 @@
 <!-- titre: Messe de la grâce - Gloria -->
+<!-- auteur: Glorious -->
+<!-- compositeur: Glorious -->
 
 <!-- ordre: R C1 R C2 R -->
 

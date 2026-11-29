@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 42 — Jusqu’en ta demeure -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_42_Jusqu_en_ta_demeure.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Rends-moi justice, ô mon Die<u>u</u>, défends ma cause

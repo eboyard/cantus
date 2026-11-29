@@ -1,4 +1,6 @@
 <!-- titre: Dans les pas de Jésus -->
+<!-- auteur: Claude Bernard -->
+<!-- compositeur: Jo Akepsimas -->
 
 <!-- refrain -->
 Dans les pas de Jésus

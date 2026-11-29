@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 80 — Si mon peuple m’écoutait -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_80_Si_mon_peuple_m_ecoutait.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Criez de joie pour Die<u>u</u>, notre force,

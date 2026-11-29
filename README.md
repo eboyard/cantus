@@ -205,6 +205,8 @@ Le champ **Rechercher un chant par titre ou paroles**, disponible dans la prépa
 et dans le **carnet de chants**, filtre tout le catalogue à partir d’un titre ou
 d’une phrase des paroles. Les accents, majuscules, ponctuations et retours à la
 ligne sont ignorés. Effacer le champ réaffiche tous les chants.
+Dans le **carnet de chants**, cette recherche s’étend aussi aux noms des auteurs
+et compositeurs renseignés dans les métadonnées des chants.
 L’onglet **carnet de chants** permet ensuite de vérifier les paroles sans l’ajouter à une
 célébration. Les parties sont affichées dans l’ordre de projection, avec les
 reprises du refrain et la mise en forme Markdown. La préparation en cours est
@@ -525,6 +527,17 @@ La casse, les accents et la ponctuation du titre sont conservés. Si le tag
 est absent ou vide, le nom du fichier sert de titre comme auparavant.
 Ce tag n'apparaît pas dans les paroles ni sur les diapositives. Il peut
 précéder ou suivre la directive `ordre`, avant les paroles.
+
+Les crédits des paroles et de la musique se renseignent séparément :
+
+```markdown
+<!-- auteur: Didier Rimaud -->
+<!-- compositeur: Jacques Berthier -->
+```
+
+Ces métadonnées sont conservées lors de l’édition et restent masquées dans les
+paroles et les exports. Les crédits du carnet ont été repris du tableau
+`auteurs-compositeurs-chants.md`, y compris ses variantes et mentions à confirmer.
 
 Installer les dépendances puis lancer l'application en local :
 

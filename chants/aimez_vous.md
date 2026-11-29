@@ -1,4 +1,6 @@
 <!-- titre: Aimez-vous -->
+<!-- auteur: Léandre Boldrini -->
+<!-- compositeur: Léandre Boldrini -->
 
 <!-- refrain -->
 Aimez-vous comme je vous ai aimés,

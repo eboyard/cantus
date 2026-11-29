@@ -1,4 +1,6 @@
 <!-- titre: Humblement nous venons à toi-->
+<!-- auteur: Communauté de l'Emmanuel -->
+<!-- compositeur: Communauté de l'Emmanuel -->
 
 <!-- refrain -->
 Humblement, nous venons à toi,

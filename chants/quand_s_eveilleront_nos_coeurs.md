@@ -1,4 +1,6 @@
 <!-- titre: Quand s'éveilleront nos cœurs -->
+<!-- auteur: Michel Scouarnec -->
+<!-- compositeur: Jo Akepsimas -->
 
 <!-- refrain -->
 Quand s'éveilleront nos cœurs

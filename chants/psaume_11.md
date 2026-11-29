@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 11 — Toi, tu tiens parole -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_11_Toi_tu_tiens_parole.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Seigneur, au secours ! Il n’y a pl<u>u</u>s de fidèle !

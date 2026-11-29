@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 105 — Avec nos pères, nous avons péché -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_105_Avec_nos_peres_nous_avons_peche.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Alléluia !

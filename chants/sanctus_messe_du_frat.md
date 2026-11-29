@@ -1,4 +1,6 @@
 <!-- titre: Messe du FRAT - Saint le Seigneur -->
+<!-- auteur: Laurent Grzybowski -->
+<!-- compositeur: Jo Akepsimas -->
 
 **Saint ! Saint ! Saint le Seigneur !**
 **Le Dieu de l'univers.**

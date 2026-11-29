@@ -1,4 +1,6 @@
 <!-- titre: Je veux danser de joie -->
+<!-- auteur: Communauté du Chemin Neuf -->
+<!-- compositeur: Communauté du Chemin Neuf -->
 
 <!-- refrain -->
 Je veux danser de joie pour toi,

@@ -1,4 +1,6 @@
 <!-- titre: Ils deviennent chemin -->
+<!-- auteur: Sophie Gall ; Jean-Yves Gall -->
+<!-- compositeur: Jean-Yves Gall -->
 
 <!-- refrain -->
 Pour un seul et même Dieu,

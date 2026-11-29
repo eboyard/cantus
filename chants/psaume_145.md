@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 145 — Heureux qui s’appuie sur Dieu -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_145_Heureux_qui_s_appuie_sur_Dieu.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Alléluia !

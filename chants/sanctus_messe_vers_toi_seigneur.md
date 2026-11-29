@@ -1,4 +1,6 @@
 <!-- titre: Messe vers Toi Seigneur - Sanctus -->
+<!-- auteur: AELF -->
+<!-- compositeur: L. Jullien -->
 
 **Saint, saint, saint le Seigneur,**
 **Dieu de l'univers.**

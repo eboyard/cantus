@@ -1,4 +1,6 @@
 <!-- titre: Messe de la réconciliation - Sanctus -->
+<!-- auteur: AELF -->
+<!-- compositeur: Michel Wackenheim -->
 
 **Saint ! Saint ! Saint, le Seigneur,**
 **Dieu de l'univers !**

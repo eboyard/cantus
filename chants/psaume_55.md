@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 55 — Plus rien ne me fait peur -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_55_Plus_rien_ne_me_fait_peur.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Pitié, mon Dieu !

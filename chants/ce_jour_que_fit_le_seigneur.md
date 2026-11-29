@@ -1,4 +1,6 @@
 <!-- titre: Ce jour que fit le Seigneur (Psaume 117, jour de Pâques) -->
+<!-- auteur: AELF -->
+<!-- compositeur: Jean-Marc Duménil -->
 
 <!-- refrain -->
 **Ce jour que fit le Seigneur est un jour de joie,**

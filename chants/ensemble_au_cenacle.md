@@ -1,4 +1,6 @@
 <!-- titre: Ensemble au Cénacle (Auprès de Marie) -->
+<!-- auteur: Communauté de l'Emmanuel -->
+<!-- compositeur: Communauté de l'Emmanuel -->
 
 <!-- ordre: C1 R C2 R C3 R -->
 

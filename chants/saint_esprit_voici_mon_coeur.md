@@ -1,4 +1,6 @@
 <!-- titre: Saint-Esprit (Voici mon cœur) -->
+<!-- auteur: Thomas et Benjamin Pouzin -->
+<!-- compositeur: Thomas et Benjamin Pouzin -->
 
 <!-- ordre: C1 R C2 R C3 R P1 -->
 

@@ -1,4 +1,6 @@
 <!-- titre: Nous t'avons reconnu, Seigneur -->
+<!-- auteur: Noël Colombier ; Communauté de l'Emmanuel -->
+<!-- compositeur: Noël Colombier ; Christian Souperbiet ; Communauté de l'Emmanuel -->
 
 <!-- couplet: C1 -->
 Nous t'avons reconnu, Seigneur, à la fraction du pain,

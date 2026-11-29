@@ -1,4 +1,6 @@
 <!-- titre: Jubilez, criez de joie -->
+<!-- auteur: André Guillevic ; Frère Jean-Baptiste Du Jonchay -->
+<!-- compositeur: Christophe Le Marec ; Frère Jean-Baptiste Du Jonchay -->
 
 <!-- refrain -->
 Jubilez, criez de joie !

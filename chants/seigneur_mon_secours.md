@@ -1,4 +1,6 @@
 <!-- titre: Seigneur, mon secours -->
+<!-- auteur: Communauté de l'Emmanuel (M. Hagemann) -->
+<!-- compositeur: Communauté de l'Emmanuel (M. Hagemann) -->
 
 <!-- ordre: R C1 R C2 R C3 R C4 R -->
 

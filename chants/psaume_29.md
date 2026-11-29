@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 29 — Tu m’as guéri -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_29_Tu_m_as_gueri.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Je t’exalte, Seigne<u>u</u>r : tu m’as relevé,

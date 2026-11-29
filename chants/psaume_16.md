@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 16 — Garde-moi -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_16_Garde-moi.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Seigneur, éco<u>u</u>te la justice ! †

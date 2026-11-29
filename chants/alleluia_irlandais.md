@@ -1,4 +1,6 @@
 <!-- titre: Alléluia irlandais -->
+<!-- auteur: AELF -->
+<!-- compositeur: Lucien Deiss ; Fintan O’Carroll -->
 
 <!-- ordre: C1 R -->
 

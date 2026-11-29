@@ -1,4 +1,6 @@
 <!-- titre: Psaume  62 -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 
 Hommes : O dieu Tu es m**<u>o</u>**n Dieu
 Femmes : O Dieu Tu es m**<u>o</u>**n Dieu

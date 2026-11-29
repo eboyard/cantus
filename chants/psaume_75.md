@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 75 — Quand Dieu se lève pour juger -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_75_Quand_Dieu_se_leve_pour_juger.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Dieu s’est fait conn<u>a</u>ître en Juda ;

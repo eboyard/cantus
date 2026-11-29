@@ -1,4 +1,6 @@
 <!-- titre: Messe de St Boniface - Sanctus -->
+<!-- auteur: AELF -->
+<!-- compositeur: Communauté de l'Emmanuel -->
 
 **Sanctus, sanctus, sanctus !**
 **Deus Sabaoth !**

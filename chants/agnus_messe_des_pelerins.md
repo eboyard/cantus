@@ -1,4 +1,6 @@
 <!-- titre: Messe des pèlerins - Agneau de Dieu, vainqueur de toute mort -->
+<!-- auteur: AELF ; Benoît Gschwind -->
+<!-- compositeur: Michel Wackenheim -->
 
 <!-- couplet: C1 -->
 Agneau de Dieu, vainqueur de toute mort,

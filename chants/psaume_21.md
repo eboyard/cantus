@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 21 — Mon Dieu, pourquoi m’as-tu abandonné ? -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_21_Mon_Dieu_pourquoi_m_as-tu_abandonne.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Mon Die<u>u</u>, mon Dieu,

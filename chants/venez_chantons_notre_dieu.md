@@ -1,4 +1,6 @@
 <!-- titre: Venez chantons notre Dieu -->
+<!-- auteur: Communauté de l'Emmanuel (G. Dadillon) -->
+<!-- compositeur: Communauté de l'Emmanuel (G. Dadillon) -->
 
 <!-- refrain -->
 Venez chantons notre Dieu, lui le Roi des cieux,

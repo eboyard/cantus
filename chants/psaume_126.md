@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 126 — Si le Seigneur ne bâtit -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_126_Si_le_Seigneur_ne_batit.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Si le Seigneur ne bât<u>i</u>t la maison,

@@ -1,4 +1,6 @@
 <!-- titre: Que ton règne vienne (Prière de François) -->
+<!-- auteur: François d'Assise (texte) ; Communauté de l'Emmanuel -->
+<!-- compositeur: Communauté de l'Emmanuel -->
 
 <!-- refrain -->
 Que ton règne vienne,

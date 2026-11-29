@@ -1,4 +1,6 @@
 <!-- titre: Qui regarde vers lui (Ps 33, 6) -->
+<!-- auteur: Frère Jean-Baptiste du Jonchay -->
+<!-- compositeur: Frère Jean-Baptiste du Jonchay -->
 
 <!-- refrain -->
 Qui regarde vers lui resplendira,

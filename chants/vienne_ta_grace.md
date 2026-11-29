@@ -1,4 +1,6 @@
 <!-- titre: Vienne ta grâce -->
+<!-- auteur: Thomas et Benjamin Pouzin (Glorious) -->
+<!-- compositeur: Thomas et Benjamin Pouzin (Glorious) -->
 
 <!-- refrain -->
 Vienne ta grâce en nos misères

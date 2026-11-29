@@ -1,4 +1,6 @@
 <!-- titre: Alléluia (Psaume 117) -->
+<!-- auteur: Communauté de l'Emmanuel (E. Baranger) ; AELF -->
+<!-- compositeur: Communauté de l'Emmanuel (E. Baranger) ; Philippe Robert ; Jean-Paul Lécot -->
 
 <!-- refrain -->
 **Alléluia, alléluia, alléluia !**

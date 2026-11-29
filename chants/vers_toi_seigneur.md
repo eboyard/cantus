@@ -1,4 +1,6 @@
 <!-- titre: Vers toi, Seigneur -->
+<!-- auteur: Francois Devaliere ; Nicole Berthet ; AELF (Association Épiscopale de Liturgie Francophone) ... Vers toi, Seigneur ; Nicole Berthet,CNPL ; Bible de Jérusalem,Sœur Agathe -->
+<!-- compositeur: Jo Akepsimas ; Jean-Jo Roux ; Jean-Marie Alès ; Theo Mertens ; Randall Goodgame -->
 
 <!-- refrain -->
 Royaume de Dieu parmi nous,

@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 18a — Les cieux proclament la gloire de Dieu -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_18a_Les_cieux_proclament_la_gloire_de_Dieu.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction du psaume et le titre. Tous droits réservés." -->
 
 Les cieux proclament la gl<u>o</u>ire de Dieu,

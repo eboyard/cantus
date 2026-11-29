@@ -1,4 +1,6 @@
 <!-- titre: Une mission qui fait vivre -->
+<!-- auteur: Patrick Richard -->
+<!-- compositeur: Patrick Richard -->
 
 <!-- ordre: R C1 R C2 R -->
 

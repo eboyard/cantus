@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 121 — Paix sur Jérusalem ! -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_121_Paix_sur_Jerusalem.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Quelle j<u>o</u>ie quand on m’a dit :

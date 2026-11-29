@@ -1,4 +1,6 @@
 <!-- titre: Que ma bouche chante ta louange -->
+<!-- auteur: Communauté de l'Emmanuel (F. Debœuf) -->
+<!-- compositeur: Communauté de l'Emmanuel (F. Debœuf) -->
 
 <!-- ordre: C1 R C2 R C3 R C4 R -->
 

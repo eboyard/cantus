@@ -1,4 +1,6 @@
 <!-- titre: Je vous salue, Marie (Angelus) -->
+<!-- auteur: AELF (Association Épiscopale de Liturgie Francophone),Liturgie Romaine -->
+<!-- compositeur: Frère Jean-Baptiste Du Jonchay -->
 
 Je vous salue, Marie,
 pleine de grâce ;

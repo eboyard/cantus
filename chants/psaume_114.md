@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 114 — J’étais faible, il m’a sauvé -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_114_J_etais_faible_il_m_a_sauve.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Alléluia !

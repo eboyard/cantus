@@ -1,4 +1,6 @@
 <!-- titre: Allez à Jésus-Eucharistie (Petites sœurs de Van) -->
+<!-- auteur: Petites sœurs de Van -->
+<!-- compositeur: Petites sœurs de Van -->
 <!-- ordre: C1 R C2 R C3 R C4 R C5 P1 -->
 
 <!-- refrain -->

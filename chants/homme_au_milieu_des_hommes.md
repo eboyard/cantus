@@ -1,4 +1,6 @@
 <!-- titre: Homme au milieu des hommes (chant de pénitence) -->
+<!-- auteur: Didier Rimaud -->
+<!-- compositeur: Jacques Berthier -->
 
 <!-- ordre: C1 R C2 R C3 R -->
 

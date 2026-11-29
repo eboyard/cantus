@@ -1,4 +1,6 @@
 <!-- titre: Debout, resplendis -->
+<!-- auteur: Communauté de l'Emmanuel (J.-M. Morin) -->
+<!-- compositeur: Communauté de l'Emmanuel (J.-M. Morin) -->
 
 <!-- ordre: C1 R C2 R C3 R -->
 

@@ -1,4 +1,6 @@
 <!-- titre: Ton peuple, Seigneur, se tourne vers toi -->
+<!-- auteur: Benoît Gschwind -->
+<!-- compositeur: Michel Wackenheim -->
 
 <!-- refrain -->
 Ton peuple, Seigneur, se tourne vers toi,

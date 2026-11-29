@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 143 — Heureux qui a pour Dieu le Seigneur -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_143_Heureux_qui_a_pour_Dieu_le_Seigneur.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Béni soit le Seigne<u>u</u>r, mon rocher ! †

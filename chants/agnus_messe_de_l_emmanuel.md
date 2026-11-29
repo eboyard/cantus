@@ -1,4 +1,6 @@
 <!-- titre: Messe de l'Emmanuel - Agnus Dei -->
+<!-- auteur: Liturgie romaine -->
+<!-- compositeur: Communauté de l'Emmanuel (L.-E. de Labarthe) -->
 
 <!-- ordre: C1 C1 C2 -->
 

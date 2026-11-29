@@ -1,4 +1,6 @@
 <!-- titre: Seigneur Jésus, tu es présent -->
+<!-- auteur: Marie-Françoise Penhard -->
+<!-- compositeur: Marie-Françoise Penhard -->
 
 <!-- couplet: C1 -->
 Seigneur Jésus, tu es présent dans ton eucharistie,

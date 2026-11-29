@@ -1,4 +1,6 @@
 <!-- titre: Messe du Serviteur - Saint, le Seigneur -->
+<!-- auteur: AELF -->
+<!-- compositeur: Laurent Grzybowski -->
 
 **Saint ! Saint ! Saint, le Seigneur,**
 **Dieu de l'univers !**

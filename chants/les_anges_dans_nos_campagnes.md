@@ -1,4 +1,6 @@
 <!-- titre: Les anges dans nos campagnes -->
+<!-- auteur: Aimon-Marie Roguet -->
+<!-- compositeur: François-Auguste Gevaert -->
 
 <!-- ordre: C1 R C2 R C3 R -->
 

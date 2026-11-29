@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 5 — Au matin tu écoutes ma voix -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_5_Au_matin_tu_ecoutes_ma_voix.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Écoute mes par<u>o</u>les, Seigneur,

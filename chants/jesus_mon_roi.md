@@ -1,4 +1,6 @@
 <!-- titre: Jésus, mon Roi -->
+<!-- auteur: Gilles Du Boullay -->
+<!-- compositeur: Droits réservés -->
 
 <!-- refrain -->
 Jésus, mon Roi, Jésus, ma joie,

@@ -1,4 +1,6 @@
 <!-- titre: Gloire à Dieu dans le ciel (Gloria) -->
+<!-- auteur: AELF -->
+<!-- compositeur: André Gouzes -->
 
 <!-- refrain -->
 **Gloire à Dieu dans le ciel !**

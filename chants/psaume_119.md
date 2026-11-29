@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 119 — Je dois vivre en exil -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_119_Je_dois_vivre_en_exil.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Dans ma détresse, j’ai cri<u>é</u> vers le Seigneur,

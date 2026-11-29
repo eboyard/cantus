@@ -1,5 +1,7 @@
 <!-- type: Psaume -->
 <!-- titre: Psaume 32 — Heureux le peuple dont le Seigneur est le Dieu -->
+<!-- auteur: AELF (texte du psaume) -->
+<!-- compositeur: Luc De Rossi -->
 <!-- informations: "https://psautier.org/Psaume_32_Heureux_le_peuple_dont_le_Seigneur_est_le_Dieu.html\nVersion œcuménique. Texte liturgique. Copyright © 2012 A.E.L.F. pour la traduction des psaumes, les oraisons et les titres. Tous droits réservés." -->
 
 Criez de joie pour le Seigne<u>u</u>r, hommes justes !

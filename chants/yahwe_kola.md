@@ -1,4 +1,6 @@
 <!-- titre: Yahwe Kola -->
+<!-- auteur: Lambert Joseph Monthua ; Abbé Kom Gabriel -->
+<!-- compositeur: Lambert Joseph Monthua ; André-Marie Djoumatchoui ; Abbé Kom Gabriel -->
 
 <!-- refrain -->
 Yah wé, Yah we mboo

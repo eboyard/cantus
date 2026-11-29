@@ -1,4 +1,6 @@
 <!-- titre: La paix, oui la paix -->
+<!-- auteur: Communauté de l'Emmanuel (B. Garric),Kevin Mayhew ; Pierre-Michel Gambarelli,Jean-Pierre Kempf -->
+<!-- compositeur: Kevin Mayhew ; Jean-Pierre Kempf -->
 
 La paix, oui la paix, c'est le don de Jésus.
 La paix, oui la paix, c'est le don de Jésus.

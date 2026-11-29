@@ -1,4 +1,6 @@
 <!-- titre: Messe de l'Emmanuel - Sanctus -->
+<!-- auteur: AELF ; Liturgie romaine -->
+<!-- compositeur: Communauté de l'Emmanuel ; M. Wittal ; Thierry Malet -->
 
 <!-- ordre: R C1 P1 C2 P1 -->
 

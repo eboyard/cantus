@@ -1,4 +1,6 @@
 <!-- titre: Vienne, Seigneur, vienne ton jour -->
+<!-- auteur: Claude Bernard -->
+<!-- compositeur: Gaëtan de Courrèges -->
 <!-- ordre: R C1 R -->
 
 <!-- refrain -->

@@ -1,4 +1,6 @@
 <!-- titre: Psaume de la création -->
+<!-- auteur: Patrick Richard -->
+<!-- compositeur: Patrick Richard -->
 
 <!-- ordre: C1 R C2 R C3 R C4 R C5 R -->
 

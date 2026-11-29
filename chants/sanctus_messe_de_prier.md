@@ -1,4 +1,6 @@
 <!-- titre: Messe de Prier - Saint, le Seigneur -->
+<!-- auteur: AELF -->
+<!-- compositeur: Philippe Warnier -->
 
 **Saint ! Saint ! Saint, le Seigneur,**
 **Dieu de l'univers !**

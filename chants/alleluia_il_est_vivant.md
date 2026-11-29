@@ -1,4 +1,6 @@
 <!-- titre: Messe Gloire à ton Nom - Alléluia, il est vivant -->
+<!-- auteur: Marie-Louise Valentin -->
+<!-- compositeur: Marie-Louise Valentin -->
 
 <!-- ordre: R C1 R C2 R C3 R C4 R -->
 
