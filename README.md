@@ -201,8 +201,11 @@ Les chants « Notre Père » sont reconnus et insérés à cette place. Si un te
 chant est sélectionné, aucun titre « Notre Père » supplémentaire n'est ajouté
 après l'anamnèse dans l'aperçu ou les exports. Sinon, ce titre reste ajouté automatiquement.
 
-L’onglet **carnet de chants** permet de rechercher un chant par son titre
-dans tout le catalogue, puis de vérifier ses paroles sans l’ajouter à une
+Le champ **Rechercher un chant par titre ou paroles**, disponible dans la préparation
+et dans le **carnet de chants**, filtre tout le catalogue à partir d’un titre ou
+d’une phrase des paroles. Les accents, majuscules, ponctuations et retours à la
+ligne sont ignorés. Effacer le champ réaffiche tous les chants.
+L’onglet **carnet de chants** permet ensuite de vérifier les paroles sans l’ajouter à une
 célébration. Les parties sont affichées dans l’ordre de projection, avec les
 reprises du refrain et la mise en forme Markdown. La préparation en cours est
 conservée pendant la consultation.
