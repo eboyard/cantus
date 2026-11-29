@@ -25,6 +25,7 @@ from scripts.github_publish import publish_sheet
 from scripts.song_editor import SongDraft, create_song, load_song, new_song_path, save_song, serialize_song
 from scripts.song_types import MOMENTS, celebration_moments, moment_insertion_index, read_song_type, song_type, set_song_type
 from scripts.lyrics_format import lyrics_html
+from scripts.song_search import search_songs
 from scripts.sheet_library import local_sheets, published_sheets, read_existing_sheet, songs_from_contents, verses_from_contents, title_from_contents
 from scripts.sheet_library import aelf_psalms_from_contents, aelf_context_from_contents, moments_from_contents
 from scripts.aelf import load_aelf_masses, mass_url, psalm_catalog, preferred_psalm_key
@@ -378,6 +379,21 @@ def show_song_creator() -> bool:
     return True
 
 
+def show_song_search(catalog: dict[str, tuple[str, Path]], key: str) -> list[str]:
+    query = st.text_input(
+        "Rechercher un chant par titre ou paroles", key=key,
+        placeholder="Saisissez un titre ou une phrase du chant",
+        help="Accents, majuscules, ponctuation et retours à la ligne sont ignorés. Effacez le champ pour retrouver tous les chants.",
+    )
+    matches = search_songs(catalog, query)
+    if query.strip():
+        if matches:
+            st.caption(f"{len(matches)} chant(s) trouvé(s).")
+        else:
+            st.info("Aucun chant ne correspond à cette recherche. Essayez une phrase plus courte.")
+    return matches
+
+
 def show_lyrics() -> None:
     st.title("carnet de chants")
     st.caption("Choisissez un chant du catalogue pour vérifier ses paroles avant de préparer la célébration.")
@@ -394,9 +410,12 @@ def show_lyrics() -> None:
         st.info("Aucun chant n’a été trouvé dans le catalogue.")
         return
 
+    matches = show_song_search(catalog, "lyrics_search")
+    if st.session_state.get("lyrics_song") not in matches:
+        st.session_state.lyrics_song = None
     selected = st.selectbox(
         "Choisir un chant à consulter",
-        options=sorted(catalog, key=lambda key: (catalog[key][0].casefold(), key)),
+        options=matches,
         format_func=lambda key: catalog[key][0],
         index=None,
         placeholder="Rechercher un chant par son titre",
@@ -719,13 +738,16 @@ def _show_preparation() -> None:
     day = show_aelf_import(catalog)
     aelf_context = st.session_state.get("selected_aelf_context")
     celebration = st.session_state.celebration_title
+    matches = show_song_search(
+        {key: value for key, value in catalog.items() if not key.startswith("reading/")},
+        "preparation_search",
+    )
     selected = st.selectbox(
         "Choisir un chant à ajouter",
-        options=sorted((key for key in catalog if not key.startswith("reading/")),
-                       key=lambda key: (catalog[key][0].casefold(), key)),
+        options=matches,
         format_func=lambda key: catalog[key][0],
     )
-    if st.button("Ajouter le chant"):
+    if st.button("Ajouter le chant", disabled=selected is None) and selected is not None:
         moment = read_song_type(catalog[selected][1]) or (MOMENTS[0] if not items else "")
         position = moment_insertion_index([item.moment for item in items], moment)
         items.insert(position, PreparationItem(selected, catalog[selected][0], moment))

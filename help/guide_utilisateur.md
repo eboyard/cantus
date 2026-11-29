@@ -10,7 +10,9 @@ revenir à l’onglet **Préparer la célébration** pour poursuivre votre prép
 1. Dans **Préparer la célébration**, choisissez la **Date de la célébration**.
    Le nom de la messe et le psaume sont récupérés sur l’AELF. Vous pouvez aussi
    renseigner librement le **Nom de la célébration**.
-2. Choisissez un chant dans **Choisir un chant à ajouter**, puis cliquez sur
+2. Pour retrouver un chant, saisissez son titre ou une phrase de ses paroles dans
+   **Rechercher un chant par titre ou paroles**. Choisissez ensuite le résultat
+   dans **Choisir un chant à ajouter**, puis cliquez sur
    **Ajouter le chant**. Répétez pour chaque chant.
 3. Dans **Ordre des chants et des textes**, utilisez **Monter**, **Descendre** et **Retirer**
    pour ajuster la liste.
@@ -191,8 +193,10 @@ créez à nouveau les fichiers souhaités pour télécharger une version à jour
 ## Consulter les paroles d’un chant
 
 1. Ouvrez l’onglet **carnet de chants**.
-2. Dans **Choisir un chant à consulter**, saisissez une partie du titre et
-   sélectionnez le chant souhaité dans le catalogue.
+2. Dans **Rechercher un chant par titre ou paroles**, saisissez un titre ou une
+   phrase des paroles, puis sélectionnez un résultat dans **Choisir un chant à consulter**.
+   La recherche ignore les accents, les majuscules, la ponctuation et les retours
+   à la ligne. Effacez le champ pour afficher de nouveau tout le catalogue.
 3. Vérifiez les paroles affichées. Les parties sont séparées par un trait et
    suivent l’ordre de projection, avec les reprises du refrain.
 
