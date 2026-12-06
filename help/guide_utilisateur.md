@@ -1,6 +1,6 @@
 Cantus permet de choisir les chants d’une célébration et de produire un
 PowerPoint pour la projection, une feuille pour téléphone ou un document Word à imprimer.
-Chaque format se crée et se télécharge séparément, à partir de la même liste de chants.
+Les trois formats se créent et se téléchargent en un clic, à partir de la même liste de chants.
 
 Choisissez une rubrique ci-dessus ou parcourez le guide complet. Vous pouvez
 revenir à l’onglet **Préparer la célébration** pour poursuivre votre préparation.
@@ -17,8 +17,7 @@ revenir à l’onglet **Préparer la célébration** pour poursuivre votre prép
 3. Dans **Ordre des chants et des textes**, utilisez **Monter**, **Descendre** et **Retirer**
    pour ajuster la liste.
 4. Ouvrez **Aperçu des paroles** pour vérifier le contenu et l’ordre des parties.
-5. Cliquez sur **Créer le PowerPoint**, **Créer la feuille de chants** ou
-   **Créer la version à imprimer**, puis sur le bouton de téléchargement correspondant.
+5. Cliquez sur **Générer les documents** pour télécharger les trois formats.
 
 Pour partager une feuille par lien ou QR code, créez d’abord la feuille pour
 téléphone, puis suivez la rubrique **Publier une feuille et partager son QR code**.
@@ -184,7 +183,7 @@ Les choix restent attachés à chaque occurrence lorsque vous déplacez les chan
 Vous pouvez donc garder des couplets différents pour deux occurrences du même chant.
 **Aperçu des paroles** montre le contenu retenu pour les feuilles.
 Le PowerPoint contient uniquement les couplets cochés, avec les refrains et les ponts.
-Si vous modifiez les couplets, cliquez à nouveau sur **Créer le PowerPoint** avant
+Si vous modifiez les couplets, cliquez à nouveau sur **Générer les documents** avant
 de le télécharger.
 
 Après une modification des couplets, de la sélection, de son ordre ou du nom de la célébration,
@@ -295,7 +294,10 @@ Demandez au responsable du catalogue de vérifier les chants concernés.
 
 ## Créer le PowerPoint
 
-Cliquez sur **Créer le PowerPoint**, puis sur **Télécharger le PowerPoint**.
+Dans **Générer les documents**, choisissez la paroisse et la taille du texte imprimé,
+puis cliquez sur **Générer les documents**. Le PowerPoint, la feuille pour mobile
+et le document Word se téléchargent automatiquement. Si le navigateur bloque
+les téléchargements multiples, autorisez-les ou utilisez les boutons individuels.
 Le nombre de diapositives est indiqué sous le bouton de téléchargement.
 
 Le diaporama est au format paysage 16:9, avec des paroles blanches centrées
@@ -308,9 +310,8 @@ en particulier les chants comportant de longues lignes.
 
 ## Créer une feuille pour téléphone
 
-Dans **Feuille de chants pour téléphone**, choisissez la **Date de la célébration**,
-puis cliquez sur **Créer la feuille de chants**,
-puis sur **Télécharger la feuille de chants (.html)**.
+Choisissez la **Date de la célébration**, puis utilisez le bloc **Générer les documents**.
+La feuille HTML pour téléphone est téléchargée avec le PowerPoint et le document Word.
 La date apparaît dans le titre de la feuille et sert aussi à sa publication sur GitHub Pages.
 Le **Moment de la messe** choisi dans l’ordre des chants apparaît au-dessus du titre
 de chaque chant, sur la feuille pour téléphone comme sur la feuille à publier.
@@ -320,7 +321,7 @@ Tous les moments choisis sont respectés, y compris au début et à la fin de la
 liste. **Non renseigné** n’affiche aucun libellé. Les moments sont conservés
 dans la feuille publiée et restaurés à sa réouverture.
 Si vous changez la date ou un moment, recréez la feuille avant de la télécharger
-et préparez à nouveau la publication.
+avant de l’enregistrer dans GitHub.
 
 Transférez le fichier sur le téléphone et ouvrez-le avec un navigateur.
 Les chants se suivent directement, sans sommaire. Les paroles s’affichent sur
@@ -335,21 +336,19 @@ utilisez la publication décrite dans la rubrique suivante.
 
 ## Publier une feuille et partager son QR code
 
-1. Choisissez la **Date de la célébration**, puis cliquez sur **Créer la feuille de chants** pour faire apparaître
-   **Partager avec GitHub Pages**.
-2. Choisissez la **Paroisse**. Vérifiez
-   l’**Adresse du site GitHub Pages** avec le responsable de l’application.
-3. Cliquez sur **Préparer pour GitHub Pages**. Le lien prévu et le QR code apparaissent.
-4. Saisissez le **Code de publication** fourni par l’organisateur, puis cliquez
-   sur **Publier sur GitHub Pages**.
-5. Attendez le déploiement du site, puis utilisez **Ouvrir la feuille après déploiement**
+1. Choisissez la date, la paroisse et la taille du texte, puis cliquez sur **Générer les documents**.
+2. Ouvrez les fichiers téléchargés et vérifiez le résultat.
+3. Dans **Enregistrer la feuille dans GitHub**, saisissez le **Code de publication**
+   fourni par l’organisateur, puis cliquez sur **Enregistrer la feuille dans GitHub**.
+4. Attendez le déploiement du site, puis utilisez **Ouvrir la feuille après déploiement**
    pour vérifier les paroles avant de diffuser le lien ou le QR code.
-6. Cliquez sur **Télécharger le QR code à imprimer (.svg)** pour l’insérer
-   dans un document ou l’imprimer.
+5. Cliquez sur **Télécharger le QR code à imprimer (.svg)** pour l’insérer dans un document.
 
-**Préparer pour GitHub Pages** calcule le lien et le QR code ; la feuille est
-envoyée sur GitHub au clic sur **Publier sur GitHub Pages**. Le message de succès
+La génération prépare le lien et le QR code sans envoyer la feuille sur GitHub.
+Seul le bouton **Enregistrer la feuille dans GitHub** effectue cet envoi.
+La feuille publiée est exactement la feuille HTML téléchargée. Le message de succès
 confirme l’envoi, mais le site peut encore être en cours de déploiement.
+L’**Adresse du site GitHub Pages** reste accessible dans **Options des documents**.
 Le responsable peut suivre **pages build and deployment** dans l’onglet
 **Actions** du dépôt GitHub.
 
@@ -385,12 +384,11 @@ garder pour chaque chant. Les boutons **Monter** et **Descendre** fixent leur or
 Les refrains et les ponts suivent la sélection. Les intitulés des lectures et
 de l’Évangile sont des éléments séparés, ajoutés manuellement.
 
-1. Dans **Feuille de chants à imprimer**, renseignez le **Lieu de la célébration**.
-2. Choisissez la **Taille du texte imprimé** : **12 points** reprend le modèle ;
-   **9, 10 ou 11 points** donnent une feuille plus compacte.
-3. Cliquez sur **Créer la version à imprimer**.
-4. Cliquez sur **Télécharger la version à imprimer (.docx)**.
-5. Ouvrez le fichier dans Word. Vérifiez l’aperçu avant impression et ajustez la
+1. Dans **Générer les documents**, choisissez la paroisse et la **Taille du texte imprimé** :
+   **12 points** reprend le modèle ; **9, 10 ou 11 points** donnent une feuille plus compacte.
+2. Si nécessaire, ajustez le **Lieu de la célébration** dans **Options des documents**.
+3. Cliquez sur **Générer les documents** : le fichier Word est téléchargé avec les deux autres documents.
+4. Ouvrez le fichier dans Word. Vérifiez l’aperçu avant impression et ajustez la
    disposition si nécessaire. Imprimez en A4, à taille réelle, en recto verso
    avec retournement sur le bord long.
 
@@ -455,7 +453,7 @@ pendant l’envoi, vérifiez la version en ligne avant de réessayer.
 
 ### Le lien ou le QR code n’ouvre pas encore la feuille
 
-Vérifiez que vous avez cliqué sur **Publier sur GitHub Pages** après la
+Vérifiez que vous avez cliqué sur **Enregistrer la feuille dans GitHub** après la
 préparation. Attendez la fin du déploiement et testez le lien avant de distribuer
 le QR code. Si le problème persiste, contactez le responsable du site.
 

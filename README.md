@@ -308,7 +308,7 @@ s’appliquent à l’aperçu, au PowerPoint et aux feuilles HTML téléchargée
 Ils sont propres à chaque occurrence et suivent les déplacements du chant.
 Le carnet reste intact ; les refrains suivent les couplets retenus et les ponts
 sont conservés. Les numéros des couplets du document Word restent ceux du carnet.
-Après un changement, recréer la feuille et préparer à nouveau sa publication.
+Après un changement, générer à nouveau les documents avant la publication.
 Le PowerPoint contient uniquement les couplets cochés, avec les refrains et les ponts.
 Après un changement de couplets, recréer le PowerPoint pour télécharger la version à jour.
 
@@ -359,11 +359,18 @@ titre, un message les signale et la liste actuelle reste intacte.
 
 ### Feuille de chants à imprimer dans Word
 
-Après avoir choisi et ordonné les chants, renseigner le **Lieu de la célébration**,
-puis cliquer sur **Créer la version à imprimer** et **Télécharger la version à
-imprimer (.docx)**. Le document Word remplace le téléchargement PDF dans
-l’application. Cette génération est indépendante du PowerPoint et de la feuille
-pour téléphone.
+Après avoir choisi et ordonné les chants, utiliser le bloc **Générer les documents** :
+choisir la **Paroisse** et la **Taille du texte imprimé**, puis cliquer sur
+**Générer les documents**. Un clic crée et déclenche les téléchargements du
+PowerPoint, de la feuille HTML pour mobile et du document Word à imprimer.
+Le lieu et l’adresse du site restent modifiables dans **Options des documents**.
+Les téléchargements individuels restent disponibles si le navigateur bloque
+les téléchargements multiples. Un autre réglage ou une autre sélection invalide
+l’ensemble des fichiers : les générer à nouveau avant de les enregistrer.
+
+Après vérification, **Enregistrer la feuille dans GitHub** publie uniquement
+la feuille HTML téléchargée, avec le code de publication et les protections
+contre le remplacement existantes. La génération n’effectue aucune publication.
 
 Le modèle `templates/feuille_chants.dotx` reprend la feuille de Saint Pierre–Boussy
 du 14 novembre 2026 : A4 portrait, police Calibri 12 points par défaut, photo de
@@ -405,8 +412,7 @@ du titre de chaque chant, dans le fichier téléchargé et dans la version à pu
 Les moments implicites Gloire à Dieu, Psaume, Acclamation de l’Évangile, Sanctus
 et Agneau de Dieu ne sont pas affichés.
 Les rubriques non renseignées des chants intermédiaires sont omises.
-Un changement de date ou de rubrique nécessite de recréer la feuille et de préparer
-à nouveau la publication.
+Un changement de date ou de rubrique nécessite de générer à nouveau les documents avant la publication.
 Les chants se suivent
 directement, sans sommaire, sur une seule colonne adaptée aux petits écrans, avec des paroles
 en gras lorsque le Markdown le demande. L'ordre des chants et l'alternance
@@ -416,7 +422,7 @@ Transférer le fichier sur le téléphone, puis l'ouvrir avec un navigateur.
 Le document contient son style et ses paroles : après téléchargement,
 aucune connexion Internet n'est nécessaire. Le partage public utilise GitHub Pages,
 avec une page HTML par paroisse et date.
-La création de cette feuille est indépendante de celle du PowerPoint.
+La feuille HTML est créée en même temps que le PowerPoint et le document Word.
 
 ### Publier les feuilles avec GitHub Pages
 
@@ -432,10 +438,10 @@ Configuration initiale du dépôt `eboyard/cantus` :
 
 Pour chaque célébration :
 
-1. Préparer les chants dans Streamlit, choisir la **Date de la célébration**, puis cliquer sur **Créer la feuille de chants**.
-2. Dans **Partager avec GitHub Pages**, choisir **Boussy-saint-Antoine** ou
-   **Quincy-sous-Sénart**, saisir l'adresse du site, puis **Préparer pour GitHub Pages**.
-3. Saisir le **Code de publication**, puis cliquer sur **Publier sur GitHub Pages**.
+1. Préparer les chants dans Streamlit et choisir la **Date de la célébration**.
+2. Dans **Générer les documents**, choisir la paroisse et la taille du texte, puis
+   cliquer sur **Générer les documents**. Vérifier les trois fichiers téléchargés.
+3. Saisir le **Code de publication**, puis cliquer sur **Enregistrer la feuille dans GitHub**.
    L'application crée directement un commit contenant la feuille HTML et l'index
    de la paroisse sur `main`.
 4. Attendre la fin du déploiement **pages build and deployment** dans l'onglet **Actions**,
@@ -470,7 +476,7 @@ Le lien affiché après préparation est une adresse prévue : seul le bouton **
 envoie la feuille à GitHub. Le succès de l'envoi confirme le commit, pas la fin du déploiement Pages.
 
 Une même paroisse et une même date donnent toujours la même adresse. Pour remplacer
-une feuille, cocher le remplacement, puis cliquer à nouveau sur **Publier sur GitHub Pages**.
+une feuille, cocher le remplacement, puis cliquer à nouveau sur **Enregistrer la feuille dans GitHub**.
 Sans cette case, une feuille existante n'est pas écrasée. Si le fichier change pendant
 l'envoi, GitHub refuse la mise à jour concurrente et l'application affiche une erreur.
 Conserver les dossiers des anciennes célébrations pour maintenir leurs liens actifs.

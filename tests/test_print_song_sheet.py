@@ -89,9 +89,9 @@ class PrintSongSheetTests(unittest.TestCase):
             set_preparation_value(app, "song_order", ["chants/kyrie_messe_de_st_augustin.md"])
             app.run()
             with self.assertLogs("app", level="ERROR"):
-                next(button for button in app.button if button.label == "Créer la version à imprimer").click().run()
+                next(button for button in app.button if button.label == "Générer les documents").click().run()
             self.assertFalse(app.exception)
-            self.assertIn("La création du document Word a échoué", app.error[0].value)
+            self.assertIn("La création des documents a échoué", app.error[0].value)
             self.assertNotIn("private internal detail", app.error[0].value)
             self.assertNotIn("generated_print_sheet", app.session_state)
 
@@ -154,24 +154,24 @@ class PrintSongSheetTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "9, 10, 11 ou 12"):
                 create_print_song_sheet("Messe", [("Vide", song)], font_size=8)
 
-    def test_print_download_is_independent_and_tracks_text_size_and_selection(self):
+    def test_print_download_tracks_text_size_and_selection(self):
         app = AppTest.from_string("from app import main\nmain()")
         set_preparation_value(app, "song_order", ["chants/kyrie_messe_de_st_augustin.md"])
         app.run()
         self.assertEqual(next(widget for widget in app.selectbox
                               if widget.label == "Taille du texte imprimé").value, 12)
-        next(button for button in app.button if button.label == "Créer la version à imprimer").click().run()
+        next(button for button in app.button if button.label == "Générer les documents").click().run()
         self.assertFalse(app.exception)
         self.assertFalse(app.error)
         self.assertTrue(app.session_state["generated_print_sheet"][1].startswith(b"PK"))
-        self.assertNotIn("generated_song_sheet", app.session_state)
-        self.assertNotIn("generated_presentation", app.session_state)
-        self.assertEqual(export_downloads(app)[0].proto.label, "Télécharger la version à imprimer (.docx)")
+        self.assertIn("generated_song_sheet", app.session_state)
+        self.assertIn("generated_presentation", app.session_state)
+        self.assertTrue(any(b.proto.label == "Télécharger la version à imprimer (.docx)" for b in export_downloads(app)))
         for size in (9, 10, 11):
             next(widget for widget in app.selectbox
                  if widget.label == "Taille du texte imprimé").select(size).run()
             self.assertFalse(export_downloads(app))
-            next(button for button in app.button if button.label == "Créer la version à imprimer").click().run()
+            next(button for button in app.button if button.label == "Générer les documents").click().run()
             self.assertFalse(app.exception)
             self.assertFalse(app.error)
             self.assertTrue(export_downloads(app))

@@ -161,7 +161,7 @@ class PsautierTests(unittest.TestCase):
                 self.assertEqual(preparation_value(app, "song_order"), expected)
                 self.assertEqual(preparation_value(app, "song_moments"), ["Psaume"] * 4)
                 self.assertEqual(download.call_count, 2)
-                next(button for button in app.button if button.label == "Créer la feuille de chants").click().run()
+                next(button for button in app.button if button.label == "Générer les documents").click().run()
                 document = app.session_state["generated_song_sheet"][1].decode()
                 self.assertIn("<u>louange</u>", document)
                 catalog = {key: (read_title(root / key), root / key) for key in expected}
