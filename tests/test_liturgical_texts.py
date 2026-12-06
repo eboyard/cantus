@@ -66,7 +66,7 @@ class LiturgicalTextTests(unittest.TestCase):
             app.button(key=item_widget_key(app, "remove-2")).click().run()
             expected = ["entry", keys[2], keys[1]]
             self.assertEqual(preparation_value(app, "song_order"), expected)
-            next(button for button in app.button if button.label == "Créer la feuille de chants").click().run()
+            next(button for button in app.button if button.label == "Générer les documents").click().run()
             self.assertFalse(app.exception)
             html = app.session_state["generated_song_sheet"][1].decode()
             self.assertNotIn("<strong>Lecture du livre des Proverbes</strong>", html)

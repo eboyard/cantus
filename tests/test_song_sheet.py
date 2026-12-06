@@ -163,9 +163,9 @@ class SongSheetTests(unittest.TestCase):
         set_preparation_value(app, "song_moments", ["Chant d’entrée", "Offertoire", "Envoi"])
         app.run()
         app.selectbox(key=item_widget_key(app, "sheet_moment_1")).select("Offertoire").run()
-        next(button for button in app.button if button.label == "Créer la feuille de chants").click().run()
+        next(button for button in app.button if button.label == "Générer les documents").click().run()
         downloaded = app.session_state["generated_song_sheet"][1].decode()
-        next(button for button in app.button if button.label == "Préparer pour GitHub Pages").click().run()
+        next(button for button in app.button if button.label == "Générer les documents").click().run()
         exported = app.session_state["pages_export"][1].document.decode()
         for html in (downloaded, exported):
             for moment in ("Chant d’entrée", "Offertoire", "Envoi"):
@@ -173,9 +173,8 @@ class SongSheetTests(unittest.TestCase):
         app.selectbox(key=item_widget_key(app, "sheet_moment_1")).select("Communion").run()
         self.assertFalse(app.exception)
         self.assertEqual(len(export_downloads(app)), 0)
-        self.assertFalse(any(button.label == "Publier sur GitHub Pages" for button in app.button))
-        next(button for button in app.button if button.label == "Créer la feuille de chants").click().run()
-        next(button for button in app.button if button.label == "Préparer pour GitHub Pages").click().run()
+        self.assertFalse(any(button.label == "Enregistrer la feuille dans GitHub" for button in app.button))
+        next(button for button in app.button if button.label == "Générer les documents").click().run()
         self.assertFalse(app.exception)
         for html in (app.session_state["generated_song_sheet"][1].decode(),
                      app.session_state["pages_export"][1].document.decode()):
@@ -228,16 +227,16 @@ class SongSheetTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "vide.md"):
                 create_song_sheet("Messe", [("Vide", song)])
 
-    def test_download_is_independent_and_hidden_after_selection_changes(self):
+    def test_downloads_are_hidden_after_selection_changes(self):
         app = AppTest.from_string("from app import main\nmain()")
         set_preparation_value(app, "song_order", ["chants/kyrie_messe_de_st_augustin.md"])
         app.run()
-        next(button for button in app.button if button.label == "Créer la feuille de chants").click().run()
+        next(button for button in app.button if button.label == "Générer les documents").click().run()
         self.assertEqual(len(app.exception), 0)
         self.assertEqual(len(app.error), 0)
         self.assertIn(b"<!doctype html>", app.session_state["generated_song_sheet"][1])
-        self.assertEqual(export_downloads(app)[0].proto.label, "Télécharger la feuille de chants (.html)")
-        self.assertNotIn("generated_presentation", app.session_state)
+        self.assertTrue(any(b.proto.label == "Télécharger la feuille de chants (.html)" for b in export_downloads(app)))
+        self.assertIn("generated_presentation", app.session_state)
         app.text_input[0].set_value("Autre célébration").run()
         self.assertEqual(len(export_downloads(app)), 0)
 
@@ -247,25 +246,25 @@ class SongSheetTests(unittest.TestCase):
         set_preparation_value(app, "song_order", ["chants/kyrie_messe_de_st_augustin.md"])
         app.run()
         app.date_input(key="celebration_date").set_value(date(2026, 11, 15)).run()
-        next(button for button in app.button if button.label == "Créer la feuille de chants").click().run()
+        next(button for button in app.button if button.label == "Générer les documents").click().run()
         self.assertFalse(app.exception)
         html = app.session_state["generated_song_sheet"][1].decode("utf-8")
         self.assertIn("15/11/2026</h1>", html)
         app.date_input(key="celebration_date").set_value(date(2026, 11, 22)).run()
         self.assertEqual(len(export_downloads(app)), 0)
-        next(button for button in app.button if button.label == "Créer la feuille de chants").click().run()
+        next(button for button in app.button if button.label == "Générer les documents").click().run()
         self.assertIn("22/11/2026</h1>", app.session_state["generated_song_sheet"][1].decode("utf-8"))
 
     def test_empty_selection_and_generation_error(self):
         app = AppTest.from_string("from app import main\nmain()", default_timeout=20)
         app.run()
-        self.assertTrue(next(button for button in app.button if button.label == "Créer la feuille de chants").disabled)
+        self.assertTrue(next(button for button in app.button if button.label == "Générer les documents").disabled)
         set_preparation_value(app, "song_order", ["chants/kyrie_messe_de_st_augustin.md"])
         set_preparation_value(app, "song_moments", ["Préparation pénitentielle"])
         set_preparation_value(app, "song_verses", [None])
         app.run()
         with patch("app.create_song_sheet", side_effect=ValueError("Partie absente")):
-            next(button for button in app.button if button.label == "Créer la feuille de chants").click().run()
+            next(button for button in app.button if button.label == "Générer les documents").click().run()
         self.assertEqual(len(app.exception), 0)
         self.assertIn("Partie absente", app.error[0].value)
         self.assertEqual(len(export_downloads(app)), 0)

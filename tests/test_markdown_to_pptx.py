@@ -234,7 +234,7 @@ class WebAppTests(unittest.TestCase):
         self.assertEqual(len(app.error), 1)
         self.assertIn("c_est_par_ta_grâce.md", app.error[0].value)
         self.assertIn("Partie C1 absente", app.error[0].value)
-        self.assertTrue(any(button.label == "Créer le PowerPoint" for button in app.button))
+        self.assertTrue(any(button.label == "Générer les documents" for button in app.button))
 
     def test_create_presentation_assembles_songs_in_order(self):
         with TemporaryDirectory() as directory:

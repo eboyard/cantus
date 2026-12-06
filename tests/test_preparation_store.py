@@ -246,14 +246,13 @@ class PreparationRecoveryTests(unittest.TestCase):
                 self.assertEqual(expected["song_order"], ["chants/b.md", "chants/a.md", "chants/a.md"])
                 self.assertEqual(expected["song_moments"], ["Communion", "Chant d’entrée", "Offertoire"])
                 self.assertEqual(expected["song_verses"], [[], ["C1", "C3"], ["C2", "C3"]])
-                self.click(app, "Créer la feuille de chants")
-                self.click(app, "Préparer pour GitHub Pages")
-                self.click(app, "Publier sur GitHub Pages")
+                self.click(app, "Générer les documents")
+                self.click(app, "Enregistrer la feuille dans GitHub")
                 publish.assert_not_called()  # Code absent : aucune tentative distante.
                 app.text_input(key="pages_publish_password").set_value("code")
                 for error in (GitHubPublishError("GitHub est injoignable"), TimeoutError("timeout"), RuntimeError("unexpected")):
                     publish.side_effect = error
-                    self.click(app, "Publier sur GitHub Pages")
+                    self.click(app, "Enregistrer la feuille dans GitHub")
                     self.assertTrue(any("préparation est conservée" in item.value for item in app.error))
                     for key, value in expected.items():
                         self.assertEqual(preparation_value(app, key), value)
@@ -268,10 +267,9 @@ class PreparationRecoveryTests(unittest.TestCase):
                 self.assertNotIn("pages_publish_password", disk)
                 publish.side_effect = None
                 publish.return_value = "https://github.com/owner/repo/commit/test"
-                self.click(reopened, "Créer la feuille de chants")
-                self.click(reopened, "Préparer pour GitHub Pages")
+                self.click(reopened, "Générer les documents")
                 reopened.text_input(key="pages_publish_password").set_value("code")
-                self.click(reopened, "Publier sur GitHub Pages")
+                self.click(reopened, "Enregistrer la feuille dans GitHub")
                 self.assertTrue(reopened.success)
                 self.assertEqual(load_preparation(root / ".cantus-drafts", identifier)["song_order"], expected["song_order"])
                 # Un visiteur sans lien de reprise reçoit un brouillon distinct.
@@ -324,7 +322,7 @@ class PreparationRecoveryTests(unittest.TestCase):
                 self.assertEqual(restored.session_state["reading_texts"], readings)
                 self.assertEqual(restored.session_state["selected_aelf_context"], mass.markdown)
                 network.assert_not_called()
-                self.click(restored, "Créer la feuille de chants")
+                self.click(restored, "Générer les documents")
                 self.assertIn("generated_song_sheet", restored.session_state)
 
     def test_disk_failure_warns_but_keeps_selection_and_download_available(self):

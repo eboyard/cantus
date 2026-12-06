@@ -82,8 +82,7 @@ class SheetLibraryTests(unittest.TestCase):
                 # Une réexécution conserve également les choix restaurés.
                 app.run()
                 self.assertEqual(preparation_value(app, "song_verses"), [["C1", "C2", "C8"]])
-                next(b for b in app.button if b.label == "Créer la feuille de chants").click().run()
-                next(b for b in app.button if b.label == "Préparer pour GitHub Pages").click().run()
+                next(b for b in app.button if b.label == "Générer les documents").click().run()
                 self.assertFalse(app.exception)
                 self.assertEqual(title_from_contents(app.session_state["pages_export"][1].document.decode()),
                                  "Messe du 33e dimanche")

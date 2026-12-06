@@ -20,7 +20,8 @@ from scripts.markdown_to_pptx import build_slides, plain_text, read_slides, read
 from scripts.song_sheet import create_song_sheet
 from scripts.song_selection import selected_song_parts, with_liturgical_introductions, reading_context
 from scripts.word_song_sheet import create_word_song_sheet, DEFAULT_PLACE, MIME as WORD_MIME
-from scripts.github_pages import prepare_pages_export
+from scripts.github_pages import PagesExport, prepare_pages_export
+from scripts.document_downloads import download_script
 from scripts.github_publish import publish_sheet
 from scripts.song_editor import SongDraft, create_song, load_song, new_song_path, parse_song, save_song, serialize_song
 from scripts.song_types import MOMENTS, celebration_moments, moment_insertion_index, read_song_type, song_type, set_song_type
@@ -92,35 +93,9 @@ def github_setting(name: str, default: str = "") -> str:
         return default
 
 
-def show_github_pages(
-    signature: tuple, celebration: str, songs: list[tuple[str, Path]], day: date, moments: list[str],
-    verses: list[list[str] | None],
-    *, aelf_context: str | None = None,
-) -> None:
-    st.markdown("**Partager avec GitHub Pages**")
-    parish = st.selectbox(
-        "Paroisse",
-        options=["Boussy-saint-Antoine", "Quincy-sous-Sénart"],
-        key="pages_parish",
-    )
-    base_url = st.text_input(
-        "Adresse du site GitHub Pages",
-        value=os.environ.get("GITHUB_PAGES_URL", "https://eboyard.github.io/cantus/"),
-    )
-    export_signature = (signature, parish.strip(), day, base_url.strip())
-    if st.button("Préparer pour GitHub Pages"):
-        try:
-            heading = f"{parish.strip()} — {celebration.strip() or 'Messe'}"
-            document = create_song_sheet(heading, songs, day=day, moments=moments, verses=verses,
-                                         celebration_title=celebration, aelf_context=aelf_context)
-            export = prepare_pages_export(document, parish, day, base_url)
-            st.session_state.pages_export = (export_signature, export)
-        except (OSError, ValueError) as error:
-            st.error(f"La préparation a échoué : {error}")
-    prepared = st.session_state.get("pages_export")
-    if not prepared or prepared[0] != export_signature:
-        return
-    export = prepared[1]
+def show_github_pages(export_signature: tuple, export: PagesExport) -> None:
+    st.markdown("**Enregistrer la feuille dans GitHub**")
+    st.caption("Après vérification des documents, enregistrez la feuille pour la rendre accessible sur GitHub Pages.")
     token = github_setting("token")
     password = github_setting("publish_password")
     repository = github_setting("repository", "eboyard/cantus")
@@ -129,7 +104,7 @@ def show_github_pages(
     if not token or not password:
         st.info("Pour activer la publication directe, configurez le jeton GitHub et le code de publication dans les secrets Streamlit (voir README).")
     publication_code = st.text_input("Code de publication", type="password", key="pages_publish_password")
-    if st.button("Publier sur GitHub Pages", type="primary", disabled=not token or not password):
+    if st.button("Enregistrer la feuille dans GitHub", disabled=not token or not password):
         st.session_state.pop("pages_publication", None)
         try:
             if not hmac.compare_digest(publication_code.encode("utf-8"), password.encode("utf-8")):
@@ -882,82 +857,89 @@ def _show_preparation() -> None:
                 except (OSError, ValueError) as error:
                     st.error(f"Impossible de lire {path.name} : {error}")
 
-    signature = (celebration.strip(), tuple(song_order), aelf_context)
-    verse_signature = tuple(None if selection is None else tuple(selection) for selection in verses)
-    presentation_signature = (signature, verse_signature, tuple(moments))
-    generated = st.session_state.get("generated_presentation")
-    if st.button("Créer le PowerPoint", type="primary", disabled=not song_order):
+    with st.container(border=True):
+        show_document_exports(celebration, [catalog[key] for key in song_order], day, moments, verses,
+                              song_order=song_order, aelf_context=aelf_context)
+
+
+def show_document_exports(
+    celebration: str, songs: list[tuple[str, Path]], day: date, moments: list[str],
+    verses: list[list[str] | None], *, song_order: list[str], aelf_context: str | None = None,
+) -> None:
+    st.subheader("Générer les documents")
+    st.caption("Un clic prépare et télécharge le PowerPoint, la feuille pour mobile (HTML) et la feuille à imprimer (Word).")
+    parish_column, size_column = st.columns(2)
+    parish = parish_column.selectbox(
+        "Paroisse", options=["Boussy-saint-Antoine", "Quincy-sous-Sénart"], key="pages_parish",
+    )
+    print_size = size_column.selectbox("Taille du texte imprimé", options=[9, 10, 11, 12], index=3,
+                                      format_func=lambda size: f"{size} points", key="document_font_size")
+    default_places = {"Boussy-saint-Antoine": DEFAULT_PLACE, "Quincy-sous-Sénart": "Quincy-sous-Sénart"}
+    if st.session_state.get("word_place", DEFAULT_PLACE) in default_places.values():
+        st.session_state.word_place = default_places[parish]
+    with st.expander("Options des documents"):
+        word_place = st.text_input("Lieu de la célébration", key="word_place")
+        base_url = st.text_input(
+            "Adresse du site GitHub Pages",
+            value=os.environ.get("GITHUB_PAGES_URL", "https://eboyard.github.io/cantus/"),
+        )
+    signature = (celebration.strip(), tuple(song_order), day, tuple(moments),
+                 tuple(None if selection is None else tuple(selection) for selection in verses),
+                 aelf_context, parish, print_size, word_place.strip(), base_url.strip())
+    # Tout changement rend les anciens fichiers et leur publication indisponibles.
+    export_keys = ("generated_presentation", "generated_song_sheet", "generated_print_sheet", "pages_export")
+    if any(st.session_state.get(key, (None,))[0] != signature for key in export_keys):
+        for key in (*export_keys, "pages_publication"):
+            st.session_state.pop(key, None)
+    generate = st.button("Générer les documents", type="primary", disabled=not songs)
+    if generate:
+        for key in (*export_keys, "pages_publication"):
+            st.session_state.pop(key, None)
         try:
-            data, slide_count = create_presentation([catalog[key] for key in song_order], verses=verses, moments=moments,
-                                                    aelf_context=aelf_context)
-            generated = (presentation_signature, data, slide_count)
-            st.session_state.generated_presentation = generated
+            with st.spinner("Création des trois documents…"):
+                presentation, slide_count = create_presentation(
+                    songs, verses=verses, moments=moments, aelf_context=aelf_context,
+                )
+                heading = f"{parish} — {celebration.strip() or 'Messe'}"
+                mobile = create_song_sheet(
+                    heading, songs, day=day, moments=moments, verses=verses,
+                    celebration_title=celebration, aelf_context=aelf_context,
+                )
+                printed = create_word_song_sheet(
+                    celebration, songs, day=day, place=word_place, font_size=print_size,
+                    moments=moments, verses=verses, aelf_context=aelf_context,
+                )
+                export = prepare_pages_export(mobile, parish, day, base_url)
+            # Ne proposer un lot que si tous ses documents ont été créés.
+            st.session_state.generated_presentation = (signature, presentation, slide_count)
+            st.session_state.generated_song_sheet = (signature, mobile)
+            st.session_state.generated_print_sheet = (signature, printed)
+            st.session_state.pages_export = (signature, export)
         except (OSError, ValueError) as error:
-            st.error(f"La création a échoué : {error}")
+            st.error(f"La création des documents a échoué : {error}. Votre préparation est conservée.")
+        except Exception:
+            logging.getLogger(__name__).exception("Échec de la création des documents")
+            st.error("La création des documents a échoué. Votre préparation est conservée ; vous pouvez réessayer.")
+    if "pages_export" not in st.session_state:
+        return
+    presentation = st.session_state.generated_presentation
+    stem = Path(download_name(celebration)).stem
+    files = [
+        (f"{stem}.pptx", presentation[1], "application/vnd.openxmlformats-officedocument.presentationml.presentation"),
+        (f"feuille_{stem}.html", st.session_state.generated_song_sheet[1], "text/html"),
+        (f"feuille_{stem}.docx", st.session_state.generated_print_sheet[1], WORD_MIME),
+    ]
+    if generate:
+        components.html(download_script(files, secrets.token_hex(16)), height=0)
+        st.success("Les trois documents sont prêts. Leur téléchargement a été demandé au navigateur.")
+    st.caption(f"{presentation[2]} diapositives. Si nécessaire, autorisez les téléchargements multiples ou utilisez les boutons ci-dessous.")
+    labels = ["Télécharger le PowerPoint", "Télécharger la feuille de chants (.html)",
+              "Télécharger la version à imprimer (.docx)"]
+    for label, (name, data, mime) in zip(labels, files):
+        st.download_button(label, data=data, file_name=name, mime=mime)
+    st.caption("Le fichier HTML se lit sur mobile sans connexion. Ouvrez le document Word pour vérifier l’aperçu avant impression.")
+    show_github_pages(signature, st.session_state.pages_export[1])
 
-    generated = st.session_state.get("generated_presentation")
-    if generated and generated[0] == presentation_signature:
-        st.download_button(
-            "Télécharger le PowerPoint",
-            data=generated[1],
-            file_name=download_name(celebration),
-            mime="application/vnd.openxmlformats-officedocument.presentationml.presentation",
-            type="primary",
-        )
-        st.caption(f"{generated[2]} diapositives")
-
-    st.subheader("Feuille de chants pour téléphone")
-    st.caption("Un fichier HTML avec les paroles adaptées à la largeur de l'écran.")
-    sheet_signature = (signature, day, tuple(moments), verse_signature)
-    if st.button("Créer la feuille de chants", disabled=not song_order):
-        try:
-            data = create_song_sheet(celebration, [catalog[key] for key in song_order], day=day, moments=moments, verses=verses,
-                                     aelf_context=aelf_context)
-            st.session_state.generated_song_sheet = (sheet_signature, data)
-        except (OSError, ValueError) as error:
-            st.error(f"La création de la feuille a échoué : {error}")
-
-    sheet = st.session_state.get("generated_song_sheet")
-    if sheet and sheet[0] == sheet_signature:
-        st.download_button(
-            "Télécharger la feuille de chants (.html)",
-            data=sheet[1],
-            file_name="feuille_" + Path(download_name(celebration)).with_suffix(".html").name,
-            mime="text/html",
-        )
-        st.caption(
-            "Transférez le fichier sur le téléphone et ouvrez-le avec un navigateur. "
-            "Une fois enregistré, il se lit sans connexion Internet."
-        )
-        show_github_pages(sheet_signature, celebration, [catalog[key] for key in song_order], day, moments, verses,
-                          aelf_context=aelf_context)
-
-    st.subheader("Feuille de chants à imprimer")
-    st.caption("Document Word modifiable, selon le modèle de Saint Pierre–Boussy. Ouvrez-le dans Word pour ajuster la mise en page et l’imprimer.")
-    word_place = st.text_input("Lieu de la célébration", value=DEFAULT_PLACE, key="word_place")
-    print_size = st.selectbox("Taille du texte imprimé", options=[9, 10, 11, 12], index=3,
-                              format_func=lambda size: f"{size} points")
-    print_signature = ("word-v1", signature, day, word_place.strip(), print_size, tuple(moments), verse_signature)
-    if st.button("Créer la version à imprimer", disabled=not song_order):
-        try:
-            document = create_word_song_sheet(
-                celebration, [catalog[key] for key in song_order], day=day, place=word_place,
-                font_size=print_size, moments=moments, verses=verses, aelf_context=aelf_context,
-            )
-            st.session_state.generated_print_sheet = (print_signature, document)
-        except (OSError, ValueError) as error:
-            st.error(f"La création du document Word a échoué : {error}")
-        except TypeError:
-            logging.getLogger(__name__).exception("Échec de la création du document Word")
-            st.error("La création du document Word a échoué à cause d’une erreur interne. Le détail est disponible dans les journaux de l’application.")
-    printed = st.session_state.get("generated_print_sheet")
-    if printed and printed[0] == print_signature:
-        st.download_button(
-            "Télécharger la version à imprimer (.docx)", data=printed[1],
-            file_name="feuille_" + Path(download_name(celebration)).with_suffix(".docx").name,
-            mime=WORD_MIME,
-        )
-        st.caption("La pagination est calculée par Word à l’ouverture. Vérifiez l’aperçu avant impression, puis imprimez en recto verso sur le bord long.")
 
 
 

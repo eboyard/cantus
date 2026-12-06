@@ -124,7 +124,7 @@ class SongSelectionTests(unittest.TestCase):
                 self.assertTrue(app.checkbox(key=item_widget_key(app, "sheet_verses_0_C3")).value)
                 self.assertFalse(app.checkbox(key=item_widget_key(app, "sheet_verses_0_C1")).value)
                 self.assertTrue(app.checkbox(key=item_widget_key(app, "sheet_verses_1_C1")).value)
-                next(b for b in app.button if b.label == "Créer le PowerPoint").click().run()
+                next(b for b in app.button if b.label == "Générer les documents").click().run()
                 data, count = app.session_state["generated_presentation"][1:]
                 presentation = Presentation(BytesIO(data))
                 projected = ["\n".join(shape.text for shape in slide.shapes if shape.has_text_frame)
@@ -132,8 +132,7 @@ class SongSelectionTests(unittest.TestCase):
                 self.assertEqual(projected, ["Pont chanté", "Troisième couplet", "Refrain chanté", "",
                                              "Premier couplet", "Refrain chanté", "Pont chanté"])
                 self.assertEqual(count, len(projected))
-                next(b for b in app.button if b.label == "Créer la feuille de chants").click().run()
-                next(b for b in app.button if b.label == "Préparer pour GitHub Pages").click().run()
+                next(b for b in app.button if b.label == "Générer les documents").click().run()
                 for document in (app.session_state["generated_song_sheet"][1],
                                  app.session_state["pages_export"][1].document):
                     sections = document.decode().split('<section ')[1:]
@@ -142,7 +141,7 @@ class SongSelectionTests(unittest.TestCase):
                     self.assertIn("Premier couplet", sections[1])
                     self.assertNotIn("Troisième couplet", sections[1])
                     self.assertNotIn("Deuxième couplet", document.decode())
-                next(b for b in app.button if b.label == "Créer la version à imprimer").click().run()
+                next(b for b in app.button if b.label == "Générer les documents").click().run()
                 self.assertFalse(app.exception)
                 self.assertFalse(app.error)
                 app.checkbox(key=item_widget_key(app, "sheet_verses_0_C3")).uncheck()
@@ -150,13 +149,13 @@ class SongSelectionTests(unittest.TestCase):
                 app.checkbox(key=item_widget_key(app, "sheet_verses_0_C2")).check().run()
                 self.assertEqual([button.label for button in app.get("download_button")],
                                  ["Télécharger la préparation (.json)"])
-                next(b for b in app.button if b.label == "Créer le PowerPoint").click().run()
+                next(b for b in app.button if b.label == "Générer les documents").click().run()
                 updated = Presentation(BytesIO(app.session_state["generated_presentation"][1]))
                 updated_text = "\n".join(shape.text for slide in updated.slides
                                          for shape in slide.shapes if shape.has_text_frame)
                 self.assertIn("Deuxième couplet", updated_text)
                 self.assertNotIn("Troisième couplet", updated_text)
-                self.assertFalse(any(b.label == "Publier sur GitHub Pages" for b in app.button))
+                self.assertTrue(any(b.label == "Enregistrer la feuille dans GitHub" for b in app.button))
                 app.button(key=item_widget_key(app, "remove-0")).click().run()
                 self.assertEqual(preparation_value(app, "song_verses"), [["C1"]])
                 self.assertTrue(app.checkbox(key=item_widget_key(app, "sheet_verses_0_C1")).value)

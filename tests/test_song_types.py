@@ -163,7 +163,7 @@ class SongTypesTests(unittest.TestCase):
         next(b for b in app.button if b.key == item_widget_key(app, "down-2")).click().run()
         self.assertEqual(app.selectbox(key=item_widget_key(app, "sheet_moment_2")).value, MOMENTS[1])
         self.assertEqual(app.selectbox(key=item_widget_key(app, "sheet_moment_3")).value, "Cantique")
-        next(b for b in app.button if b.label == "Créer la version à imprimer").click().run()
+        next(b for b in app.button if b.label == "Générer les documents").click().run()
         self.assertTrue(export_downloads(app))
         app.selectbox(key=item_widget_key(app, "sheet_moment_1")).select("").run()
         self.assertFalse(export_downloads(app))

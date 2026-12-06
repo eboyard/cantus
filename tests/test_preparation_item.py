@@ -100,7 +100,7 @@ class PreparationItemTests(unittest.TestCase):
                 for field in ("song_order", "song_moments", "song_verses"):
                     self.assertNotIn(field, app.session_state)
                 expected = deepcopy([item.record() for item in items])
-                next(button for button in app.button if button.label == "Créer la feuille de chants").click().run()
+                next(button for button in app.button if button.label == "Générer les documents").click().run()
                 self.assertFalse(app.exception)
                 html = app.session_state["generated_song_sheet"][1].decode()
                 order = [item.path for item in items]

@@ -122,11 +122,11 @@ class GitHubPagesTests(unittest.TestCase):
                 set_preparation_value(app, "song_order", ["chant"])
                 app.session_state["celebration_date"] = date(2026, 10, 18)
                 app.run()
-                next(button for button in app.button if button.label == "Créer la feuille de chants").click().run()
+                next(button for button in app.button if button.label == "Générer les documents").click().run()
                 self.assertEqual(app.selectbox(key="pages_parish").options, ["Boussy-saint-Antoine", "Quincy-sous-Sénart"])
                 app.selectbox(key="pages_parish").select("Quincy-sous-Sénart")
                 app.run()
-                next(button for button in app.button if button.label == "Préparer pour GitHub Pages").click().run()
+                next(button for button in app.button if button.label == "Générer les documents").click().run()
                 self.assertEqual(len(app.exception), 0)
                 self.assertEqual(len(app.error), 0)
                 export = app.session_state["pages_export"][1]
