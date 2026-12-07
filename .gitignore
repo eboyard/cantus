@@ -1,7 +1,9 @@
 .venv/
 __pycache__/
+.cantus-drafts/
+.google/
 .streamlit/
 .streamlit/secrets.toml
 feuilles_de_chant/
+partitions/
 temp/
-.cantus-drafts/
