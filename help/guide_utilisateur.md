@@ -210,7 +210,8 @@ signaler une correction sans accès à l’édition, indiquez le titre du chant 
 2. Saisissez le **Titre du chant** et ses **Paroles (Markdown)**.
    Séparez les parties par `---` et identifiez les refrains avec
    `<!-- refrain -->` et les couplets avec `<!-- couplet: C1 -->`, puis C2, C3…
-3. Choisissez si souhaité le **Type du chant dans le carnet**.
+3. Renseignez si souhaité les **Partitions** (un lien HTTP ou HTTPS par ligne)
+   et le **Type du chant dans le carnet**.
 4. Saisissez le **Code de publication**, le même que pour GitHub Pages,
    puis cliquez sur **Enregistrer**. Le chant est enregistré sur GitHub, puis
    sélectionné dans le carnet. Vous pouvez ensuite le choisir dans la préparation.
@@ -230,7 +231,11 @@ responsable de configurer cet accès et le code de publication.
 2. Modifiez le document dans la zone **Contenu Markdown**. Elle contient
    l’ensemble du fichier, y compris le titre et les paroles.
 3. Conservez les repères de parties et les séparateurs `---` pour organiser
-   la projection. Le contenu saisi est enregistré tel quel.
+   la projection. Le champ **Partitions** affiche les liens existants : vous pouvez
+   les ajouter, les modifier ou vider le champ pour tous les retirer.
+   Saisissez un lien HTTP ou HTTPS par ligne. Une modification de ce champ
+   remplace le tag `partition` du contenu Markdown lors de l’enregistrement ;
+   sinon, les modifications faites directement dans le Markdown sont conservées.
 4. Saisissez le **Code de publication**, le même que pour GitHub Pages,
    puis cliquez sur **Enregistrer**. Un message confirme l’enregistrement et propose un lien
    vers la modification sur GitHub.

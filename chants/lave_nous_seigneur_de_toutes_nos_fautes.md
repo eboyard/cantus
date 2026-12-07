@@ -1,4 +1,5 @@
 <!-- titre: Messe des pèlerins - Lave-nous, Seigneur, de toutes nos fautes -->
+<!-- partition: https://drive.google.com/file/d/1EnoLqmjyqrRp-dnrS93c-CXRgTeyVuJw/view?usp=drivesdk -->
 <!-- auteur: Benoît Gschwind -->
 <!-- compositeur: Michel Wackenheim -->
 

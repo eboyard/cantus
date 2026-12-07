@@ -1,4 +1,5 @@
 <!-- titre: Messe de la Divine Miséricorde - Kyrie -->
+<!-- partition: https://drive.google.com/file/d/1nDEDWoPgPsGc3oVxSy6Vz_4_u1EBD96-/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Communauté de l'Emmanuel (L.-E. de Labarthe) -->
 

@@ -1,4 +1,5 @@
 <!-- titre: Messe de St Giniez - Gloire à Dieu -->
+<!-- partition: https://drive.google.com/file/d/1Pah5mz9X_gwEevqz4ZRBVQqHAbozQRvl/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Communauté de l'Emmanuel (M. Wittal ; J.-B. de Beauchêne ; M. Hagemann) -->
 

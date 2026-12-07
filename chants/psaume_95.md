@@ -1,4 +1,5 @@
 <!-- titre: Psaume 95 — Chantez au Seigneur un chant nouveau -->
+<!-- partition: https://drive.google.com/file/d/1i3o2Buc618R-WpfEe1kD1Ng3RifxOAPs/view?usp=drivesdk -->
 <!-- auteur: AELF (texte du psaume) -->
 <!-- compositeur: Luc De Rossi -->
 

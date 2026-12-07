@@ -1,4 +1,5 @@
 <!-- titre: Voici le Corps et le Sang du Seigneur -->
+<!-- partition: https://drive.google.com/file/d/1yrsTEV9o0qdOWIoPcgL9oAGBVOw0rVZ9/view?usp=drivesdk -->
 <!-- auteur: Marc Dannaud -->
 <!-- compositeur: Marc Dannaud -->
 

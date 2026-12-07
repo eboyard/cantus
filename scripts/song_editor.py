@@ -6,7 +6,7 @@ import json
 import re
 import unicodedata
 from urllib.error import HTTPError
-from urllib.parse import quote, urlencode
+from urllib.parse import quote, urlencode, urlsplit
 
 from scripts.github_publish import GitHubPublishError, _request, _sha
 from scripts.markdown_to_pptx import METADATA_TAG, TITLE_TAG, build_slides
@@ -21,6 +21,7 @@ class SongDraft:
     key: str = ""
     information: str = ""
     composer: str = ""
+    partition: str = ""
 
 
 def parse_song(document: str, fallback_title: str = "") -> SongDraft:
@@ -41,6 +42,7 @@ def parse_song(document: str, fallback_title: str = "") -> SongDraft:
         metadata.get("auteur", ""), metadata.get("accords", ""),
         metadata.get("tonalite", ""), metadata.get("informations", ""),
         metadata.get("compositeur", ""),
+        metadata.get("partition", ""),
     )
 
 
@@ -50,7 +52,7 @@ def serialize_song(draft: SongDraft) -> str:
     # Les métadonnées sont des commentaires invisibles dans les exports.
     lines = [f"<!-- titre: {draft.title.strip()} -->"]
     for name, value in (("auteur", draft.author), ("compositeur", draft.composer), ("accords", draft.chords),
-                        ("tonalite", draft.key), ("informations", draft.information)):
+                        ("tonalite", draft.key), ("informations", draft.information), ("partition", draft.partition)):
         if "<!--" in value or "-->" in value:
             raise ValueError("Les informations du chant ne peuvent pas contenir de commentaire HTML.")
         if value.strip():
@@ -61,6 +63,44 @@ def serialize_song(draft: SongDraft) -> str:
     if not any(slide.strip() for slide in build_slides(document)):
         raise ValueError("Les paroles ne peuvent pas être vides.")
     return document
+
+
+def partition_links(document: str) -> list[str]:
+    """Lit les liens séparés par des points-virgules dans les métadonnées."""
+    links = []
+    for marker in METADATA_TAG.finditer(document):
+        if marker[1].lower() != "partition":
+            continue
+        value = marker[2].strip()
+        try:
+            decoded = json.loads(value)
+            if isinstance(decoded, str):
+                value = decoded
+        except ValueError:
+            pass
+        links.extend(url.strip() for url in value.split(";") if url.strip())
+    return links
+
+
+def set_song_partitions(document: str, value: str) -> str:
+    """Modifie les partitions sans réécrire les paroles et les autres tags."""
+    links = [url.strip() for url in re.split(r"[;\r\n]+", value) if url.strip()]
+    for url in links:
+        try:
+            parsed = urlsplit(url)
+            valid = parsed.scheme in {"http", "https"} and bool(parsed.hostname)
+        except ValueError:
+            valid = False
+        if not valid or re.search(r'[\s<>"\x00-\x1f]', url):
+            raise ValueError("Chaque partition doit avoir une adresse HTTP ou HTTPS valide (un lien par ligne).")
+    pattern = re.compile(
+        r"^[ \t]*<!--[ \t]*partition[ \t]*:[^\r\n]*?-->[ \t]*(?:\r?\n|$)",
+        re.MULTILINE | re.IGNORECASE,
+    )
+    document = pattern.sub("", document)
+    if not links:
+        return document
+    return "<!-- partition: " + "; ".join(links) + " -->\n" + document
 
 
 def _endpoint(repository: str, branch: str, path: str, token: str) -> str:

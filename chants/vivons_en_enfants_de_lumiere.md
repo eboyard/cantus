@@ -1,4 +1,5 @@
 <!-- titre: Vivons en enfants de lumière -->
+<!-- partition: https://drive.google.com/file/d/1ZoKLyw2QIQ1NgcnTKz5pZ3ZEGuYHIrWB/view?usp=drivesdk -->
 <!-- auteur: CFC (Commission Francophone Cistércienne) -->
 <!-- compositeur: Jacques Berthier -->
 

@@ -1,4 +1,5 @@
 <!-- titre: Comment ne pas te louer -->
+<!-- partition: https://drive.google.com/file/d/1f9B0mJLNXewLHzHPPUX2YS7KElimnbPp/view?usp=drivesdk -->
 <!-- auteur: Aurélien Bollevis Saniko ; Renouveau Congo ; Dorothée Umurerwa -->
 <!-- compositeur: Aurélien Bollevis Saniko ; Renouveau Congo ; Dorothée Umurerwa -->
 

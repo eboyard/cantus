@@ -1,4 +1,5 @@
 <!-- titre: Heureux, bienheureux (Béatitudes) -->
+<!-- partition: https://drive.google.com/file/d/1PLpjwOV-uFELurbdEIXaJNjRWRvpeMbn/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel -->
 <!-- compositeur: Communauté de l'Emmanuel -->
 

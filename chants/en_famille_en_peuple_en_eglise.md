@@ -1,4 +1,5 @@
 <!-- titre: En famille, en peuple, en Église -->
+<!-- partition: https://drive.google.com/file/d/1FeVBsW2BLQQeODmQ3qrjeBIOOgbRoURL/view?usp=drivesdk -->
 <!-- auteur: Patrick Richard -->
 <!-- compositeur: Patrick Richard -->
 

@@ -1,4 +1,5 @@
 <!-- titre: Messe Gloire à ton Nom - Seigneur, prends pitié -->
+<!-- partition: https://drive.google.com/file/d/1aRwScvGBCd9HvznApvybvnS73OfFkxuY/view?usp=drivesdk -->
 <!-- auteur: AELF ; Marie-Louise Valentin -->
 <!-- compositeur: Marie-Louise Valentin -->
 

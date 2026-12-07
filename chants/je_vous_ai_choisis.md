@@ -1,4 +1,5 @@
 <!-- titre: Je vous ai choisis -->
+<!-- partition: https://drive.google.com/file/d/13lh1Tw8SiiaC7Xp2p1X0u4eYAm4ZxZKQ/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (C. Lorenzi) ; Jean-Noël Klinguer -->
 <!-- compositeur: Communauté de l'Emmanuel (C. Lorenzi) ; Jean-Noël Klinguer -->
 

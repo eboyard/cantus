@@ -1,4 +1,5 @@
 <!-- titre: Messe Gloire à ton Nom - Gloire à Dieu -->
+<!-- partition: https://drive.google.com/file/d/1jq4J3nLg9iPYtUcqGa3J74BkEH8oRB1b/view?usp=drivesdk -->
 <!-- auteur: AELF ; Marie-Louise Valentin -->
 <!-- compositeur: Marie-Louise Valentin -->
 

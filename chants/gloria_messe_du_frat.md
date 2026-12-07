@@ -1,4 +1,5 @@
 <!-- titre: Messe du FRAT - Gloire à Dieu -->
+<!-- partition: https://drive.google.com/file/d/1MuphGzRCTnzdSlRPPdNFSq5q1plVt7mu/view?usp=drivesdk; https://drive.google.com/file/d/1YiAAOikBo9CouUvJznu1ismVIreeoMIK/view?usp=drivesdk -->
 <!-- auteur: Milon -->
 <!-- compositeur: Jo Akepsimas -->
 

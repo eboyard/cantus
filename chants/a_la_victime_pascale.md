@@ -1,4 +1,5 @@
 <!-- titre: À la Victime pascale (Séquence de Pâques) -->
+<!-- partition: https://drive.google.com/file/d/1_bzfCsIfdl_YoDJcI8aU9HZaThi90wlR/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Philippe Robert -->
 

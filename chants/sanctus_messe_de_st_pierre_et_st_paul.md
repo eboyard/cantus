@@ -1,4 +1,5 @@
 <!-- titre: Messe de St Pierre et St Paul - Saint le Seigneur -->
+<!-- partition: https://drive.google.com/file/d/11hkoHF1QgvkZQaYu1LmVVa2SSAi9EM6l/view?usp=drivesdk; https://drive.google.com/file/d/1NbhyoV4WcCeaaHD8MjRY03K9icuYJS5F/view?usp=drivesdk -->
 <!-- auteur: AELF ; Patrick Richard -->
 <!-- compositeur: Patrick Richard -->
 

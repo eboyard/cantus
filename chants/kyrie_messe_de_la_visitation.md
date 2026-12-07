@@ -1,4 +1,5 @@
 <!-- titre: Messe de la Visitation - Kyrie -->
+<!-- partition: https://drive.google.com/file/d/1lIm3xgArKBOQVRCpxMdj250nX_Z3Hisv/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Communauté de l'Emmanuel -->
 

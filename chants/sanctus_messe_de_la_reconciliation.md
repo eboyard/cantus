@@ -1,4 +1,5 @@
 <!-- titre: Messe de la réconciliation - Sanctus -->
+<!-- partition: https://drive.google.com/file/d/123SBzZe-rcXHACmM7KlD8k1Dmp-NZZYD/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Michel Wackenheim -->
 

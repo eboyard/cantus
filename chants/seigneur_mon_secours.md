@@ -1,4 +1,5 @@
 <!-- titre: Seigneur, mon secours -->
+<!-- partition: https://drive.google.com/file/d/1QnnmyAV7Sp4vQy20YBCoyYLwWPYudyix/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (M. Hagemann) -->
 <!-- compositeur: Communauté de l'Emmanuel (M. Hagemann) -->
 

@@ -1,4 +1,5 @@
 <!-- titre: Ô Père, Dieu du ciel et de la terre -->
+<!-- partition: https://drive.google.com/file/d/1bn3q-vDF7KLF3-bT8b2IGegf696o96is/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (Rohan Lobo) -->
 <!-- compositeur: Communauté de l'Emmanuel (Rohan Lobo) -->
 

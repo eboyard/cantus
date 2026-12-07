@@ -1,4 +1,5 @@
 <!-- titre: Ce jour que fit le Seigneur (Psaume 117, jour de Pâques) -->
+<!-- partition: https://drive.google.com/file/d/1ESAlqoKXMX3IkLoHXBd2CLKhzymoExXN/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Jean-Marc Duménil -->
 

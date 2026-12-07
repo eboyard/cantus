@@ -1,4 +1,5 @@
 <!-- titre: Berthier - J'ai vu l'eau vive -->
+<!-- partition: https://drive.google.com/file/d/1GNUgnpnZXfi0h7wKybYSJKedrpEcw0G3/view?usp=drivesdk -->
 <!-- auteur: AELF (Association Épiscopale de Liturgie Francophone),CFC (Commission Francophone Cistércienne) -->
 <!-- compositeur: Jacques Berthier -->
 

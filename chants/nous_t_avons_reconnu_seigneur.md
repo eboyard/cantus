@@ -1,4 +1,5 @@
 <!-- titre: Nous t'avons reconnu, Seigneur -->
+<!-- partition: https://drive.google.com/file/d/1sUJrN9KW1fAzxm_g5l9-nEQ3e_FK1zwW/view?usp=drivesdk -->
 <!-- auteur: Noël Colombier ; Communauté de l'Emmanuel -->
 <!-- compositeur: Noël Colombier ; Christian Souperbiet ; Communauté de l'Emmanuel -->
 

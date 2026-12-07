@@ -1,4 +1,5 @@
 <!-- titre: Glorious - Ave Maria -->
+<!-- partition: https://drive.google.com/file/d/1rUlxNe2FluqRyO_DAg9rUOW2igq6Nttd/view?usp=drivesdk -->
 <!-- auteur: AELF (Association Épiscopale de Liturgie Francophone) -->
 <!-- compositeur: Benjamin Pouzin,Thomas Pouzin -->
 

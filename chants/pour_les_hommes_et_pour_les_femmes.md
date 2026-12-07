@@ -1,4 +1,5 @@
 <!-- titre: Pour les hommes et pour les femmes -->
+<!-- partition: https://drive.google.com/file/d/1Ji4uFceOgFUWb6D2pPBtL_0bL72VxbEJ/view?usp=drivesdk -->
 <!-- auteur: Pierre-Michel Gambarelli -->
 <!-- compositeur: Jean-Pierre Kempf -->
 

@@ -1,4 +1,5 @@
 <!-- titre: Messe au Dieu de la paix - Seigneur, prends pitié -->
+<!-- partition: https://drive.google.com/file/d/1j79DWOBK_Rx2XKM5yjewEjBzMkdysQ_M/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Jean-Jo Roux -->
 

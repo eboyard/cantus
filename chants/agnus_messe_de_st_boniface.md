@@ -1,4 +1,5 @@
 <!-- titre: Messe de St Boniface - Agnus -->
+<!-- partition: https://drive.google.com/file/d/1lSPuMad7cWxvgvTLhlErks-v4BNQdyoy/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Communauté de l'Emmanuel -->
 

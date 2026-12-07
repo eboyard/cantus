@@ -1,4 +1,5 @@
 <!-- titre: Mon Père, je m'abandonne à toi -->
+<!-- partition: https://drive.google.com/file/d/110RxUeUiLHTtnTmenZQDZzifJL7luY91/view?usp=drivesdk; https://drive.google.com/file/d/1wxwizc6Md9qcBhGnrGDS8NYxqcQh54OY/view?usp=drivesdk -->
 <!-- auteur: Charles de Foucauld -->
 <!-- compositeur: Communauté de l'Emmanuel (J.-F. Léost) -->
 

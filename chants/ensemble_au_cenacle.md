@@ -1,4 +1,5 @@
 <!-- titre: Ensemble au Cénacle (Auprès de Marie) -->
+<!-- partition: https://drive.google.com/file/d/1Dxyyyih4ssAg1Tl34pD8NRsGFlHeccKo/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel -->
 <!-- compositeur: Communauté de l'Emmanuel -->
 

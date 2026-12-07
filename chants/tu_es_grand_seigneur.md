@@ -1,4 +1,5 @@
 <!-- titre: Tu es grand Seigneur -->
+<!-- partition: https://drive.google.com/file/d/1-c2kWMEbVFrE9Egmn9udxhZ-RaoGpq6Y/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel ; David Julien -->
 <!-- compositeur: Communauté de l'Emmanuel ; David Julien -->
 

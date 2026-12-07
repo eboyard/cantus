@@ -1,4 +1,5 @@
 <!-- titre: Messe de la Visitation - Gloria -->
+<!-- partition: https://drive.google.com/file/d/1mPdWKsoRoqFQFDZv_a9U1A_ZEtVoCZqS/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Communauté de l'Emmanuel -->
 

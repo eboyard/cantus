@@ -1,4 +1,5 @@
 <!-- titre: Messe de St Paul - Kyrie -->
+<!-- partition: https://drive.google.com/file/d/1tT3ECO0tUPtyJE_v903aBI_F61QXXNlO/view?usp=drivesdk -->
 <!-- auteur: AELF ; Liturgie romaine -->
 <!-- compositeur: Communauté de l'Emmanuel (L.-E. de Labarthe) -->
 

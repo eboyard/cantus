@@ -1,4 +1,5 @@
 <!-- titre: Jésus, me voici devant toi -->
+<!-- partition: https://drive.google.com/file/d/1F6qofVUAFeySmqwTOWP_vHqYUzMj7FI3/view?usp=drivesdk -->
 <!-- auteur: Jean-Claude Gianadda -->
 <!-- compositeur: Jean-Claude Gianadda -->
 

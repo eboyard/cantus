@@ -1,4 +1,5 @@
 <!-- titre: Jésus le Christ (Taizé) -->
+<!-- partition: https://drive.google.com/file/d/1K9YeqfZMVTQMCdfXY1UfzWY06i8lnT09/view?usp=drivesdk -->
 <!-- auteur: Bible (texte) -->
 <!-- compositeur: Jacques Berthier -->
 

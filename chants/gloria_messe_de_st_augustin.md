@@ -1,4 +1,5 @@
 <!-- titre: Messe de St Augustin - Gloria -->
+<!-- partition: https://drive.google.com/file/d/18u4jlUQQXZlKjyzE0jlfuEf-JBfN0hUe/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Communauté de l'Emmanuel (B. Carraud) -->
 

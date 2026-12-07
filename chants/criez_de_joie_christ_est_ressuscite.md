@@ -1,4 +1,5 @@
 <!-- titre: Criez de joie, Christ est ressuscité -->
+<!-- partition: https://drive.google.com/file/d/1CI0MUoRVli3YNCG4H8AsaZWMud2xtLHp/view?usp=drivesdk -->
 <!-- auteur: Cissy Suijkerbuijk ; Communauté de l'Emmanuel (E. Perrot) -->
 <!-- compositeur: Cissy Suijkerbuijk ; Communauté de l'Emmanuel (E. Perrot) -->
 

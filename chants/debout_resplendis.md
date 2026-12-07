@@ -1,4 +1,5 @@
 <!-- titre: Debout, resplendis -->
+<!-- partition: https://drive.google.com/file/d/1dgZoji6v6zgteQRgX-C1NMXjJ9Uga3Y1/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (J.-M. Morin) -->
 <!-- compositeur: Communauté de l'Emmanuel (J.-M. Morin) -->
 

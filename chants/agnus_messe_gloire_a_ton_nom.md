@@ -1,4 +1,5 @@
 <!-- titre: Messe Gloire à ton Nom - Agneau de Dieu -->
+<!-- partition: https://drive.google.com/file/d/18Eu3ZCw1TbwXZVKkNjj6O7XEadDyHwTU/view?usp=drivesdk -->
 <!-- auteur: AELF ; Marie-Louise Valentin -->
 <!-- compositeur: Marie-Louise Valentin -->
 

@@ -1,4 +1,5 @@
 <!-- titre: Saint-Esprit (Voici mon cœur) -->
+<!-- partition: https://drive.google.com/file/d/1zQtmaZwZ3g6bkEqm6eOx6mogIhWnGj9J/view?usp=drivesdk; https://drive.google.com/file/d/1ZNqrvyFMizedz2NqPQ4et1Rvbv4NBAm2/view?usp=drivesdk -->
 <!-- auteur: Thomas et Benjamin Pouzin -->
 <!-- compositeur: Thomas et Benjamin Pouzin -->
 

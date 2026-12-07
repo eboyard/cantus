@@ -1,4 +1,5 @@
 <!-- titre: Ô Éternel -->
+<!-- partition: https://drive.google.com/file/d/1ZPyviSIrot9zsjNFRGLRglLdx_shpbSt/view?usp=drivesdk -->
 <!-- auteur: Communauté du Chemin Neuf (C. Brun) -->
 <!-- compositeur: Mélodie hébraïque traditionnelle -->
 

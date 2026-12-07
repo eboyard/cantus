@@ -1,4 +1,5 @@
 <!-- titre: Acclamez-le -->
+<!-- partition: https://drive.google.com/file/d/1vHFufCuSOgz9qZhZvUDw4ZdtrfoQ1_XA/view?usp=drivesdk -->
 <!-- auteur: AELF ; Bible de Jérusalem ; Communauté de l'Emmanuel (J.-F. Léost) -->
 <!-- compositeur: Jean Huot ; Joseph Gelineau ; Communauté de l'Emmanuel (J.-F. Léost) -->
 

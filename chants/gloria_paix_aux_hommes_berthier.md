@@ -1,4 +1,5 @@
 <!-- titre: Berthier - Gloire à Dieu, paix aux hommes -->
+<!-- partition: https://drive.google.com/file/d/1n6ni3we4JyCEZuNukvMilk_rhThH5byY/view?usp=drivesdk -->
 <!-- auteur: AELF (Association Épiscopale de Liturgie Francophone) -->
 <!-- compositeur: Jacques Berthier ... Gloire à Dieu, paix aux hommes ... Interprété par le chœur de l'abbaye Notre-Dame du Bec. -->
 

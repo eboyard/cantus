@@ -1,4 +1,5 @@
 <!-- titre: Ils deviennent chemin -->
+<!-- partition: https://drive.google.com/file/d/1wq9Dihi4Qn2up9QSVgPmY_Qg3CDGgz5X/view?usp=drivesdk -->
 <!-- auteur: Sophie Gall ; Jean-Yves Gall -->
 <!-- compositeur: Jean-Yves Gall -->
 

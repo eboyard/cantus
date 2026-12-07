@@ -1,4 +1,5 @@
 <!-- titre: Messe de St Augustin - Anamnèse -->
+<!-- partition: https://drive.google.com/file/d/13sOdvKB-mYC2-36C7Os62BnMBA_hIOAW/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Communauté de l'Emmanuel (B. Carraud) -->
 

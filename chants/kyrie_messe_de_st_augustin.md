@@ -1,4 +1,5 @@
 <!-- titre: Messe de Saint Augustin - Kyrie -->
+<!-- partition: https://drive.google.com/file/d/13Cx2Oek6KhOJ0FCFXMm7qlW-M_4IYkj5/view?usp=drivesdk -->
 <!-- auteur: AELF ; Liturgie romaine -->
 <!-- compositeur: Communauté de l'Emmanuel (B. Carraud) -->
 

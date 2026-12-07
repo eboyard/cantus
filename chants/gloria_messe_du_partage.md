@@ -1,4 +1,5 @@
 <!-- titre: Messe du Partage - Gloire à Dieu -->
+<!-- partition: https://drive.google.com/file/d/1obdT8LuQLUulFlmdtdputsRsHO--80Us/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Étienne Daniel ; Pascal Daniel -->
 

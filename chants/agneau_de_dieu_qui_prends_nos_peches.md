@@ -1,4 +1,5 @@
 <!-- titre: Agneau de Dieu qui prends nos péchés (D 261) -->
+<!-- partition: https://drive.google.com/file/d/1YRjUa9KcFDH9O_sXUtDfGpi2oMBtoQbg/view?usp=drivesdk -->
 <!-- auteur: Jean Servel -->
 <!-- compositeur: Pierre Damon -->
 

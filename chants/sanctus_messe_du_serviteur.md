@@ -1,4 +1,5 @@
 <!-- titre: Messe du Serviteur - Saint, le Seigneur -->
+<!-- partition: https://drive.google.com/file/d/1yhgCCiMKYAr_Lg7GAHmXgUsmbximdIkT/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Laurent Grzybowski -->
 
