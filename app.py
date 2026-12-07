@@ -24,6 +24,7 @@ from scripts.github_pages import PagesExport, prepare_pages_export
 from scripts.document_downloads import download_script
 from scripts.github_publish import publish_sheet
 from scripts.song_editor import SongDraft, create_song, load_song, new_song_path, parse_song, save_song, serialize_song
+from scripts.song_editor import partition_links, set_song_partitions
 from scripts.song_types import MOMENTS, celebration_moments, moment_insertion_index, read_song_type, song_type, set_song_type
 from scripts.lyrics_format import lyrics_html
 from scripts.song_search import search_songs
@@ -229,7 +230,15 @@ def show_song_editor(selected: str, path: Path, title: str) -> bool:
             try:
                 with st.spinner("Chargement du chant depuis GitHub…"):
                     document, sha = load_song(token, repository, branch, selected)
-                st.session_state.song_editor = (signature, document, sha)
+                partitions = partition_links(document)
+                if not re.search(r"<!--[ \t]*partition[ \t]*:", document, re.IGNORECASE):
+                    # Les liens peuvent avoir été ajoutés au catalogue local
+                    # avant leur publication dans la branche distante.
+                    try:
+                        partitions = partition_links(path.read_text(encoding="utf-8-sig"))
+                    except OSError:
+                        pass
+                st.session_state.song_editor = (signature, document, sha, "\n".join(partitions))
                 st.session_state.pop("song_edit_result", None)
                 # Un nouveau formulaire ne récupère jamais les champs d'un autre chant.
                 for key in list(st.session_state):
@@ -244,6 +253,12 @@ def show_song_editor(selected: str, path: Path, title: str) -> bool:
 
     with st.form("song_editor_form"):
         document = st.text_area("Contenu Markdown", value=editor[1], height=500, key="song_edit_markdown")
+        initial_partitions = "\n".join(partition_links(editor[1]))
+        displayed_partitions = editor[3] if len(editor) > 3 else initial_partitions
+        partitions = st.text_area(
+            "Partitions", value=displayed_partitions, key="song_edit_partitions",
+            help="Un lien HTTP ou HTTPS par ligne. Videz ce champ pour retirer les partitions. Si ce champ est modifié, il remplace le tag partition du contenu Markdown.",
+        )
         initial_type = song_type(editor[1])
         selected_type = st.selectbox(
             "Type du chant dans le carnet", options=["", *MOMENTS],
@@ -259,9 +274,11 @@ def show_song_editor(selected: str, path: Path, title: str) -> bool:
     if submitted:
         try:
             check_song_publication_code(publication_code, password, token)
+            if partitions != initial_partitions:
+                document = set_song_partitions(document, partitions)
             if selected_type != initial_type:
                 document = set_song_type(document, selected_type)
-            if document == editor[1]:
+            if document == editor[1] and partitions == displayed_partitions:
                 st.info("Aucune modification à enregistrer.")
                 return True
             if not document.strip() or not any(part.strip() for part in build_slides(document)):
@@ -316,6 +333,7 @@ def show_song_creator() -> bool:
         title = st.text_input("Titre du chant", key="song_create_title")
         lyrics = st.text_area("Paroles (Markdown)", height=400, key="song_create_lyrics",
                               help="Séparez les parties par --- ; utilisez <!-- refrain --> et <!-- couplet --> pour les identifier.")
+        partitions = st.text_area("Partitions", key="song_create_partitions", help="Un lien HTTP ou HTTPS par ligne (facultatif).")
         selected_type = st.selectbox(
             "Type du chant dans le carnet", options=["", *MOMENTS], key="song_create_type",
             format_func=lambda value: value or "Non renseigné",
@@ -330,6 +348,7 @@ def show_song_creator() -> bool:
         try:
             check_song_publication_code(publication_code, password, token)
             document = set_song_type(serialize_song(SongDraft(title, lyrics)), selected_type)
+            document = set_song_partitions(document, partitions)
             selected = new_song_path(title)
             path = ROOT / selected
             if path.exists():
@@ -414,6 +433,10 @@ def show_lyrics() -> None:
         st.caption(f"Auteur : {credits.author or 'Non renseigné'}")
         st.caption(f"Compositeur : {credits.composer or 'Non renseigné'}")
         st.caption(f"Type du chant : {read_song_type(path) or 'Non renseigné'}")
+        partitions = partition_links(path.read_text(encoding="utf-8-sig"))
+        for number, url in enumerate(partitions, start=1):
+            label = "Voir la partition" if len(partitions) == 1 else f"Voir la partition {number}"
+            st.link_button(label, url)
         slides = read_slides(path)
     except (OSError, ValueError) as error:
         st.error(f"Impossible de lire les paroles de {title} : {error}")
@@ -786,6 +809,11 @@ def _show_preparation() -> None:
                     format_func=lambda value: f"{MOMENTS.index(value) + 1}. {value}" if value else "Non renseigné",
                 )
                 try:
+                    document = catalog[key][1].read_text(encoding="utf-8-sig")
+                    partitions = partition_links(document)
+                    for number, url in enumerate(partitions, start=1):
+                        label = "Voir la partition" if len(partitions) == 1 else f"Voir la partition {number}"
+                        title_col.link_button(label, url)
                     parts = selected_song_parts(catalog[key][1])
                     psalm = read_song_type(catalog[key][1]) in {"Psaume", "Cantique"}
                     has_refrain = any(part.kind == "refrain" for part in parts)

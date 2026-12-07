@@ -10,10 +10,77 @@ from streamlit.testing.v1 import AppTest
 from ui_helpers import preparation_value, set_preparation_value
 
 from scripts.markdown_to_pptx import build_slides
-from scripts.song_editor import SongDraft, load_song, parse_song, save_song, serialize_song
+from scripts.song_editor import SongDraft, load_song, parse_song, save_song, serialize_song, partition_links, set_song_partitions
 
 
 class SongEditorTests(unittest.TestCase):
+    def test_editor_prefills_local_sanctus_partitions_when_remote_tag_is_missing(self):
+        source = Path(__file__).resolve().parents[1] / "chants/sanctus_messe_de_la_reconciliation.md"
+        local_document = source.read_text(encoding="utf-8-sig")
+        expected = partition_links(local_document)
+        self.assertTrue(expected)
+        remote_document = set_song_partitions(local_document, "")
+        with TemporaryDirectory() as directory:
+            song = Path(directory) / source.name
+            settings = {"publish_password": "code-test", "token": "token", "repository": "owner/repo", "branch": "main"}
+            with patch("app.song_catalog", return_value={"chants/song.md": ("Sanctus", song)}), \
+                    patch("app.github_setting", side_effect=lambda name, default="": settings.get(name, default)), \
+                    patch("app.load_song", return_value=(remote_document, "a" * 40)), \
+                    patch("app.save_song", return_value="https://github.com/owner/repo/commit/" + "b" * 40) as save:
+                for value in ("\n".join(expected), ""):
+                    song.write_text(local_document, encoding="utf-8")
+                    app = AppTest.from_string("from app import show_lyrics\nshow_lyrics()").run()
+                    app.selectbox[0].select("chants/song.md").run()
+                    next(button for button in app.button if button.label == "Modifier").click().run()
+                    self.assertEqual(app.text_area(key="song_edit_partitions").value, "\n".join(expected))
+                    app.text_area(key="song_edit_partitions").set_value(value)
+                    app.text_input(key="song_edit_password").set_value("code-test")
+                    next(button for button in app.button if button.label == "Enregistrer").click().run()
+                    self.assertFalse(app.exception)
+                    self.assertEqual(partition_links(save.call_args.args[4]), value.splitlines())
+                    self.assertEqual(partition_links(song.read_text(encoding="utf-8")), value.splitlines())
+                    self.assertEqual(save.call_args.args[5], "a" * 40)
+
+    def test_partitions_preserve_explicit_order_and_round_trip(self):
+        lyrics = "<!-- ordre: C1 R -->\n<!-- refrain -->\nRefrain\n---\n<!-- couplet: C1 -->\nCouplet"
+        draft = SongDraft("Chant", lyrics, partition="https://example.com/a.pdf; https://example.com/b.pdf")
+        document = serialize_song(draft)
+        self.assertEqual(parse_song(document), draft)
+        self.assertEqual(partition_links(document), ["https://example.com/a.pdf", "https://example.com/b.pdf"])
+        self.assertEqual(build_slides(document), ["Couplet", "Refrain"])
+        changed = set_song_partitions(document, "https://example.com/c.pdf\nhttps://example.com/d.pdf")
+        self.assertEqual(partition_links(changed), ["https://example.com/c.pdf", "https://example.com/d.pdf"])
+        self.assertEqual(build_slides(changed), ["Couplet", "Refrain"])
+        self.assertEqual(set_song_partitions(changed, ""), serialize_song(SongDraft("Chant", lyrics)))
+        for invalid in ("pas un lien", "javascript:alert(1)", "https://", "https://example.com/<!--x-->"):
+            with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                set_song_partitions(document, invalid)
+
+    def test_partition_field_updates_adds_and_removes_links_without_changing_lyrics(self):
+        with TemporaryDirectory() as directory:
+            song = Path(directory) / "song.md"
+            original = "<!-- titre: Chant -->\n<!-- partition: https://example.com/a.pdf; https://example.com/b.pdf -->\nAncien"
+            song.write_text(original, encoding="utf-8")
+            settings = {"publish_password": "code-test", "token": "token", "repository": "owner/repo", "branch": "main"}
+            with patch("app.song_catalog", return_value={"chants/song.md": ("Chant", song)}), \
+                    patch("app.github_setting", side_effect=lambda name, default="": settings.get(name, default)), \
+                    patch("app.load_song", side_effect=lambda *args: (song.read_text(encoding="utf-8"), "a" * 40)), \
+                    patch("app.save_song", return_value="https://github.com/owner/repo/commit/" + "b" * 40) as save:
+                app = AppTest.from_string("from app import show_lyrics\nshow_lyrics()").run()
+                app.selectbox[0].select("chants/song.md").run()
+                for value in ("https://example.com/c.pdf\nhttps://example.com/d.pdf", "", "https://example.com/new.pdf"):
+                    next(button for button in app.button if button.label == "Modifier").click().run()
+                    self.assertEqual(app.text_area(key="song_edit_partitions").value,
+                                     "\n".join(partition_links(song.read_text(encoding="utf-8"))))
+                    app.text_area(key="song_edit_partitions").set_value(value)
+                    app.text_input(key="song_edit_password").set_value("code-test")
+                    next(button for button in app.button if button.label == "Enregistrer").click().run()
+                    self.assertFalse(app.exception)
+                    document = song.read_text(encoding="utf-8")
+                    self.assertEqual(partition_links(document), value.splitlines())
+                    self.assertEqual(build_slides(document), ["Ancien"])
+                    self.assertEqual(save.call_args.args[4], document)
+
     def test_metadata_preserves_order_and_does_not_enter_projection(self):
         lyrics = "<!-- ordre: C1 R -->\n<!-- refrain -->\nRefrain\n---\n<!-- couplet: C1 -->\nCouplet"
         draft = SongDraft("Été", lyrics, "Auteur", "Do Sol\nFa Do", "Do", "Licence\nSource", composer="Compositeur")
@@ -83,7 +150,7 @@ class SongEditorTests(unittest.TestCase):
                 app.text_input(key="song_edit_password").set_value("code-test")
                 self.assertEqual([field.label for field in app.text_input],
                                  ["Rechercher un chant par titre, paroles, auteur ou compositeur", "Code de publication"])
-                self.assertEqual([field.label for field in app.text_area], ["Contenu Markdown"])
+                self.assertEqual([field.label for field in app.text_area], ["Contenu Markdown", "Partitions"])
                 original = song.read_text(encoding="utf-8")
                 self.assertEqual(app.text_area[0].value, original)
                 edited = original.replace("Ancien", "**Nouveau** <u>texte</u>").replace("titre: Chant", "titre: Nouveau titre") + "\n\n"

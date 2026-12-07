@@ -10,7 +10,7 @@ from streamlit.testing.v1 import AppTest
 
 from ui_helpers import preparation_value, set_preparation_value
 
-from scripts.song_editor import create_song, new_song_path, parse_song
+from scripts.song_editor import create_song, new_song_path, parse_song, partition_links
 from scripts.song_types import MOMENTS, song_type
 
 
@@ -74,6 +74,7 @@ class SongCreationTests(unittest.TestCase):
             self.click(app, "Ajouter un chant")
             app.text_input[0].set_value("Écoute mon âme")
             app.text_area[0].set_value("<!-- refrain -->\n**Refrain**\n---\nUn couplet")
+            app.text_area(key="song_create_partitions").set_value("https://example.com/partition.pdf")
             app.selectbox[0].select(MOMENTS[0])
             self.click(app, "Enregistrer")
             self.assertFalse(app.exception)
@@ -81,6 +82,7 @@ class SongCreationTests(unittest.TestCase):
             self.assertEqual(create.call_args.args[:4], ("token", "owner/repo", "main", "chants/ecoute_mon_ame.md"))
             document = (root / "chants/ecoute_mon_ame.md").read_text(encoding="utf-8")
             self.assertEqual(parse_song(document).title, "Écoute mon âme")
+            self.assertEqual(partition_links(document), ["https://example.com/partition.pdf"])
             self.assertEqual(song_type(document), MOMENTS[0])
             self.assertEqual(app.selectbox[0].value, "chants/ecoute_mon_ame.md")
             self.assertEqual(preparation_value(app, "song_order"), ["chants/existing.md"])
