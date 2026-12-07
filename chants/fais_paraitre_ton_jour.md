@@ -1,4 +1,5 @@
 <!-- titre: Fais paraître ton jour (refrain) -->
+<!-- partition: https://drive.google.com/file/d/1wp5WL9jNAFVtLtKyJOewHF1lzmbL2-KZ/view?usp=drivesdk -->
 <!-- auteur: Didier Rimaud -->
 <!-- compositeur: Jacques Berthier -->
 

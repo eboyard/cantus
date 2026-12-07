@@ -1,4 +1,5 @@
 <!-- titre: Venez, approchons-nous de la table du Christ -->
+<!-- partition: https://drive.google.com/file/d/1mzkwjhiYkd1n0tdHy6Z7jos7Z0s4LdOx/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (A. Dumont) -->
 <!-- compositeur: Communauté de l'Emmanuel (A. Dumont) -->
 

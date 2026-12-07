@@ -1,4 +1,5 @@
 <!-- titre: Messe de la grâce - Kyrie -->
+<!-- partition: https://drive.google.com/file/d/1yQ0zFbc3CIMDxdB_XaVDek_TpKPMgSSG/view?usp=drivesdk -->
 <!-- auteur: Glorious -->
 <!-- compositeur: Glorious -->
 <!-- ordre: C1 C2 C1 -->

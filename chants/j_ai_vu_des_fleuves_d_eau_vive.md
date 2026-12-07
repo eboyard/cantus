@@ -1,4 +1,5 @@
 <!-- titre: J'ai vu des fleuves d'eau vive (aspersion, Pâques) -->
+<!-- partition: https://drive.google.com/file/d/1e8wWTLbj-CA-0NqJRU-ZXClIt179-Fk9/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (M. Wittal) -->
 <!-- compositeur: Communauté de l'Emmanuel (M. Wittal) -->
 

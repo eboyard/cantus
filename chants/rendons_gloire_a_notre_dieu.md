@@ -1,4 +1,5 @@
 <!-- titre: Rendons gloire à notre Dieu -->
+<!-- partition: https://drive.google.com/file/d/1Tt_eTw4UKZfMQtzvWIypHWcoWee3NYbP/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (J.-F. Léost) -->
 <!-- compositeur: Communauté de l'Emmanuel (J.-F. Léost) -->
 

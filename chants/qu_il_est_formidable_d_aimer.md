@@ -1,4 +1,5 @@
 <!-- titre: Qu'il est formidable d'aimer -->
+<!-- partition: https://drive.google.com/file/d/1RP7oIIvk-DXgMe5px0rz2HB7ggFxO2A7/view?usp=drivesdk -->
 <!-- auteur: Jean-Claude Gianadda -->
 <!-- compositeur: Jean-Claude Gianadda -->
 

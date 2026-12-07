@@ -1,4 +1,5 @@
 <!-- titre: Peuple fidèle -->
+<!-- partition: https://drive.google.com/file/d/15cHImh1Tc-5ncyCr7wzcVIfmO8uq66jO/view?usp=drivesdk; https://drive.google.com/file/d/1W_oZrI4yP-KTNv4aIo1qgY_ObtZMLJie/view?usp=drivesdk -->
 <!-- auteur: Anonyme (traditionnel) -->
 <!-- compositeur: John Francis Wade (mélodie traditionnelle) -->
 <!-- ordre: C1 R C2 R R P1 -->

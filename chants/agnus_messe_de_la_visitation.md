@@ -1,4 +1,5 @@
 <!-- titre: Messe de la Visitation - Agnus -->
+<!-- partition: https://drive.google.com/file/d/1EYUbK_EykKzp1hQ5ky5cAMsyInQhR-iN/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Communauté de l'Emmanuel -->
 

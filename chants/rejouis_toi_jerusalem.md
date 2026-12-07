@@ -1,4 +1,5 @@
 <!-- titre: Réjouis-toi, Jérusalem (Avent, Noël, Épiphanie) -->
+<!-- partition: https://drive.google.com/file/d/1HN4qVxLihyVlcS4bsYV9KISLqTIIhwU4/view?usp=drivesdk -->
 <!-- auteur: Claude Bernard -->
 <!-- compositeur: Jacques Berthier -->
 

@@ -1,4 +1,5 @@
 <!-- titre: Sortez, soyez saints -->
+<!-- partition: https://drive.google.com/file/d/1nQOgGWmc22P0d1tjJ7ShZvd7PBLSvn5R/view?usp=drivesdk -->
 <!-- auteur: Sœur Agathe -->
 <!-- compositeur: Sœur Agathe -->
 

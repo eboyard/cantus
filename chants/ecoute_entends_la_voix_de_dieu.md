@@ -1,4 +1,5 @@
 <!-- titre: Écoute, entends la voix de Dieu -->
+<!-- partition: https://drive.google.com/file/d/11ZHmB5aXKS9w2Oavg3YvpOriuU_MHbl_/view?usp=drivesdk -->
 <!-- auteur: Claude Bernard -->
 <!-- compositeur: Jo Akepsimas -->
 

@@ -1,4 +1,5 @@
 <!-- titre: Tournez les yeux vers le Seigneur -->
+<!-- partition: https://drive.google.com/file/d/1nKZT_SsiivMaFG7HK-Pt9njsfQXmMzuV/view?usp=drivesdk -->
 <!-- auteur: Chantal Guerret-Fourneau -->
 <!-- compositeur: Chantal Guerret-Fourneau -->
 

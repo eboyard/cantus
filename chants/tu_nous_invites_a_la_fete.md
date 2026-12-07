@@ -1,4 +1,5 @@
 <!-- titre: Tu nous invites à la fête -->
+<!-- partition: https://drive.google.com/file/d/1E4TcP7TSa2qg7bihPMMV-VMguFNENBv3/view?usp=drivesdk -->
 <!-- auteur: Raymond Fau -->
 <!-- compositeur: Odette Vercruysse -->
 

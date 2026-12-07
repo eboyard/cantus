@@ -1,4 +1,5 @@
 <!-- titre: Que vienne ton règne -->
+<!-- partition: https://drive.google.com/file/d/1TtupiTdGIVtSVtan_Ip9fGo6fv7b2DBr/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel -->
 <!-- compositeur: Communauté de l'Emmanuel -->
 

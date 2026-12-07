@@ -1,4 +1,5 @@
 <!-- titre: Messe de St Thomas - Gloire à Dieu -->
+<!-- partition: https://drive.google.com/file/d/1BybhjMswBhCKJ9Tx1CTSz25h6p4bYcb8/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Communauté de l'Emmanuel -->
 

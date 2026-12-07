@@ -1,4 +1,5 @@
 <!-- titre: Messe de la Louange - Anamnèse -->
+<!-- partition: https://drive.google.com/file/d/1MqiAgQlHdtWFjNaDDIDIjjTt0QFJvfQ-/view?usp=drivesdk -->
 <!-- auteur: Claude Bernard ; Benoît Gschwind -->
 <!-- compositeur: Bertrand Bayle -->
 

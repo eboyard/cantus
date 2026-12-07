@@ -1,4 +1,5 @@
 <!-- titre: Préparez, à travers le désert -->
+<!-- partition: https://drive.google.com/file/d/1IvbRiSkS0qscbkfJv-z0AbGP-8haTFkG/view?usp=drivesdk -->
 <!-- auteur: Didier Rimaud -->
 <!-- compositeur: Jacques Berthier -->
 

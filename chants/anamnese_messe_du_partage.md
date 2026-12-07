@@ -1,4 +1,5 @@
 <!-- titre: Messe du Partage - Anamnèse -->
+<!-- partition: https://drive.google.com/file/d/1obdT8LuQLUulFlmdtdputsRsHO--80Us/view?usp=drivesdk -->
 <!-- auteur: Étienne Daniel ; Pascal Daniel -->
 <!-- compositeur: Étienne Daniel ; Pascal Daniel -->
 

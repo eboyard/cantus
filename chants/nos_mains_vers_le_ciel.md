@@ -1,4 +1,5 @@
 <!-- titre: Messe du FRAT - Nos mains vers le ciel (Hymne FRAT 2017) -->
+<!-- partition: https://drive.google.com/file/d/161mQuFfUW5xrxXfeHILf1HRP3rIvoofd/view?usp=drivesdk -->
 <!-- auteur: Laurent Grzybowski ; auteurs du Frat 2017 -->
 <!-- compositeur: À confirmer -->
 

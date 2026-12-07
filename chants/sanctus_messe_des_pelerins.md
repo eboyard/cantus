@@ -1,4 +1,5 @@
 <!-- titre: Messe des pèlerins - Saint, le Seigneur, Dieu de l'univers -->
+<!-- partition: https://drive.google.com/file/d/1O5ZxtVIl3nskcqMNHeCo9T0vto6t5q0W/view?usp=drivesdk -->
 <!-- auteur: AELF ; Benoît Gschwind -->
 <!-- compositeur: Michel Wackenheim -->
 

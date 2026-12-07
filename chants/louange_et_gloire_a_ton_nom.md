@@ -1,4 +1,5 @@
 <!-- titre: Louange et gloire à ton Nom -->
+<!-- partition: https://drive.google.com/file/d/1l9qS_X-t6UOA7kbykazvwPcYysmJhP54/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (E. Baranger) -->
 <!-- compositeur: Communauté de l'Emmanuel (E. Baranger) -->
 

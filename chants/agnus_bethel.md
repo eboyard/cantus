@@ -1,4 +1,5 @@
 <!-- titre: Bethel - Agneau de Dieu -->
+<!-- partition: https://drive.google.com/file/d/16UFrvE0xit8h9hwcL8TbJx5jQfMxjtUt/view?usp=drivesdk -->
 <!-- auteur: Jean-Marie Woehl ; Alain Christophe ; Odile de Galard ; Damien Gaumont -->
 <!-- compositeur: Jean-Marie Woehl ; Alain Christophe ; Odile de Galard ; Damien Gaumont -->
 

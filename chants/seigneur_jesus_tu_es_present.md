@@ -1,4 +1,5 @@
 <!-- titre: Seigneur Jésus, tu es présent -->
+<!-- partition: https://drive.google.com/file/d/1VRfc2S4lxS6lBX2EunZ5sE9UM949v1ph/view?usp=drivesdk -->
 <!-- auteur: Marie-Françoise Penhard -->
 <!-- compositeur: Marie-Françoise Penhard -->
 

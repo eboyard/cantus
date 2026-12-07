@@ -1,4 +1,5 @@
 <!-- titre: Lumière dans nos vies, Emmanuel -->
+<!-- partition: https://drive.google.com/file/d/1H9vhg_YwPcjNPGY5mrBSxGTmF_SaTDHq/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel,Communauté de l'Emmanuel (L. Pavageau) -->
 <!-- compositeur: Communauté de l'Emmanuel,Communauté de l'Emmanuel (L. Pavageau) -->
 

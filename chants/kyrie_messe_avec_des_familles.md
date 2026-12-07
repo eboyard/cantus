@@ -1,4 +1,5 @@
 <!-- titre: Messe avec des familles - Seigneur, prends pitié -->
+<!-- partition: https://drive.google.com/file/d/1RIW9yDZfS-RBe2cw7xEgai5nI1T1t12V/view?usp=drivesdk -->
 <!-- auteur: Patrick Richard -->
 <!-- compositeur: Patrick Richard -->
 

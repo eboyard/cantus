@@ -1,4 +1,5 @@
 <!-- titre: Messe des pèlerins - Anamnèse -->
+<!-- partition: https://drive.google.com/file/d/1Ti0-PTfv-eV76DVMHmP4reQ6ifvaGw3v/view?usp=drivesdk; https://drive.google.com/file/d/1zqWT20eFdlzCrEchqus1ZEji5zOSYK2w/view?usp=drivesdk -->
 <!-- auteur: AELF ; Benoît Gschwind -->
 <!-- compositeur: Michel Wackenheim -->
 

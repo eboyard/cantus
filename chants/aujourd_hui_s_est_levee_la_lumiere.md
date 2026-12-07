@@ -1,4 +1,5 @@
 <!-- titre: Aujourd'hui s'est levée la lumière -->
+<!-- partition: https://drive.google.com/file/d/112sG5HDdz5zdQtXTqAh0GperYkmVZ9rJ/view?usp=drivesdk -->
 <!-- auteur: Thierry Malet -->
 <!-- compositeur: Communauté de l'Emmanuel (F. Tillet) -->
 

@@ -1,4 +1,5 @@
 <!-- titre: Il est né le divin enfant -->
+<!-- partition: https://drive.google.com/file/d/18O5iqp7P21JqhtegJhu7n4-r74dbdDGq/view?usp=drivesdk -->
 <!-- auteur: Traditionnel ; Anonyme -->
 <!-- compositeur: Traditionnel ; Anonyme,André Gouzes -->
 

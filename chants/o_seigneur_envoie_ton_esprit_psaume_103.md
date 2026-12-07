@@ -1,4 +1,5 @@
 <!-- titre: Ô Seigneur, envoie ton Esprit (Psaume 103) -->
+<!-- partition: https://drive.google.com/file/d/1_OevAeRvQ05gnGNWuKs_wyJl6BQu92RZ/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: À identifier (version non précisée) -->
 

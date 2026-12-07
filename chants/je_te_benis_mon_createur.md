@@ -1,4 +1,5 @@
 <!-- titre: Je te bénis, mon Créateur -->
+<!-- partition: https://drive.google.com/file/d/1ZcVx7tXUsEGzl1lddTmvdWv7OO6_blbQ/view?usp=drivesdk -->
 <!-- auteur: Fraternité des jeunes du Chemin Neuf -->
 <!-- compositeur: Fraternité des jeunes du Chemin Neuf -->
 

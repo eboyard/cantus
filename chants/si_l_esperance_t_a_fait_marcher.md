@@ -1,4 +1,5 @@
 <!-- titre: Si l'espérance t'a fait marcher -->
+<!-- partition: https://drive.google.com/file/d/1qKxeVihcdjf0CQ4HSLyFZ1PKSlCgEG8T/view?usp=drivesdk -->
 <!-- auteur: Michel Scouarnec -->
 <!-- compositeur: Jo Akepsimas -->
 

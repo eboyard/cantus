@@ -1,4 +1,5 @@
 <!-- titre: Il a changé nos vies -->
+<!-- partition: https://drive.google.com/file/d/1fAiuUZhScdCu2FxFPKiF9PFDfxo2hyQF/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel -->
 <!-- compositeur: Communauté de l'Emmanuel -->
 

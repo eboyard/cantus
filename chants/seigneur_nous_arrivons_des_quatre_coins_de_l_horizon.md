@@ -1,4 +1,5 @@
 <!-- titre: Seigneur, nous arrivons des quatre coins de l'horizon -->
+<!-- partition: https://drive.google.com/file/d/1Gka5y7iquNNRueELUay_2kfWbedvPxY4/view?usp=drivesdk -->
 <!-- auteur: À identifier (titre seul insuffisant) -->
 <!-- compositeur: À identifier (titre seul insuffisant) -->
 

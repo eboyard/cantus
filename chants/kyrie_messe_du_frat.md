@@ -1,4 +1,5 @@
 <!-- titre: Messe du FRAT - Prends pitié -->
+<!-- partition: https://drive.google.com/file/d/1n5YmGlsaVuSlVjUKmns-DpBRvpfyJYv1/view?usp=drivesdk; https://drive.google.com/file/d/1S47aXxDzvS0wHmm_TAHQYILzRHyJC433/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Jo Akepsimas ; Laurent Grzybowski -->
 

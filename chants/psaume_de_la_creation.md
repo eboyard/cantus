@@ -1,4 +1,5 @@
 <!-- titre: Psaume de la création -->
+<!-- partition: https://drive.google.com/file/d/1FbI0g6pPzBXQdLH-crDL2rxpcXm1VhbZ/view?usp=drivesdk -->
 <!-- auteur: Patrick Richard -->
 <!-- compositeur: Patrick Richard -->
 

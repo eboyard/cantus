@@ -1,4 +1,5 @@
 <!-- titre: Les soldats ont enchaîné tes mains -->
+<!-- partition: https://drive.google.com/file/d/1OL-UIOJbHYkvWTKC749jWPbiaqHNgvXJ/view?usp=drivesdk -->
 <!-- auteur: CNPL,Michel Scouarnec -->
 <!-- compositeur: Jo Akepsimas -->
 

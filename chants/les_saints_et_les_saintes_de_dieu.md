@@ -1,4 +1,5 @@
 <!-- titre: Les saints et les saintes de Dieu -->
+<!-- partition: https://drive.google.com/file/d/1fui1p3fUx0IxF8lVIbZjCzRkVS63-Law/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (I. Izzi) -->
 <!-- compositeur: Communauté de l'Emmanuel (I. Izzi) -->
 

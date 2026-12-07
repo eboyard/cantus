@@ -1,4 +1,5 @@
 <!-- titre: Avec toi, nous irons au désert -->
+<!-- partition: https://drive.google.com/file/d/1S6xregm4Y8LWxNciuw7aLFog3kLP8iyS/view?usp=drivesdk -->
 <!-- auteur: Jean Servel -->
 <!-- compositeur: Joseph Gelineau -->
 

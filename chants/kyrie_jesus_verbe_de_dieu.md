@@ -1,4 +1,5 @@
 <!-- titre: Jésus, Verbe de Dieu (Kyrie) -->
+<!-- partition: https://drive.google.com/file/d/13ZPSizFT8SMX_AZvI52eYCuyznH1Hgn1/view?usp=drivesdk -->
 <!-- auteur: Didier Rimaud -->
 <!-- compositeur: Jacques Berthier -->
 

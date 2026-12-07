@@ -1,4 +1,5 @@
 <!-- titre: Homme au milieu des hommes (chant de pénitence) -->
+<!-- partition: https://drive.google.com/file/d/1KYzghihzHF16M8CWIA10DFmzeLtVMKyD/view?usp=drivesdk -->
 <!-- auteur: Didier Rimaud -->
 <!-- compositeur: Jacques Berthier -->
 

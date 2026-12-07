@@ -1,4 +1,5 @@
 <!-- titre: Messe de St Jean - Gloria -->
+<!-- partition: https://drive.google.com/file/d/1PK1lVZwWCl1OnpRFfBHwUpYuopKQ-U1Q/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Communauté de l'Emmanuel (M. Hagemann) -->
 

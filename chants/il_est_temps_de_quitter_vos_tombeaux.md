@@ -1,4 +1,5 @@
 <!-- titre: Il est temps de quitter vos tombeaux -->
+<!-- partition: https://drive.google.com/file/d/1cqJJl87pXLr1_8l8ddfRErH1Tn5qTIBe/view?usp=drivesdk; https://drive.google.com/file/d/1IM1UslSPJ5vTHC-giETu2kvv5Q1vZQ2-/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (V. Hendricks) -->
 <!-- compositeur: Communauté de l'Emmanuel (V. Hendricks) -->
 

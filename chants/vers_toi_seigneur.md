@@ -1,4 +1,5 @@
 <!-- titre: Vers toi, Seigneur -->
+<!-- partition: https://drive.google.com/file/d/1yqiI2dDQg_BpqgvwUtJrq7ZAn5D-arJM/view?usp=drivesdk -->
 <!-- auteur: Francois Devaliere ; Nicole Berthet ; AELF (Association Épiscopale de Liturgie Francophone) ... Vers toi, Seigneur ; Nicole Berthet,CNPL ; Bible de Jérusalem,Sœur Agathe -->
 <!-- compositeur: Jo Akepsimas ; Jean-Jo Roux ; Jean-Marie Alès ; Theo Mertens ; Randall Goodgame -->
 

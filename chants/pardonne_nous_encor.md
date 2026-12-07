@@ -1,4 +1,5 @@
 <!-- titre: Pardonne-nous encor -->
+<!-- partition: https://drive.google.com/file/d/10RblJX9j84vyuyxPMpR1G5FaMA7_ryIM/view?usp=drivesdk -->
 <!-- auteur: À identifier (titre seul insuffisant) -->
 <!-- compositeur: À identifier (titre seul insuffisant) -->
 

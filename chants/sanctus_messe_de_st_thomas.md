@@ -1,4 +1,5 @@
 <!-- titre: Messe de St Thomas - Sanctus -->
+<!-- partition: https://drive.google.com/file/d/1GfuQpa4SUNqcWSuFLCO3LsVYhffPvIjc/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Communauté de l'Emmanuel -->
 

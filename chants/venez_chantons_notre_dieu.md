@@ -1,4 +1,5 @@
 <!-- titre: Venez chantons notre Dieu -->
+<!-- partition: https://drive.google.com/file/d/1NpqIIAfAvZoh4dTkvZ5hgkPu8MZLL3j1/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (G. Dadillon) -->
 <!-- compositeur: Communauté de l'Emmanuel (G. Dadillon) -->
 

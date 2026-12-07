@@ -1,4 +1,5 @@
 <!-- titre: Hosanna (Ouvrons les portes au Roi) -->
+<!-- partition: https://drive.google.com/file/d/1Qtfv_R9O1M-Xx6x1EVlwJFuOTLtPhDfx/view?usp=drivesdk -->
 <!-- auteur: C. Christensen ; T. Ostrini -->
 <!-- compositeur: C. Christensen ; T. Ostrini -->
 

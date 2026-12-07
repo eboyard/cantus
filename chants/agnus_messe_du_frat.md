@@ -1,4 +1,5 @@
 <!-- titre: Messe du FRAT - Agnus -->
+<!-- partition: https://drive.google.com/file/d/1SV1R9Wr3VzC5557CiI8WsYLsUZLxlKac/view?usp=drivesdk; https://drive.google.com/file/d/1v7_kyblktodpLIPHoi6MUiHjWtkGoyuE/view?usp=drivesdk -->
 <!-- auteur: Laurent Grzybowski -->
 <!-- compositeur: Jo Akepsimas -->
 

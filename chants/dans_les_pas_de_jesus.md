@@ -1,4 +1,5 @@
 <!-- titre: Dans les pas de Jésus -->
+<!-- partition: https://drive.google.com/file/d/1Vb9jtFqNZaItfFVs7X6-nZSgEanU-kLN/view?usp=drivesdk -->
 <!-- auteur: Claude Bernard -->
 <!-- compositeur: Jo Akepsimas -->
 

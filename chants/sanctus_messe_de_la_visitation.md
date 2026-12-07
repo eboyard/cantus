@@ -1,4 +1,5 @@
 <!-- titre: Messe de la Visitation - Sanctus -->
+<!-- partition: https://drive.google.com/file/d/1xVAp3yfKeaxm8wzeUSR23ALTjcHxgZDy/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Communauté de l'Emmanuel -->
 

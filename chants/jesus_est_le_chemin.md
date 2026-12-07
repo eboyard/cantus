@@ -1,4 +1,5 @@
 <!-- titre: Jésus est le chemin -->
+<!-- partition: https://drive.google.com/file/d/1UVIHaUqXJ6p7LLdH7j5JKe54RwyNQPPH/view?usp=drivesdk -->
 <!-- auteur: Gilles Du Boullay ; Sœur Agathe -->
 <!-- compositeur: Gilles Du Boullay ; Sœur Agathe -->
 

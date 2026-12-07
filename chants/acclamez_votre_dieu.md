@@ -1,4 +1,5 @@
 <!-- titre: Acclamez votre Dieu -->
+<!-- partition: https://drive.google.com/file/d/1aa5ZycoilD3lkUGugkKzquKm2ebjWdrT/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (B. Carraud) -->
 <!-- compositeur: Communauté de l'Emmanuel (B. Carraud) -->
 

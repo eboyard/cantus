@@ -1,4 +1,5 @@
 <!-- titre: Alléluia, louez Dieu (Psaume 148) -->
+<!-- partition: https://drive.google.com/file/d/1bqZ_jATqybEQPXXbXNFw1uMkbo6ffomD/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (E. Baranger) -->
 <!-- compositeur: Communauté de l'Emmanuel (E. Baranger) -->
 

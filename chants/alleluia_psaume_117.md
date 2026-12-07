@@ -1,4 +1,5 @@
 <!-- titre: Alléluia (Psaume 117) -->
+<!-- partition: https://drive.google.com/file/d/1N6o9g15LTEEiCAiie5dPF9W7c7vNO_9k/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (E. Baranger) ; AELF -->
 <!-- compositeur: Communauté de l'Emmanuel (E. Baranger) ; Philippe Robert ; Jean-Paul Lécot -->
 

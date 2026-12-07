@@ -1,4 +1,5 @@
 <!-- titre: Messe de la Divine Miséricorde - Anamnèse -->
+<!-- partition: https://drive.google.com/file/d/1SeUHbK6_0MuKHZ8sHyGcZIAWdROVwDtb/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Communauté de l'Emmanuel (L.-E. de Labarthe) -->
 

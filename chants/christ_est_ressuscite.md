@@ -1,4 +1,5 @@
 <!-- titre: Christ est ressuscité -->
+<!-- partition: https://drive.google.com/file/d/1eRpiDxF6zmXc5lr00RDq0X1kfXMOE4-s/view?usp=drivesdk -->
 <!-- auteur: CFC (Commission Francophone Cistércienne) ; Frère Pierre-Yves ; Jean-Paul Hakim ; CFC (Frère Pierre-Yves),CFC (Sœur Marie-Pierre) ; Cissy Suijkerbuijk ; Communauté de la Roche d'Or ; Gilles Du Boullay -->
 <!-- compositeur: Philippe Robert ; Jacques Audebert,Wittenberg (XVIe siècle) ; Naji Hakim,Jean-Paul Hakim ; Michel Wackenheim ; Cissy Suijkerbuijk ; Communauté de la Roche d'Or ; Gilles Du Boullay -->
 

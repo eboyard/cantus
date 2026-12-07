@@ -1,4 +1,5 @@
 <!-- titre: Le Seigneur nous a aimés -->
+<!-- partition: https://drive.google.com/file/d/1U67dnp8iq1K8BIRTe71m7UV3R352wEly/view?usp=drivesdk -->
 <!-- auteur: Maurice Debaisieux -->
 <!-- compositeur: Maurice Debaisieux -->
 

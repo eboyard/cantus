@@ -1,4 +1,5 @@
 <!-- titre: Messe Gloire à ton Nom - Saint, Saint, Saint ! -->
+<!-- partition: https://drive.google.com/file/d/1xmjXHvcrltw2-rU1bIEfqE-Y1vfdzsCk/view?usp=drivesdk -->
 <!-- auteur: AELF ; Marie-Louise Valentin -->
 <!-- compositeur: Marie-Louise Valentin -->
 

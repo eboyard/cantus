@@ -1,5 +1,6 @@
 
 <!-- titre: Lumière pour l'homme aujourd'hui -->
+<!-- partition: https://drive.google.com/file/d/16DpovKMJQ1SyOUPxL5GhzmKguJARA2v4/view?usp=drivesdk -->
 <!-- auteur: Didier Rimaud ; CNPL,Didier Rimaud -->
 <!-- compositeur: Jo Akepsimas ; Abbaye du Bec-Hellouin -->
 

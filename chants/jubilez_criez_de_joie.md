@@ -1,4 +1,5 @@
 <!-- titre: Jubilez, criez de joie -->
+<!-- partition: https://drive.google.com/file/d/1H6RQzPJcYcwm20zYic2Lh8Bq713fNbys/view?usp=drivesdk -->
 <!-- auteur: André Guillevic ; Frère Jean-Baptiste Du Jonchay -->
 <!-- compositeur: Christophe Le Marec ; Frère Jean-Baptiste Du Jonchay -->
 

@@ -1,4 +1,5 @@
 <!-- titre: Messe de Prier - Gloire à Dieu -->
+<!-- partition: https://drive.google.com/file/d/1Jo-6ZW3-Q5tHg3W4EzU9Rj1JML9x_rfJ/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Philippe Warnier -->
 

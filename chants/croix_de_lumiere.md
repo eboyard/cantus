@@ -1,4 +1,5 @@
 <!-- titre: Croix de lumière -->
+<!-- partition: https://drive.google.com/file/d/1J53eTCTb8vMg3OXfU5fZF1b-RqecEzn7/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (Gilles du Boullay) -->
 <!-- compositeur: Gilles du Boullay -->
 

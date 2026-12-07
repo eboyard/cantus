@@ -1,4 +1,5 @@
 <!-- titre: Seigneur Jésus, lumière des nations (Kyrie) -->
+<!-- partition: https://drive.google.com/file/d/1tXZxRO-ZPUX1dnxBSTYNkyODI3lFtImW/view?usp=drivesdk -->
 <!-- auteur: Bénédictines du Sacré-Cœur de Montmartre -->
 <!-- compositeur: Philippe Robert -->
 
