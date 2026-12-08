@@ -1,4 +1,5 @@
 <!-- titre: Aimez-vous -->
+<!-- partition: https://drive.google.com/file/d/113S312Jkp99z7XLICUT6nMMrr7RcHMEW/view?usp=drivesdk -->
 <!-- auteur: Léandre Boldrini -->
 <!-- compositeur: Léandre Boldrini -->
 

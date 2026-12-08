@@ -1,4 +1,5 @@
 <!-- titre: Je veux chanter ton amour Seigneur -->
+<!-- partition: https://drive.google.com/file/d/1JiGaSathgepfV_md2mABBzEt0nMbf_Ax/view?usp=drivesdk; https://drive.google.com/file/d/194z3FnlWalhEZUgNTbX_6foXATcR94eD/view?usp=drivesdk -->
 <!-- auteur: Marc Dannaud -->
 <!-- compositeur: Marc Dannaud -->
 

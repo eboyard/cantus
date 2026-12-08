@@ -1,4 +1,5 @@
 <!-- titre: Prière du pur amour -->
+<!-- partition: https://drive.google.com/file/d/1Rjpm66nTOipJR59AzNm1RoHpKz-w9y4S/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel -->
 <!-- compositeur: Communauté de l'Emmanuel -->
 

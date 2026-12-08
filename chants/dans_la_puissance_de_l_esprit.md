@@ -1,4 +1,5 @@
 <!-- titre: Dans la puissance de l'Esprit -->
+<!-- partition: https://drive.google.com/file/d/1L9QW3O-e8p0yJaue2qrQKDnVa8C8d_3V/view?usp=drivesdk -->
 <!-- auteur: AELF ; Frère Daniel Bourgeois -->
 <!-- compositeur: Jacques Berthier -->
 

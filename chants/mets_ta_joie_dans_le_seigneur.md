@@ -1,4 +1,5 @@
 <!-- titre: Mets ta joie dans le Seigneur -->
+<!-- partition: https://drive.google.com/file/d/1q6J8NsG-hz0UCBw0i6VAtn-D9t6qGWKD/view?usp=drivesdk -->
 <!-- auteur: Communauté du Chemin Neuf -->
 <!-- compositeur: Mélodie traditionnelle hébraïque -->
 

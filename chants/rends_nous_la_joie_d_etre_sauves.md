@@ -1,5 +1,5 @@
 <!-- titre: Rends-nous la joie d'être sauvés -->
-<!-- partition: https://drive.google.com/file/d/1iN9psTPyF5mSakAzX25wp2vJ3y5JQ5V8/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1iN9psTPyF5mSakAzX25wp2vJ3y5JQ5V8/view?usp=drivesdk; https://drive.google.com/file/d/1s1kgkO8I1pX8Xnj2bdYF2QSJP4Wzzcz3/view?usp=drivesdk -->
 <!-- auteur: Marc Dannaud -->
 <!-- compositeur: Marc Dannaud -->
 

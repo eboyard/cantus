@@ -1,5 +1,6 @@
 <!-- type: Psaume -->
 <!-- titre: Magnificat -->
+<!-- partition: https://drive.google.com/file/d/1qwmbDXvVyTUeB6yqsjGm31WEYGtPBJNh/view?usp=drivesdk -->
 <!-- auteur: AELF (Association Épiscopale de Liturgie Francophone),Christophe Bergossi ; AELF (Association Épiscopale de Liturgie Francophone) ; AELF (Association Épiscopale de Liturgie Francophone) ; Bible de Jérusalem ; Frère Daniel Bourgeois,Jean-Philippe Revel ; AELF (Association Épiscopale de Liturgie Francophone) ; Jean-Claude Gianadda -->
 <!-- compositeur: Christophe Bergossi ; Patricia Amiens ; Michel Bonnassies ; Joseph Gelineau ; André Gouzes ; Abbaye du Bec-Hellouin ; Jean-Claude Gianadda -->
 

@@ -1,5 +1,5 @@
 <!-- titre: Gloire à Dieu (Patrick Richard) -->
-<!-- partition: https://drive.google.com/file/d/1LXUp0uPw8YBR7GTND_GW_Nt5dG9FuTcK/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1LXUp0uPw8YBR7GTND_GW_Nt5dG9FuTcK/view?usp=drivesdk; https://drive.google.com/file/d/1J29yftk6gyZx1AS-0OYOo0vfxnatKdMR/view?usp=drivesdk -->
 <!-- auteur: Patrick Richard -->
 <!-- compositeur: Patrick Richard -->
 

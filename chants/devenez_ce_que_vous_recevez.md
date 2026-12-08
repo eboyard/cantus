@@ -1,4 +1,5 @@
 <!-- titre: Devenez ce que vous recevez -->
+<!-- partition: https://drive.google.com/file/d/1Zum11Xk39qbHHvOYrD_rOH4lOLVBVjir/view?usp=drivesdk -->
 <!-- auteur: Jean-Louis Fradon -->
 <!-- compositeur: Bruno Ben -->
 

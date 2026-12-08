@@ -1,5 +1,5 @@
 <!-- titre:  C'est par ta grâce-->
-<!-- partition: https://drive.google.com/file/d/1N2DLMcQuTc_HcYIQkwrgwyuPQv3mNWB3/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1N2DLMcQuTc_HcYIQkwrgwyuPQv3mNWB3/view?usp=drivesdk; https://drive.google.com/file/d/1tCJEEVmDdd2MebwL_PFpC4-XviGGZdxz/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (L. Pavageau) -->
 <!-- compositeur: Communauté de l'Emmanuel (L. Pavageau) -->
 

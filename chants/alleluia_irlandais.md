@@ -1,5 +1,5 @@
 <!-- titre: Alléluia irlandais -->
-<!-- partition: https://drive.google.com/file/d/1wMY4OTP7JPqO_fNxEZi_LcTTdBKJVXdn/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1wMY4OTP7JPqO_fNxEZi_LcTTdBKJVXdn/view?usp=drivesdk; https://drive.google.com/file/d/1fKIYEZUWUFRyttGA5mCEBHQ32GM7-M03/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Lucien Deiss ; Fintan O’Carroll -->
 

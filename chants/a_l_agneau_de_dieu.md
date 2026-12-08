@@ -1,4 +1,5 @@
 <!-- titre: À l'Agneau de Dieu -->
+<!-- partition: https://drive.google.com/file/d/16BH4P3LODJU94WwtWab1NlVPpzqYhVUS/view?usp=drivesdk -->
 <!-- auteur: Claude Duchesneau ; Communauté du Chemin Neuf ; Claude Bernard -->
 <!-- compositeur: Claude Duchesneau ; Communauté du Chemin Neuf ; Michel Wackenheim -->
 

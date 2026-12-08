@@ -1,4 +1,5 @@
 <!-- titre: Changez vos cœurs -->
+<!-- partition: https://drive.google.com/file/d/1eVNZ3I141a4tDBsEAoIibY9NRGm14Lif/view?usp=drivesdk -->
 <!-- auteur: Jean-Paul Lécot -->
 <!-- compositeur: Jean-Paul Lécot -->
 

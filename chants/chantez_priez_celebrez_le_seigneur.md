@@ -1,5 +1,5 @@
 <!-- titre: Chantez, priez, célébrez le Seigneur -->
-<!-- partition: https://drive.google.com/file/d/1qUw6GVvbT6hLQ9VWet5M2w3OilWuz5BK/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1qUw6GVvbT6hLQ9VWet5M2w3OilWuz5BK/view?usp=drivesdk; https://drive.google.com/file/d/14ZKZjziPfZua5lYC0gQbeU6-Mh-TOtop/view?usp=drivesdk -->
 <!-- auteur: Hubert Bourel -->
 <!-- compositeur: Hubert Bourel -->
 

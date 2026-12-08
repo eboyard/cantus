@@ -1,4 +1,5 @@
 <!-- titre: En marchant vers Toi, Seigneur -->
+<!-- partition: https://drive.google.com/file/d/1oH1DYUlDi86aGdG0omeGGq3zaWV9X2e1/view?usp=drivesdk -->
 <!-- auteur: Jean-Paul Lécot -->
 <!-- compositeur: Jean-Paul Lécot -->
 

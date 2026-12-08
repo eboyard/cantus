@@ -1,4 +1,5 @@
 <!-- titre: Allez à Jésus-Eucharistie (Petites sœurs de Van) -->
+<!-- partition: https://drive.google.com/file/d/1vURrIESJFkFDXWKk9alALgokKTTvf94I/view?usp=drivesdk -->
 <!-- auteur: Petites sœurs de Van -->
 <!-- compositeur: Petites sœurs de Van -->
 <!-- ordre: C1 R C2 R C3 R C4 R C5 P1 -->

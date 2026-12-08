@@ -1,4 +1,5 @@
 <!-- titre: Litanies des saints (Gelineau W12bis) -->
+<!-- partition: https://drive.google.com/file/d/1ZSHEY7t4QtBIrI1Onuc3Iu94p9So2Fdi/view?usp=drivesdk -->
 <!-- auteur: Liturgie romaine -->
 <!-- compositeur: Joseph Gelineau -->
 

@@ -1,5 +1,5 @@
 <!-- titre: Souffle imprévisible -->
-<!-- partition: https://drive.google.com/file/d/1UCQcwgYGoqDjMitbGURNwUhCRZws5nB8/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1UCQcwgYGoqDjMitbGURNwUhCRZws5nB8/view?usp=drivesdk; https://drive.google.com/file/d/1J29yftk6gyZx1AS-0OYOo0vfxnatKdMR/view?usp=drivesdk -->
 <!-- auteur: Claude Bernard -->
 <!-- compositeur: Jo Akepsimas -->
 

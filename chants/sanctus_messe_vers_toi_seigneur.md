@@ -1,5 +1,5 @@
 <!-- titre: Messe vers Toi Seigneur - Sanctus -->
-<!-- partition: https://drive.google.com/file/d/1xSkaJ3dRpDiDiSo40DPeq6Mk8kfDhxoN/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1xSkaJ3dRpDiDiSo40DPeq6Mk8kfDhxoN/view?usp=drivesdk; https://drive.google.com/file/d/1bjwo1lSrW71wD1A0oLKmHbaJN3Z-ZIoh/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: L. Jullien -->
 

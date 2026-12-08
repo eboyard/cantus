@@ -1,5 +1,5 @@
 <!-- titre: Les anges dans nos campagnes -->
-<!-- partition: https://drive.google.com/file/d/1eYsOZD9sx1fgwW9-A1guGLQb3QUU3Wtr/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1eYsOZD9sx1fgwW9-A1guGLQb3QUU3Wtr/view?usp=drivesdk; https://drive.google.com/file/d/1aaiEon6rMG03YcHN7z_xfLgjNS-BiHxm/view?usp=drivesdk; https://drive.google.com/file/d/1irdq3n8rDNQ1En7TqfpzsUJLtSokparf/view?usp=drivesdk -->
 <!-- auteur: Aimon-Marie Roguet -->
 <!-- compositeur: François-Auguste Gevaert -->
 

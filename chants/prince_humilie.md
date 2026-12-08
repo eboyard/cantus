@@ -1,5 +1,5 @@
 <!-- titre: Prince humilié -->
-<!-- partition: https://drive.google.com/file/d/1ZXCcidinrQ3QP0JFdKi_BNP2hy5bMEto/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1ZXCcidinrQ3QP0JFdKi_BNP2hy5bMEto/view?usp=drivesdk; https://drive.google.com/file/d/1gsz4c4sEdfTdBrC3dpZON04_jlgphj6u/view?usp=drivesdk -->
 <!-- auteur: Glorious -->
 <!-- compositeur: Glorious -->
 

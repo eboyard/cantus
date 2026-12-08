@@ -1,4 +1,5 @@
 <!-- titre: Lumière de la joie -->
+<!-- partition: https://drive.google.com/file/d/14vcNilUKYNDWVEiOLiJW6_wy77EDa1ZB/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel -->
 <!-- compositeur: Alexis Fleury -->
 

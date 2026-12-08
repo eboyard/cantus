@@ -1,4 +1,5 @@
 <!-- titre: Dieu tout-puissant -->
+<!-- partition: https://docs.google.com/document/d/16INrRqdMlJgpTFDqZmfQAnZzw-7gn9IB/edit?usp=drivesdk&ouid=100672655188338923231&rtpof=true&sd=true -->
 <!-- auteur: Communauté du Chemin Neuf ; R. Couffignal ; Carl Boberg -->
 <!-- compositeur: Communauté du Chemin Neuf ; Claude Goudimel,L. Liebard ; Traditionnel -->
 

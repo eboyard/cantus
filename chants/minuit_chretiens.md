@@ -1,4 +1,5 @@
 <!-- titre: Minuit, Chrétiens -->
+<!-- partition: https://drive.google.com/file/d/1tHBbAJ6mZgudSdfG1f8mQ7PGNdra9RCx/view?usp=drivesdk; https://drive.google.com/file/d/1AQKd8pdzfrpRvur7DgiCSj_puwLZ-wW-/view?usp=drivesdk; https://drive.google.com/file/d/1owZq6CF0NBYG6sArtDFpW6q1eHFPil2n/view?usp=drivesdk; https://drive.google.com/file/d/1LohfprtOkbULPOJvOOLfSgTC2eVKYlA3/view?usp=drivesdk -->
 <!-- auteur: Placide Cappeau -->
 <!-- compositeur: Adolphe Adam -->
 

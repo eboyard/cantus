@@ -1,4 +1,5 @@
 <!-- titre: Nous formons un même corps -->
+<!-- partition: https://drive.google.com/file/d/1OsNyNtiPL35Kpf608JdwixVhwj0EGbaN/view?usp=drivesdk -->
 <!-- auteur: Jean-Paul Lécot -->
 <!-- compositeur: Jean-Paul Lécot -->
 

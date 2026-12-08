@@ -1,4 +1,5 @@
 <!-- titre: Vous qui avez soif, venez à moi -->
+<!-- partition: https://drive.google.com/file/d/1wjnwZGoocoGPRzgmQG0KHzy7fdcvJr0-/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (M. Wittal) -->
 <!-- compositeur: Communauté de l'Emmanuel (M. Wittal) -->
 

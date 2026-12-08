@@ -1,4 +1,5 @@
 <!-- titre: Alléluia dit de Taizé -->
+<!-- partition: https://drive.google.com/file/d/1MhXBwtTFcpM_q4jOsgAeZn-RPcnNXRc9/view?usp=drivesdk -->
 <!-- auteur: Anonyme -->
 <!-- compositeur: Pierre Damon -->
 <!-- ordre: R C1 R -->

@@ -1,4 +1,5 @@
 <!-- titre: Je te reçois, Jésus -->
+<!-- partition: https://drive.google.com/file/d/16asUSuxgJMkeeXONC8woQ01mjTQNtSs8/view?usp=drivesdk -->
 <!-- auteur: Marie-Françoise Penhard ; Michel Penhard -->
 <!-- compositeur: Marie-Françoise Penhard ; Michel Penhard -->
 

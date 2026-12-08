@@ -1,4 +1,5 @@
 <!-- titre: Alléluia, le Seigneur règne -->
+<!-- partition: https://drive.google.com/file/d/1Nuo4UKM4d9slfnCm4Kr8sOC5v-XakiQ-/view?usp=drivesdk; https://drive.google.com/file/d/1q4AZR2nrWc0p8CQRsmuDHTVRSgjv2Nj5/view?usp=drivesdk -->
 <!-- auteur: E. Sijp -->
 <!-- compositeur: E. Sijp -->
 

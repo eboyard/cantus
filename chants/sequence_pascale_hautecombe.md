@@ -1,4 +1,5 @@
 <!-- titre: Séquence de Pâques d'Hautecombe -->
+<!-- partition: https://drive.google.com/file/d/1FmDRnGXvb26bmdg3kLz4kaeYEdw7PppQ/view?usp=drivesdk; https://drive.google.com/file/d/1rYv-p_VIoEBVfvoUBY1-So5Y6e0bVbDU/view?usp=drivesdk -->
 <!-- auteur: AELF (Association Épiscopale de Liturgie Francophone) -->
 <!-- compositeur: Communauté du Chemin Neuf -->
 <!-- ordre: C1 C2 C3 C4 C5 R -->

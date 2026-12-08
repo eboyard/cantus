@@ -1,4 +1,5 @@
 <!-- titre: Ave Maria Gratia Plena -->
+<!-- partition: https://drive.google.com/file/d/19n-oOurvMHxXM_oaDXipRM_Zi99_78f0/view?usp=drivesdk -->
 <!-- auteur: Anonyme -->
 <!-- compositeur: Communauté de l'Emmanuel (L.-M. Gaisne) -->
 

@@ -1,4 +1,5 @@
 <!-- titre: Yezu azali awa -->
+<!-- partition: https://drive.google.com/file/d/1cP95hgVTFp7F_WlA0xw9XeUdJHe5HnjS/view?usp=drivesdk -->
 <!-- auteur: Communauté du Chemin Neuf ; Renouveau Zaïre -->
 <!-- compositeur: Communauté du Chemin Neuf ; Renouveau Zaïre -->
 

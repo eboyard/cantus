@@ -1,4 +1,5 @@
 <!-- titre: Donne-nous, Seigneur -->
+<!-- partition: https://drive.google.com/file/d/1X_o7-bXR4rIvUF2vNKugzFmd2T6-pPcv/view?usp=drivesdk -->
 <!-- auteur: Lucien Deiss ; AELF (Association Épiscopale de Liturgie Francophone) ; AELF (Association Épiscopale de Liturgie Francophone) -->
 <!-- compositeur: Lucien Deiss ; Jacques Berthier ; Jean-Jo Roux -->
 

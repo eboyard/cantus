@@ -1,4 +1,5 @@
 <!-- titre: Qu'ils sont beaux -->
+<!-- partition: https://drive.google.com/file/d/1uOik7XPXEN_KzPtJ9akGHFiLt9RBOSiN/view?usp=drivesdk -->
 <!-- auteur: Lucien Deiss -->
 <!-- compositeur: Lucien Deiss -->
 

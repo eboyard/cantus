@@ -1,5 +1,5 @@
 <!-- titre: Puisque tu fais miséricorde -->
-<!-- partition: https://drive.google.com/file/d/1xz5X0wxOOelZoSFUtTM8fIL355RgB4a2/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1xz5X0wxOOelZoSFUtTM8fIL355RgB4a2/view?usp=drivesdk; https://drive.google.com/file/d/1xSg5vWrFRDKZLdt0Jm0UxyPBFu2tOUIX/view?usp=drivesdk -->
 <!-- auteur: Marc Dannaud -->
 <!-- compositeur: Marc Dannaud -->
 

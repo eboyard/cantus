@@ -1,4 +1,5 @@
 <!-- titre: Mon âme chante le Seigneur (Magnificat) -->
+<!-- partition: https://drive.google.com/file/d/1NnHlHa2QlMA4tz2vsL9mwOYznD3PEZhu/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Compositeur non précisé (plusieurs mises en musique) -->
 <!-- ordre: R C1 C2 C3 C4 C5 C6 C7 C8 -->

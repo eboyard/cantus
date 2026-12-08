@@ -1,4 +1,5 @@
 <!-- titre: Toi, notre Dame -->
+<!-- partition: https://drive.google.com/file/d/1Hd8fyVZcnFgE9ItZdLraeuaYT3gZYJYY/view?usp=drivesdk -->
 <!-- auteur: Claude Rozier -->
 <!-- compositeur: Michel Wackenheim -->
 

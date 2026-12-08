@@ -1,5 +1,6 @@
 <!-- type: Communion -->
 <!-- titre: Laissez-vous consumer --> 
+<!-- partition: https://drive.google.com/file/d/1C9X9hb2HOv12U3KmZ8tSv0jJaP05s15B/view?usp=drivesdk; https://drive.google.com/file/d/1pN4v4FU64I_OaZBZ2xjleko5oL3nJU14/view?usp=drivesdk -->
 <!-- auteur: Marc Dannaud -->
 <!-- compositeur: Marc Dannaud -->
 

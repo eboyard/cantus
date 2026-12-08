@@ -1,5 +1,5 @@
 <!-- titre: Tu fais ta demeure en nous -->
-<!-- partition: https://drive.google.com/file/d/1X0uDwp2PUlW_Nq5ioz1wsvPkRkYCv2BO/view?usp=drivesdk; https://drive.google.com/file/d/17RVIpriodfxQ8djYRBsw_hDKZyi3-xot/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1X0uDwp2PUlW_Nq5ioz1wsvPkRkYCv2BO/view?usp=drivesdk; https://drive.google.com/file/d/17RVIpriodfxQ8djYRBsw_hDKZyi3-xot/view?usp=drivesdk; https://drive.google.com/file/d/1J29yftk6gyZx1AS-0OYOo0vfxnatKdMR/view?usp=drivesdk; https://drive.google.com/file/d/1UzyAecpcWTRFKBgsAl4EfcRIaEbpmdSE/view?usp=drivesdk; https://drive.google.com/file/d/18k23fI_oSyUOT4Tf7PrCjJ8-KgmGeE6G/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (S.-M. Drouineau) -->
 <!-- compositeur: Communauté de l'Emmanuel (S.-M. Drouineau) -->
 

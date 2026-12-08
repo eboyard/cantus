@@ -1,4 +1,5 @@
 <!-- titre: Pour renaître sous le Souffle -->
+<!-- partition: https://drive.google.com/file/d/1SK7UTxDdp9kKzs0deR5JjxIweeTG3bDw/view?usp=drivesdk -->
 <!-- auteur: Frère Jean-Baptiste de la Sainte-Famille -->
 <!-- compositeur: Frère Jean-Baptiste de la Sainte-Famille -->
 

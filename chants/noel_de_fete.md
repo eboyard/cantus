@@ -1,4 +1,5 @@
 <!-- titre: Noël de fête -->
+<!-- partition: https://drive.google.com/file/d/1wnLLOrkwtvsfIvFh50_x-Tc6n7G1hlkT/view?usp=drivesdk -->
 <!-- auteur: Jean-Marie Vincent -->
 <!-- compositeur: Compositeur non précisé dans le catalogue -->
 

@@ -1,5 +1,5 @@
 <!-- titre:  Que vive mon âme à te louer -->
-<!-- partition: https://drive.google.com/file/d/1aTnhVzoCI0rCbpGhMqh5mfBpo6AQOXvG/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1aTnhVzoCI0rCbpGhMqh5mfBpo6AQOXvG/view?usp=drivesdk; https://drive.google.com/file/d/18bSgD8Ebv65xOcR5Ml1Y3SmtbYMmrJpK/view?usp=drivesdk -->
 <!-- auteur: Bénédicte Ducatel -->
 <!-- compositeur: Bénédicte Ducatel -->
 

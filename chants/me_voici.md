@@ -1,4 +1,5 @@
 <!-- titre: Me voici -->
+<!-- partition: https://drive.google.com/file/d/187e6d3b132YVXPEKjp-4ZYXus1QyqWbj/view?usp=drivesdk -->
 <!-- auteur: Communauté du Chemin Neuf ; Bénédicte Ducatel ; AELF (Association Épiscopale de Liturgie Francophone) ; Vincent Buisset ; Claire Bouchadeill ; AELF (Association Épiscopale de Liturgie Francophone) -->
 <!-- compositeur: Communauté du Chemin Neuf ; Bernadette Mélois ; Patrick Richard ; Vincent Buisset ; Claire Bouchadeill ; John S. Craven -->
 

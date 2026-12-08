@@ -1,4 +1,5 @@
 <!-- titre: Célébrez la douceur de son nom -->
+<!-- partition: https://drive.google.com/file/d/1FDv_ASmOBuapFrR5DBiZ2JHrtSuiRsYk/view?usp=drivesdk; https://drive.google.com/file/d/1fAb0fwp82iOk7VPRD8jEWESmdnPqPQek/view?usp=drivesdk; https://drive.google.com/file/d/18wnGvud0shuJNzdUtye41p5mnxQLzYH_/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (B. Carraud) -->
 <!-- compositeur: Communauté de l'Emmanuel (B. Carraud) -->
 

@@ -1,4 +1,5 @@
 <!-- titre: Le Seigneur est ma lumière -->
+<!-- partition: https://drive.google.com/file/d/1rTRaMNws0BrL3OkMHKhLgGqW3sjKKjTJ/view?usp=drivesdk -->
 <!-- auteur: Frère Jean-Baptiste Du Jonchay,Fraternité de Tibériade ; AELF (Association Épiscopale de Liturgie Francophone) ; AELF (Association Épiscopale de Liturgie Francophone) ; AELF (Association Épiscopale de Liturgie Francophone) ; AELF (Association Épiscopale de Liturgie Francophone) ; AELF (Association Épiscopale de Liturgie Francophone) ; AELF (Association Épiscopale de Liturgie Francophone) -->
 <!-- compositeur: Frère Jean-Baptiste Du Jonchay,Fraternité de Tibériade ; Jacques Berthier ; Michel Wackenheim ; John S. Craven ; Jean-Marc Duménil ; Paul Décha,Jean-Paul Lécot ; André Gouzes -->
 

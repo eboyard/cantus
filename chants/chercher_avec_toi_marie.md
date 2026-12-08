@@ -1,4 +1,5 @@
 <!-- titre: Chercher avec toi, Marie -->
+<!-- partition: https://drive.google.com/file/d/10QOvxkF4UIhRsu6JtWlvH7faAZzkG6Go/view?usp=drivesdk -->
 <!-- auteur: Jean-Claude Gianadda -->
 <!-- compositeur: Jean-Claude Gianadda -->
 

@@ -1,4 +1,5 @@
 <!-- titre: Nous chanterons pour toi, Seigneur -->
+<!-- partition: https://drive.google.com/file/d/1Wu2eZ20V0c3HdWcRfOxIdQl3bGUr5HuP/view?usp=drivesdk -->
 <!-- auteur: Daniel Hameline -->
 <!-- compositeur: Mélodie du XVIIe siècle -->
 

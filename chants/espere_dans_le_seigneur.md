@@ -1,4 +1,5 @@
 <!-- titre: Espère dans le Seigneur -->
+<!-- partition: https://drive.google.com/file/d/178HW8NOKpwCjS7e9doMiOw2Oh_iJt3Kl/view?usp=drivesdk; https://drive.google.com/file/d/11B_t3VJI2578QUE4ghu5bJrwbp76MHNJ/view?usp=drivesdk -->
 <!-- auteur: Communauté du Chemin Neuf -->
 <!-- compositeur: Communauté du Chemin Neuf -->
 

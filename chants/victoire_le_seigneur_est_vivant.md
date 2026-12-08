@@ -1,4 +1,5 @@
 <!-- titre: Victoire, le Seigneur est vivant -->
+<!-- partition: https://drive.google.com/file/d/1r-1oUjUh4kapdTlvgkAufh6CVGrr8oST/view?usp=drivesdk -->
 <!-- auteur: À identifier (titre seul insuffisant) -->
 <!-- compositeur: À identifier (titre seul insuffisant) -->
 

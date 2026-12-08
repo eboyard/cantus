@@ -1,4 +1,5 @@
 <!-- titre: Chantez, jubilez -->
+<!-- partition: https://drive.google.com/file/d/1TreJe6WLNXvp5tj17PUZlpl934G2D8if/view?usp=drivesdk; https://drive.google.com/file/d/1LWGtF47NLFEZQTweW4-MdfAZiGz5xW0j/view?usp=drivesdk -->
 <!-- auteur: À identifier (titre seul insuffisant) -->
 <!-- compositeur: À identifier (titre seul insuffisant) -->
 

@@ -1,4 +1,5 @@
 <!-- titre: Je te loue avec mon cœur -->
+<!-- partition: https://drive.google.com/file/d/1x6WgeaeToP3M4jK-nqej02YJi09Enp9H/view?usp=drivesdk -->
 <!-- auteur: À identifier (titre seul insuffisant) -->
 <!-- compositeur: À identifier (titre seul insuffisant) -->
 <!-- ordre: R C1 P1 P2 -->

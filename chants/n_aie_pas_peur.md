@@ -1,4 +1,5 @@
 <!-- titre: N'aie pas peur -->
+<!-- partition: https://drive.google.com/file/d/1dZgJl231pK7BPy1cGE3yVEPb7YX32EBF/view?usp=drivesdk -->
 <!-- auteur: Georges Lefebvre -->
 <!-- compositeur: Georges Lefebvre -->
 

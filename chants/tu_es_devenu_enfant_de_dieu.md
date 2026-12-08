@@ -1,5 +1,5 @@
 <!-- titre: Tu es devenu enfant de Dieu -->
-<!-- partition: https://drive.google.com/file/d/1h376YUszdexrUC_JsOR5xFtMCrZkoPt9/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1h376YUszdexrUC_JsOR5xFtMCrZkoPt9/view?usp=drivesdk; https://drive.google.com/file/d/1Ufp51GYWWukIFD3MefnR_YDOaVUndre_/view?usp=drivesdk -->
 <!-- auteur: Frère Daniel Bourgeois,Jean-Philippe Revel -->
 <!-- compositeur: André Gouzes -->
 

@@ -1,4 +1,5 @@
 <!-- titre:  La Sagesse a dressé une table -->
+<!-- partition: https://drive.google.com/file/d/1fns3MFjPZfnT1YoVOKs_ud8bkD5GeRHC/view?usp=drivesdk -->
 <!-- auteur: AELF (Association Épiscopale de Liturgie Francophone),Frère Daniel Bourgeois,Jean-Philippe Revel -->
 <!-- compositeur: André Gouzes -->
 

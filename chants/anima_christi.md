@@ -1,4 +1,5 @@
 <!-- titre: Anima Christi -->
+<!-- partition: https://drive.google.com/file/d/1St5hRNReWHD8AgxX7r3N874la0hCH-i6/view?usp=drivesdk -->
 <!-- auteur: Anonyme -->
 <!-- compositeur: Jacques Berthier -->
 

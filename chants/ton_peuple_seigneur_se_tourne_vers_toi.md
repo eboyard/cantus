@@ -1,4 +1,5 @@
 <!-- titre: Ton peuple, Seigneur, se tourne vers toi -->
+<!-- partition: https://drive.google.com/file/d/1iJELsYgBEpzA3O_95M01hpoJ3GydN2rM/view?usp=drivesdk -->
 <!-- auteur: Benoît Gschwind -->
 <!-- compositeur: Michel Wackenheim -->
 

@@ -1,5 +1,5 @@
 <!-- titre: Jésus, toi qui as promis -->
-<!-- partition: https://drive.google.com/file/d/1YAPSxIMX3V_pzS3MzEUDYcg5ZiVahTjV/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1YAPSxIMX3V_pzS3MzEUDYcg5ZiVahTjV/view?usp=drivesdk; https://drive.google.com/file/d/1n7xiF-O7wKnuJ1BOvg1npZj98EG2sycP/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (C. Blanchard) -->
 <!-- compositeur: Communauté de l'Emmanuel (C. Blanchard) -->
 

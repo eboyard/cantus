@@ -1,4 +1,5 @@
 <!-- titre: À toi puissance et gloire -->
+<!-- partition: https://drive.google.com/file/d/1_sGelH31eqglkP8QDrSSVocPsrcqmb7V/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (E. Baranger) -->
 <!-- compositeur: Communauté de l'Emmanuel (E. Baranger) -->
 

@@ -1,5 +1,5 @@
 <!-- titre: Ma vie, Seigneur, est à toi -->
-<!-- partition: https://drive.google.com/file/d/1KgDBsVIyr5-VLFju_7Ttn6v73EYaGHIX/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1KgDBsVIyr5-VLFju_7Ttn6v73EYaGHIX/view?usp=drivesdk; https://drive.google.com/file/d/1VfIhJVR5VS4tBqdfycsqyTtdURiZmUC3/view?usp=drivesdk -->
 <!-- auteur: Jacques Chapuis -->
 <!-- compositeur: Jacques Chapuis -->
 

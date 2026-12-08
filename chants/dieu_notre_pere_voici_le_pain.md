@@ -1,4 +1,5 @@
 <!-- titre: Dieu notre Père, voici le pain -->
+<!-- partition: https://drive.google.com/file/d/1E01IRVEKo3OAPitQ6Fxzgnj_vN-acjY0/view?usp=drivesdk -->
 <!-- auteur: Grégory Notebaert -->
 <!-- compositeur: Grégory Notebaert -->
 
