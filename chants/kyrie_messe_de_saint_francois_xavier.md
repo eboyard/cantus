@@ -1,4 +1,5 @@
 <!-- titre: Messe de Saint François-Xavier - Kyrie -->
+<!-- partition: https://drive.google.com/file/d/11s1jfcdKU05WE1dZN23-UNQIu_rPA6qZ/view?usp=drivesdk; https://drive.google.com/file/d/1J29yftk6gyZx1AS-0OYOo0vfxnatKdMR/view?usp=drivesdk -->
 <!-- auteur: Communauté du Chemin Neuf ; Patricia Lebrun -->
 <!-- compositeur: Communauté du Chemin Neuf ; Patricia Lebrun -->
 

@@ -1,4 +1,5 @@
 <!-- titre: Quand s'éveilleront nos cœurs -->
+<!-- partition: https://drive.google.com/file/d/1Zenzjq6VEs1O2wdPe0Pwfz5GIeRxd-bq/view?usp=drivesdk -->
 <!-- auteur: Michel Scouarnec -->
 <!-- compositeur: Jo Akepsimas -->
 

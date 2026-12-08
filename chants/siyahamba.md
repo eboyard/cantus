@@ -1,4 +1,5 @@
 <!-- titre: Siyahamba -->
+<!-- partition: https://drive.google.com/file/d/1QvLnsdV2UCk2bWmM-0OXwmBc8B2S-QNJ/view?usp=drivesdk -->
 <!-- auteur: Communauté du Chemin Neuf -->
 <!-- compositeur: Communauté du Chemin Neuf -->
 

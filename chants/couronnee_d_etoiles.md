@@ -1,5 +1,5 @@
 <!-- titre: Couronnée d'étoiles -->
-<!-- partition: https://drive.google.com/file/d/1dUjB3K_B_vRWfTnwEjWksKv3QIMXHyHu/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1dUjB3K_B_vRWfTnwEjWksKv3QIMXHyHu/view?usp=drivesdk; https://drive.google.com/file/d/1HGP10GVVf93UhIoRnYtq3wyte0BGMAv3/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (A. Dumont) -->
 <!-- compositeur: Marc Dannaud -->
 

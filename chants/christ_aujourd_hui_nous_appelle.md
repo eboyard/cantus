@@ -1,4 +1,5 @@
 <!-- titre: Christ aujourd'hui nous appelle -->
+<!-- partition: https://drive.google.com/file/d/1dtSfiT9HmozjyZAOyUrHwfrugp7PYVRc/view?usp=drivesdk -->
 <!-- auteur: Claude Bernard -->
 <!-- compositeur: Michel Wackenheim -->
 

@@ -1,5 +1,5 @@
 <!-- titre: Par toute la terre -->
-<!-- partition: https://drive.google.com/file/d/1h0_yDWeA-dCGaZuP5n9V8lFZ_s0tNgHM/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1h0_yDWeA-dCGaZuP5n9V8lFZ_s0tNgHM/view?usp=drivesdk; https://drive.google.com/file/d/1Ut5UzZX-P20p7kQoMpMFU0ksYMqyYTue/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (E. Baranger) -->
 <!-- compositeur: Communauté de l'Emmanuel (E. Baranger) -->
 

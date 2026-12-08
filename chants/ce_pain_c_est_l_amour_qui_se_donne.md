@@ -1,5 +1,5 @@
 <!-- titre: Ce pain, c'est l'amour qui se donne -->
-<!-- partition: https://drive.google.com/file/d/1LMLMHLOMNhhax4M956onXYtImKPHDPUw/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1LMLMHLOMNhhax4M956onXYtImKPHDPUw/view?usp=drivesdk; https://drive.google.com/file/d/16PsZjk7X2TibdlmAdVE6VKOciypOmA2I/view?usp=drivesdk -->
 <!-- auteur: Michel Scouarnec -->
 <!-- compositeur: Jo Akepsimas -->
 

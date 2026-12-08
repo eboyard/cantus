@@ -1,4 +1,5 @@
 <!-- titre: Je veux danser de joie -->
+<!-- partition: https://drive.google.com/file/d/1h8Indwn91w40_Q1YaVLRUcbG1mp9mj8i/view?usp=drivesdk -->
 <!-- auteur: Communauté du Chemin Neuf -->
 <!-- compositeur: Communauté du Chemin Neuf -->
 

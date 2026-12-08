@@ -1,4 +1,5 @@
 <!-- titre: Souffle, souffle de Dieu -->
+<!-- partition: https://drive.google.com/file/d/1J29yftk6gyZx1AS-0OYOo0vfxnatKdMR/view?usp=drivesdk -->
 <!-- auteur: Patti Ridings ; Didier Rimaud -->
 <!-- compositeur: Patti Ridings ; Jacques Berthier -->
 

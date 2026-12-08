@@ -1,4 +1,5 @@
 <!-- titre: Béatitudes -->
+<!-- partition: https://drive.google.com/file/d/1FAcVSr7qvWUYrY9sHtCTfnagI3DVA_Dk/view?usp=drivesdk -->
 <!-- auteur: Pierre Pradelles ; Mannick ; AELF (Association Épiscopale de Liturgie Francophone) ; Noël Colombier ; Gertrude Miglietti -->
 <!-- compositeur: Pierre Pradelles ; Jo Akepsimas ; David Julien ; Noël Colombier ; Christian Metayer -->
 

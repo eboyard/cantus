@@ -1,4 +1,5 @@
 <!-- titre: Litanie des saints (congolaise) -->
+<!-- partition: https://drive.google.com/file/d/15Cb36E55p4ZvFwgiqkyITSz-ai55j8Ff/view?usp=drivesdk -->
 <!-- auteur: Communauté du Chemin Neuf -->
 <!-- compositeur: Communauté du Chemin Neuf -->
 

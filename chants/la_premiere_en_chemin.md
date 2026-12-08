@@ -1,5 +1,5 @@
 <!-- titre: La première en chemin, Marie -->
-<!-- partition: https://drive.google.com/file/d/1mGi2GbFPHp9pqty78jwHimS5DtEQvk8v/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1mGi2GbFPHp9pqty78jwHimS5DtEQvk8v/view?usp=drivesdk; https://drive.google.com/file/d/1ZKxyMRy7ZHBju7wG1Owv2NcqqL2nCzOA/view?usp=drivesdk; https://drive.google.com/file/d/1J29yftk6gyZx1AS-0OYOo0vfxnatKdMR/view?usp=drivesdk -->
 <!-- auteur: Sœur Marie-Colette Guédon -->
 <!-- compositeur: Georges Lefebvre -->
 

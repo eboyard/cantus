@@ -1,5 +1,5 @@
 <!-- titre: Tu entends mon cri -->
-<!-- partition: https://drive.google.com/file/d/1HP3pxZIR-PnalSIgXGQptbWz1593zWH-/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1HP3pxZIR-PnalSIgXGQptbWz1593zWH-/view?usp=drivesdk; https://drive.google.com/file/d/1KLiDm3q_ClkvSgA6W5XMU1RIu1IA6KIM/view?usp=drivesdk -->
 <!-- auteur: Communauté du Chemin Neuf -->
 <!-- compositeur: Communauté du Chemin Neuf -->
 

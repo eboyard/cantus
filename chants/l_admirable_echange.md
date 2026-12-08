@@ -1,4 +1,5 @@
 <!-- titre: L'admirable échange -->
+<!-- partition: https://drive.google.com/file/d/1_YPZ4VgZH0cm3k4TPQRG3BlXsWmljNFB/view?usp=drivesdk; https://drive.google.com/file/d/1MwY9f56hJf24mlX5LChfrcjGGeEKXhr9/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: Philippe Robert -->
 

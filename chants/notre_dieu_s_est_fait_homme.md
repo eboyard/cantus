@@ -1,5 +1,5 @@
 <!-- titre: Notre Dieu s'est fait homme -->
-<!-- partition: https://drive.google.com/file/d/1LyNdq5JzRY8JUnpCHQCLv4r3T5cySat6/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1LyNdq5JzRY8JUnpCHQCLv4r3T5cySat6/view?usp=drivesdk; https://drive.google.com/file/d/1eyVdWDoc-JHqb3lBdgg2hBT2zKxEoTIo/view?usp=drivesdk -->
 <!-- auteur: Marc Dannaud -->
 <!-- compositeur: Marc Dannaud -->
 

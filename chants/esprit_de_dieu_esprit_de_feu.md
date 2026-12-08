@@ -1,4 +1,5 @@
 <!-- titre: Esprit de Dieu, Esprit de feu -->
+<!-- partition: https://drive.google.com/file/d/1DZDUOUiEJIC2eJgLKA8zllGRZtCvGkoF/view?usp=drivesdk -->
 <!-- auteur: À identifier (titre seul insuffisant) -->
 <!-- compositeur: À identifier (titre seul insuffisant) -->
 

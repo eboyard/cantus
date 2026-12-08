@@ -1,5 +1,5 @@
 <!-- titre:  Je te cherche Dieu -->
-<!-- partition: https://drive.google.com/file/d/1UoRo7uu3ejASyONLnbKNghfRzossi-V2/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1UoRo7uu3ejASyONLnbKNghfRzossi-V2/view?usp=drivesdk; https://drive.google.com/file/d/1BiBIhATuFrqBdlD3w7cf4Q9m2MTVYuRg/view?usp=drivesdk; https://drive.google.com/file/d/1boek-FD4HiGFigv6uJg51RA5E_b7_-ss/view?usp=drivesdk; https://drive.google.com/file/d/1ltGQLjHbqaA5K8GaDCetItPbG6PbDZV1/view?usp=drivesdk -->
 <!-- auteur: Communauté du Chemin Neuf -->
 <!-- compositeur: Communauté du Chemin Neuf -->
 

@@ -1,4 +1,5 @@
 <!-- titre: Vivre comme le Christ -->
+<!-- partition: https://drive.google.com/file/d/10uFGaj1_CS41CM2Kmv_rfEHpSNZ7TN1H/view?usp=drivesdk -->
 <!-- auteur: Bienheureux Père Brottier -->
 <!-- compositeur: Frère Jean-Baptiste de la Sainte-Famille -->
 

@@ -1,4 +1,5 @@
 <!-- titre: Je n'ai d'autre désir -->
+<!-- partition: https://drive.google.com/file/d/1BiBIhATuFrqBdlD3w7cf4Q9m2MTVYuRg/view?usp=drivesdk; https://drive.google.com/file/d/1zYHwMtj1noGt87UfSfrQFIDpZcZLqCFl/view?usp=drivesdk; https://drive.google.com/file/d/1qaSgCP07-XG2Lxeu_0HfsqhoaNijkXFF/view?usp=drivesdk -->
 <!-- auteur: Communauté du Chemin Neuf -->
 <!-- compositeur: Communauté du Chemin Neuf -->
 

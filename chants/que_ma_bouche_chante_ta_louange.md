@@ -1,5 +1,5 @@
 <!-- titre: Que ma bouche chante ta louange -->
-<!-- partition: https://drive.google.com/file/d/1v6G9llVqBetrue9BBjO6IEjeKnJIGbrR/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1v6G9llVqBetrue9BBjO6IEjeKnJIGbrR/view?usp=drivesdk; https://drive.google.com/file/d/1g4dRKKEaIyyQXQYBiV8sSv_Jqsp6-P5k/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (F. Debœuf) -->
 <!-- compositeur: Communauté de l'Emmanuel (F. Debœuf) -->
 

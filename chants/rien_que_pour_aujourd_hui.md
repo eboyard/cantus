@@ -1,4 +1,5 @@
 <!-- titre: Rien que pour aujourd'hui -->
+<!-- partition: https://drive.google.com/file/d/1MNnIp2dgmPotCgZ-zWXDaVZGUIfYsE_Z/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (B. Carraud),Communauté de l'Emmanuel (G. Pradère) -->
 <!-- compositeur: Communauté de l'Emmanuel (B. Carraud) -->
 

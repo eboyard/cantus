@@ -1,4 +1,5 @@
 <!-- titre: Messe de St François-Xavier - Sanctus -->
+<!-- partition: https://drive.google.com/file/d/1J29yftk6gyZx1AS-0OYOo0vfxnatKdMR/view?usp=drivesdk -->
 <!-- auteur: Communauté du Chemin Neuf -->
 <!-- compositeur: Communauté du Chemin Neuf -->
 <!-- ordre: P1 R C1 R C2 R P1 -->

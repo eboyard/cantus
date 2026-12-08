@@ -1,4 +1,5 @@
 <!-- titre: Les mots que tu nous dis -->
+<!-- partition: https://drive.google.com/file/d/1K3QXa4fOsmdKLZoBDvw-JCjeCjN0gOmv/view?usp=drivesdk -->
 <!-- auteur: Claude Duchesneau ; Hubert Bourel -->
 <!-- compositeur: Michel Chapuis,Claude Duchesneau ; Hubert Bourel -->
 

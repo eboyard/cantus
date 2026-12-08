@@ -1,5 +1,5 @@
 <!-- titre: Prière universelle - Écoute-nous, Seigneur, exauce nos prières-->
-<!-- partition: https://drive.google.com/file/d/1nB73-IGOqbOAVb4htE1Xrgw6VNnmVBRf/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1nB73-IGOqbOAVb4htE1Xrgw6VNnmVBRf/view?usp=drivesdk; https://drive.google.com/file/d/1DRJ2tmeBn4GPowAK2hfW58CEp56jUVph/view?usp=drivesdk; https://drive.google.com/file/d/1PRApezM603dEWnFDpz9FrZg-n0yau_7p/view?usp=drivesdk -->
 <!-- auteur: À identifier (titre seul insuffisant) -->
 <!-- compositeur: À identifier (titre seul insuffisant) -->
 

@@ -1,4 +1,5 @@
 <!-- titre: Marie, tendresse dans nos vies -->
+<!-- partition: https://drive.google.com/file/d/1r7W_jRUyKiNAfHyXggin8-GbxyYaQJm7/view?usp=drivesdk -->
 <!-- auteur: Jean-Claude Gianadda -->
 <!-- compositeur: Jean-Claude Gianadda -->
 

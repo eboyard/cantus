@@ -1,4 +1,5 @@
 <!-- titre: Messe du Jubilé - Gloire au Christ -->
+<!-- partition: https://drive.google.com/file/d/1eW-rjcF-qaeb792O06GUvH9_ObB2uiMj/view?usp=drivesdk -->
 <!-- auteur: Madeleine Dubé -->
 <!-- compositeur: Madeleine Dubé -->
 

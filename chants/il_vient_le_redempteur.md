@@ -1,4 +1,5 @@
 <!-- titre: Il vient, le Rédempteur -->
+<!-- partition: https://drive.google.com/file/d/1nK3OdF17_pXfmvXbQTk5S_huerMuHxcV/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel -->
 <!-- compositeur: Communauté de l'Emmanuel -->
 

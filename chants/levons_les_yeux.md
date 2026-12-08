@@ -1,5 +1,5 @@
 <!-- titre: Levons les yeux -->
-<!-- partition: https://drive.google.com/file/d/1uHkhUVtZGqyvPgE2VD9QoetajMFGF3z6/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1uHkhUVtZGqyvPgE2VD9QoetajMFGF3z6/view?usp=drivesdk; https://drive.google.com/file/d/1t8fQgNfWDIYJfA_R-aTIfGbZ3ZkXZi6J/view?usp=drivesdk -->
 <!-- auteur: Communauté de l'Emmanuel (A. Dumont),Communauté de l'Emmanuel (A. Fleury) ; Joseph Gelineau -->
 <!-- compositeur: Communauté de l'Emmanuel (A. Dumont),Communauté de l'Emmanuel (A. Fleury) ; Joseph Gelineau -->
 

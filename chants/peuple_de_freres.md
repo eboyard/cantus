@@ -1,4 +1,5 @@
 <!-- titre: Peuple de frères -->
+<!-- partition: https://drive.google.com/file/d/1AqpPRIMZSBBqawtIUtCbNRcxsh_iD2Jl/view?usp=drivesdk -->
 <!-- auteur: Michel Scouarnec -->
 <!-- compositeur: Jo Akepsimas -->
 

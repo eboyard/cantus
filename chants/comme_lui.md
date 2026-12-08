@@ -1,4 +1,5 @@
 <!-- titre: Comme lui -->
+<!-- partition: https://drive.google.com/file/d/1SBuzeUJygWbnrfFLfGIiuOOxVlELcBmV/view?usp=drivesdk; https://drive.google.com/file/d/1YjuPjNYdLlHAkfwYqHhdbfo5etJfupCf/view?usp=drivesdk -->
 <!-- auteur: Robert Lebel -->
 <!-- compositeur: Robert Lebel -->
 

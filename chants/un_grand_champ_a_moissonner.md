@@ -1,4 +1,5 @@
 <!-- titre: Un grand champ à moissonner -->
+<!-- partition: https://drive.google.com/file/d/1rRzytj7So6MTFdqhm7IlDlxiFguPCIdG/view?usp=drivesdk -->
 <!-- auteur: Claude Tassin -->
 <!-- compositeur: Claude Tassin -->
 

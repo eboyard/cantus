@@ -1,4 +1,5 @@
 <!-- titre: Pèlerins d'espérance (Hymne du Jubilé 2025) -->
+<!-- partition: https://drive.google.com/file/d/1DJDmAKaFivjouSaQXCoowEPhp9zwhFPb/view?usp=drivesdk -->
 <!-- auteur: Service national de la pastorale liturgique (SNPLS) ; Pierangelo Sequeri -->
 <!-- compositeur: Francesco Menighello -->
 <!-- ordre: R C1 R C2 R C3 R -->

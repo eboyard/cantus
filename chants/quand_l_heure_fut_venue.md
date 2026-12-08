@@ -1,4 +1,5 @@
 <!-- titre: Quand l'heure fut venue -->
+<!-- partition: https://drive.google.com/file/d/1qTAFH0vomH4WfFg2uP87P-60WxN3pXO0/view?usp=drivesdk -->
 <!-- auteur: Bas Suijkerbuijk -->
 <!-- compositeur: Bas Suijkerbuijk -->
 <!-- ordre: C1 C2 C3 C4 C5 C6 R -->

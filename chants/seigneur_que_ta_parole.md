@@ -1,4 +1,5 @@
 <!-- titre: Seigneur, que ta Parole -->
+<!-- partition: https://drive.google.com/file/d/17RvUtQtU2nYPbHRS3aevtCgykmuAPx6e/view?usp=drivesdk -->
 <!-- auteur: Jean Servel -->
 <!-- compositeur: Ya Le Gall,Joseph Marthouret -->
 

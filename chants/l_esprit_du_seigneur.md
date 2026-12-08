@@ -1,4 +1,5 @@
 <!-- titre: L'Esprit du Seigneur -->
+<!-- partition: https://drive.google.com/file/d/1unrcaJqvI7lkXzQW3gvTMRSBkradQoVj/view?usp=drivesdk -->
 <!-- auteur: Communauté du Chemin Neuf -->
 <!-- compositeur: Communauté du Chemin Neuf -->
 

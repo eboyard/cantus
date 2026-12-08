@@ -1,4 +1,5 @@
 <!-- titre: Église du Seigneur -->
+<!-- partition: https://drive.google.com/file/d/1ITVOYivZMQy9yZRivAbTpjlTOf8iKZmz/view?usp=drivesdk; https://drive.google.com/file/d/1O_kRUQO0icSESp-NN0sB9h5LjPaCskS7/view?usp=drivesdk; https://drive.google.com/file/d/1cSVN-S8SSDtQDFJjOslEGvSUKS6gke8Y/view?usp=drivesdk -->
 <!-- auteur: Jean-Paul Lécot ; Claude Bernard ; Christophe Sperissen -->
 <!-- compositeur: Prose ancienne ; Jean-Marie Vincent ; Michel Wackenheim -->
 

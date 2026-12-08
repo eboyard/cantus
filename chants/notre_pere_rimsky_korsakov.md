@@ -1,5 +1,5 @@
 <!-- titre: Notre Père (Rimsky-Korsakov) -->
-<!-- partition: https://drive.google.com/file/d/1kPB4epGgHpFrUqBwSjFumOXjSBxIb0-M/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1kPB4epGgHpFrUqBwSjFumOXjSBxIb0-M/view?usp=drivesdk; https://drive.google.com/file/d/1WSqjyfOumOYhzdk9UQ2YwPG5WN485Wps/view?usp=drivesdk; https://drive.google.com/file/d/1X8tlm5c6qYuWqqvioPsF0HZxrvlP8kkG/view?usp=drivesdk -->
 <!-- auteur: Liturgie orthodoxe -->
 <!-- compositeur: Nikolaï Rimski-Korsakov -->
 

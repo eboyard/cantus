@@ -1,4 +1,5 @@
 <!-- titre: Aube nouvelle -->
+<!-- partition: https://drive.google.com/file/d/1PzfdvsFDYlL6dEYMtMK5jJprQfVsDY5e/view?usp=drivesdk -->
 <!-- auteur: Michel Scouarnec -->
 <!-- compositeur: Jo Akepsimas -->
 

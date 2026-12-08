@@ -1,4 +1,5 @@
 <!-- titre: Pardon, Seigneur, pardon -->
+<!-- partition: https://drive.google.com/file/d/1-vl-tYRi1dBdKxWE_QpmAjUTxV256PyD/view?usp=drivesdk -->
 <!-- auteur: À identifier (titre seul insuffisant) -->
 <!-- compositeur: À identifier (titre seul insuffisant) -->
 

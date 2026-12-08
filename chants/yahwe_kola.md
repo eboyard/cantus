@@ -1,4 +1,5 @@
 <!-- titre: Yahwe Kola -->
+<!-- partition: https://drive.google.com/file/d/1p-KpJMjQNrhfD83f-XBc5xL2V8nDn4vY/view?usp=drivesdk -->
 <!-- auteur: Lambert Joseph Monthua ; Abbé Kom Gabriel -->
 <!-- compositeur: Lambert Joseph Monthua ; André-Marie Djoumatchoui ; Abbé Kom Gabriel -->
 

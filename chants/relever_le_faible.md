@@ -1,4 +1,5 @@
 <!-- titre: Relever le faible -->
+<!-- partition: https://drive.google.com/file/d/173a6Gk2OcbEeH9EpnVrEXm9i5DjNzRU7/view?usp=drivesdk -->
 <!-- auteur: Benjamin et Thomas Pouzin -->
 <!-- compositeur: Benjamin et Thomas Pouzin -->
 

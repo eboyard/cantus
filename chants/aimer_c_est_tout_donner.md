@@ -1,4 +1,5 @@
 <!-- titre: Aimer, c'est tout donner -->
+<!-- partition: https://drive.google.com/file/d/1NjnNHcHNwCwe34i9lAvJf5HnT9T10J8k/view?usp=drivesdk -->
 <!-- auteur: Patrick Richard ; Sainte Thérèse de Lisieux -->
 <!-- compositeur: Jean-Pierre Husson, Patrick Richard ; Gérard Croissant -->
 

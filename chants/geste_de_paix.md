@@ -1,4 +1,5 @@
 <!-- titre: Geste de paix -->
+<!-- partition: https://drive.google.com/file/d/1WSqjyfOumOYhzdk9UQ2YwPG5WN485Wps/view?usp=drivesdk -->
 <!-- auteur: Pierre Pradelles -->
 <!-- compositeur: Pierre Pradelles -->
 

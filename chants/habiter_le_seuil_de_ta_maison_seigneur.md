@@ -1,4 +1,5 @@
 <!-- titre:  Habiter le seuil de ta maison-->
+<!-- partition: https://drive.google.com/file/d/1dOw5oUKj7OqEVAx-7h6z8oPWSx6THpxA/view?usp=drivesdk -->
 <!-- auteur: Communauté du Chemin Neuf -->
 <!-- compositeur: Communauté du Chemin Neuf -->
 

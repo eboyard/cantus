@@ -1,4 +1,5 @@
 <!-- titre: Nous te bénissons, Seigneur -->
+<!-- partition: https://drive.google.com/file/d/1X5bfjr6yLt0o5L35wk5dc7LRjki4rgpy/view?usp=drivesdk -->
 <!-- auteur: À identifier (titre seul insuffisant) -->
 <!-- compositeur: À identifier (titre seul insuffisant) -->
 

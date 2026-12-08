@@ -1,4 +1,5 @@
 <!-- titre: Demeurez en mon amour -->
+<!-- partition: https://drive.google.com/file/d/1SnBgkIetImeVN-HgTDn13SNkPbbrIaWR/view?usp=drivesdk -->
 <!-- auteur: Sœur Agathe -->
 <!-- compositeur: Sœur Agathe -->
 

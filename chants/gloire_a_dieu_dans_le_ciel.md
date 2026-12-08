@@ -1,4 +1,5 @@
 <!-- titre: Gloire à Dieu dans le ciel (Gloria) -->
+<!-- partition: https://drive.google.com/file/d/11_x5xH_m7SQeKh9R3au6Mk8DI5SRXxJw/view?usp=drivesdk -->
 <!-- auteur: AELF -->
 <!-- compositeur: André Gouzes -->
 

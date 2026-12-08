@@ -1,4 +1,5 @@
 <!-- titre: Que chante pour toi -->
+<!-- partition: https://drive.google.com/file/d/170RNw8WdONSyqBkllfj1yr_scFIwE02G/view?usp=drivesdk -->
 <!-- auteur: Communauté du Chemin Neuf -->
 <!-- compositeur: Communauté du Chemin Neuf -->
 

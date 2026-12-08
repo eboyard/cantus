@@ -1,4 +1,5 @@
 <!-- titre: Vous tous qui avez été baptisés dans le Christ -->
+<!-- partition: https://drive.google.com/file/d/1b5YV4GM-ubjhtktP2e8mSB4gkz_LGw3p/view?usp=drivesdk -->
 <!-- auteur: Frère Daniel Bourgeois,Jean-Philippe Revel -->
 <!-- compositeur: André Gouzes -->
 

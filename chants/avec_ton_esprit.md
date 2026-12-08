@@ -1,4 +1,5 @@
 <!-- titre: Avec ton Esprit -->
+<!-- partition: https://drive.google.com/file/d/1_-auqsIwg2SMFkYdRoeYFWJl_ZMb3NGu/view?usp=drivesdk -->
 <!-- auteur: Claude Bernard -->
 <!-- compositeur: Jean-Pascal Hervy -->
 

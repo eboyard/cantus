@@ -1,4 +1,5 @@
 <!-- titre: Merveille, Dieu nous aime -->
+<!-- partition: https://drive.google.com/file/d/1J29yftk6gyZx1AS-0OYOo0vfxnatKdMR/view?usp=drivesdk -->
 <!-- auteur: Jean-Paul Lécot -->
 <!-- compositeur: D. Machetta -->
 

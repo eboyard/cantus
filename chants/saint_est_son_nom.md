@@ -1,5 +1,5 @@
 <!-- titre: Saint est son nom  -->
-<!-- partition: https://drive.google.com/file/d/1YnE9Tu42N1C1g-cSQiGtsUnJLalzFeyt/view?usp=drivesdk -->
+<!-- partition: https://drive.google.com/file/d/1YnE9Tu42N1C1g-cSQiGtsUnJLalzFeyt/view?usp=drivesdk; https://drive.google.com/file/d/1ObrGrKrhJw8WFyFGLxkr3DH2f5NJSykE/view?usp=drivesdk -->
 <!-- auteur: AELF (Association Épiscopale de Liturgie Francophone) ; Jean-Paul Lécot ; Bible de Jérusalem ; AELF (Association Épiscopale de Liturgie Francophone) ; Communauté de l'Emmanuel (B. Laplaize),Communauté de l'Emmanuel (G. Pradère) -->
 <!-- compositeur: Michel Wackenheim ; Monseigneur Joseph Besnier,H Carol,Choral Allemand ; Joseph Gelineau ; Béthel ; Communauté de l'Emmanuel (B. Laplaize),Communauté de l'Emmanuel (G. Pradère) -->
 

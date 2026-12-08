@@ -1,4 +1,5 @@
 <!-- titre: Qui regarde vers lui (Ps 33, 6) -->
+<!-- partition: https://drive.google.com/file/d/1BiBIhATuFrqBdlD3w7cf4Q9m2MTVYuRg/view?usp=drivesdk -->
 <!-- auteur: Frère Jean-Baptiste du Jonchay -->
 <!-- compositeur: Frère Jean-Baptiste du Jonchay -->
 
