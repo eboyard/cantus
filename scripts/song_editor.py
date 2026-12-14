@@ -82,6 +82,31 @@ def partition_links(document: str) -> list[str]:
     return links
 
 
+def set_song_details(document: str, changes: dict[str, str]) -> str:
+    """Change uniquement les informations demandées, sans réécrire les paroles."""
+    tags = {"title": "titre", "author": "auteur", "composer": "compositeur",
+            "chords": "accords", "key": "tonalite", "information": "informations"}
+    for field, value in changes.items():
+        if field not in tags or not isinstance(value, str):
+            raise ValueError("Information du chant invalide.")
+        if "<!--" in value or "-->" in value:
+            raise ValueError("Les informations du chant ne peuvent pas contenir de commentaire HTML.")
+        if field == "title" and (not value.strip() or "\n" in value or "\r" in value):
+            raise ValueError("Le titre doit tenir sur une ligne et ne peut pas être vide.")
+        tag = tags[field]
+        pattern = TITLE_TAG if field == "title" else re.compile(
+            r"^[ \t]*<!--[ \t]*" + tag + r"[ \t]*:[^\r\n]*?-->[ \t]*\r?$",
+            re.MULTILINE | re.IGNORECASE,
+        )
+        encoded = value.strip() if field == "title" else json.dumps(value.strip(), ensure_ascii=False)
+        replacement = f"<!-- {tag}: {encoded} -->" if value.strip() else ""
+        if pattern.search(document):
+            document = pattern.sub(lambda _: replacement, document)
+        elif replacement:
+            document = replacement + "\n" + document
+    return document
+
+
 def set_song_partitions(document: str, value: str) -> str:
     """Modifie les partitions sans réécrire les paroles et les autres tags."""
     links = [url.strip() for url in re.split(r"[;\r\n]+", value) if url.strip()]

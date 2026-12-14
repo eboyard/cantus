@@ -228,21 +228,48 @@ responsable de configurer cet accès et le code de publication.
 ## Modifier un chant
 
 1. Dans **carnet de chants**, choisissez un chant puis cliquez sur **Modifier**.
-2. Modifiez le document dans la zone **Contenu Markdown**. Elle contient
-   l’ensemble du fichier, y compris le titre et les paroles.
-3. Conservez les repères de parties et les séparateurs `---` pour organiser
-   la projection. Le champ **Partitions** affiche les liens existants : vous pouvez
-   les ajouter, les modifier ou vider le champ pour tous les retirer.
-   Saisissez un lien HTTP ou HTTPS par ligne. Une modification de ce champ
-   remplace le tag `partition` du contenu Markdown lors de l’enregistrement ;
-   sinon, les modifications faites directement dans le Markdown sont conservées.
+2. Dans l’**Éditeur visuel**, modifiez directement les paroles de chaque strophe.
+   Sélectionnez une lettre ou des mots, puis cliquez sur **Gras** ou **Souligner**.
+   Augmentez la taille avec **+** pour sélectionner plus facilement une lettre :
+   ce zoom ne change pas la taille des documents exportés.
+3. Ouvrez **Informations du chant** pour modifier titre, auteur, compositeur,
+   tonalité, accords, sources, partitions ou type. Pour les partitions, saisissez
+   un lien HTTP ou HTTPS par ligne ; videz ce champ pour retirer les liens.
 4. Saisissez le **Code de publication**, le même que pour GitHub Pages,
    puis cliquez sur **Enregistrer**. Un message confirme l’enregistrement et propose un lien
    vers la modification sur GitHub.
 
-**Annuler** ferme le formulaire sans enregistrer. Si le bouton **Modifier** est
+**Annuler les modifications** ferme l’éditeur visuel sans enregistrer. Si le bouton **Modifier** est
 désactivé, demandez au responsable de configurer l’accès GitHub et le code de publication.
 Une connexion Internet est nécessaire pour modifier un chant.
+
+**Annuler** et **Rétablir**, dans la barre d’outils, corrigent vos dernières
+actions sur les paroles et leur ordre. Les raccourcis Ctrl+B (gras), Ctrl+U
+(soulignement), Ctrl+Z (annuler) et Ctrl+Maj+Z (rétablir) fonctionnent aussi ;
+sur Mac, utilisez Cmd.
+
+Pour compléter le chant, cliquez sur **Ajouter une strophe**, sous les paroles.
+Une nouvelle carte apparaît à la fin, prête pour la saisie. Remplissez-la avant
+d’enregistrer. Vous pouvez la déplacer dans **Ordre de présentation**, ou annuler
+son ajout avec **Annuler** dans la barre d’outils. Elle conserve le gras et le
+soulignement comme les autres strophes et reste présente en passant au mode source.
+
+Dans **Ordre de présentation**, utilisez les flèches pour monter ou descendre
+un passage. Les reprises du refrain restent présentes. **Aperçu des paroles**
+affiche le résultat pendant le travail : choisissez **Feuille**, ou **Projection**
+pour parcourir les diapositives sur fond noir. Vérifiez le rendu final dans les
+fichiers téléchargés, notamment la pagination Word.
+
+Le mode avancé **Source Markdown** permet de modifier le fichier complet,
+y compris les séparateurs `---`, les repères de parties et la directive `ordre`.
+Vos changements sont conservés en passant d’un mode à l’autre ; l’historique
+Annuler/Rétablir repart à zéro à chaque changement de mode. Un texte dont la
+structure est invalide doit être corrigé dans la source avant de revenir au visuel.
+En mode source, **Annuler** ferme le formulaire sans enregistrer.
+
+Le message **Modifications non enregistrées** rappelle qu’il faut enregistrer
+avant de quitter. Le brouillon est conservé pendant l’édition et après une erreur,
+mais pas garanti après un rechargement ou une fermeture du navigateur.
 
 Si une autre personne a modifié le chant entre-temps, vos changements ne sont
 pas envoyés. Copiez vos corrections, cliquez sur **Annuler**, puis sur

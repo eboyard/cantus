@@ -232,15 +232,40 @@ En cas d'erreur, le brouillon reste affiché et aucun fichier local n'est créé
 ### Modifier un chant sur GitHub
 
 Dans **carnet de chants**, sélectionner un chant, cliquer sur **Modifier**,
-modifier directement le fichier dans **Contenu Markdown**, puis cliquer sur
-**Enregistrer**. Une seule zone de texte contient le document complet : titre,
-métadonnées, ordre, repères de parties, séparateurs et paroles. Le texte saisi
-est enregistré sans réécriture automatique. **Annuler** abandonne le brouillon.
-L’éditeur ne comporte ni barre de mise en forme ni aperçu pendant la saisie.
+puis modifier les paroles dans l’**Éditeur visuel**, ouvert par défaut. Chaque
+strophe dispose de sa propre zone de saisie. La barre propose **Gras**,
+**Souligner**, **Annuler**, **Rétablir** et un zoom de travail de 16 à 40 px.
+Le zoom ne modifie pas les exports.
+Le bouton **Ajouter une strophe**, sous les paroles, crée une nouvelle carte à la
+fin et y place le curseur. Renseigner ses paroles avant d’enregistrer ; elle peut
+être déplacée dans **Ordre de présentation**. L’ajout peut être annulé ou rétabli
+avec la barre d’outils et reste conservé lors d’un passage au mode source.
+Les raccourcis Ctrl+B, Ctrl+U, Ctrl+Z et Ctrl+Maj+Z sont disponibles (Cmd sur Mac).
+
+**Informations du chant** regroupe titre, auteur, compositeur, tonalité, accords,
+sources, partitions et type. **Ordre de présentation** permet de déplacer chaque
+passage, y compris les reprises du refrain, avec des flèches. L’ordre est enregistré
+dans une directive explicite uniquement s’il a changé. **Aperçu des paroles**
+propose une feuille continue et une projection sur fond noir, actualisées pendant
+la saisie ; cet aperçu ne remplace pas la vérification des fichiers exportés.
+
+Le mode avancé **Source Markdown** donne accès au document complet : titre,
+métadonnées, ordre, repères, séparateurs et paroles. Les changements sont conservés
+lors des passages entre les deux modes. La source est enregistrée sans réécriture
+si les champs dédiés restent inchangés. Les parties non modifiées visuellement
+conservent leur texte source. Un document invalide reste accessible en mode source.
+L’historique Annuler/Rétablir concerne les paroles et leur ordre dans la session
+visuelle courante ; un changement de mode démarre un nouvel historique.
+
+Saisir le **Code de publication**, puis cliquer sur **Enregistrer**. Le bouton
+transmet aussi la toute dernière frappe. **Annuler les modifications** ferme
+l’éditeur visuel sans enregistrer. Le brouillon reste en session pendant l’édition
+et après une erreur d’envoi ; il ne constitue pas une sauvegarde après fermeture
+ou rechargement du navigateur.
 
 Le gras est enregistré en Markdown (`**texte**`) et le soulignement avec `<u>`.
 Les deux styles sont conservés dans la consultation, les feuilles HTML et Word
-et les exports PowerPoint. Ces balises se modifient directement dans le Markdown.
+et les exports PowerPoint. Les balises restent accessibles en mode source.
 Le formulaire charge la dernière version du fichier sur GitHub. Un enregistrement
 crée un commit dans le même fichier `chants/*.md`, sur la branche configurée.
 Le nom du fichier reste stable lorsque son titre change.
@@ -263,8 +288,8 @@ publish_password = "UN_CODE_LONG_RESERVE_AUX_ORGANISATEURS"
 ```
 
 Les séparateurs `---`, les marques de parties et la directive `ordre` sont
-éditables dans le document. Les éventuels commentaires d’auteur, d’accords,
-de tonalité et d’informations sont également visibles dans la zone de texte. Les valeurs
+éditables dans le mode source. Les éventuels commentaires d’auteur, d’accords,
+de tonalité et d’informations y sont également visibles. Les valeurs
 des commentaires de métadonnées sont des chaînes JSON pour conserver les retours
 à la ligne. Ces informations ne sont pas projetées dans les exports.
 
