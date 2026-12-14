@@ -306,7 +306,7 @@ les téléchargements multiples, autorisez-les ou utilisez les boutons individue
 Le nombre de diapositives est indiqué sous le bouton de téléchargement.
 
 Le diaporama est au format paysage 16:9, avec des paroles blanches centrées
-sur fond bleu nuit et la police Comic Sans MS. Une diapositive vide sépare
+sur fond noir et la police Aptos. Une diapositive vide sépare
 chaque chant du suivant. Le texte marqué en gras dans le chant reste en gras.
 
 La taille du texte diminue automatiquement pour les passages longs.
