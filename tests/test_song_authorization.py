@@ -39,6 +39,7 @@ class SongAuthorizationTests(unittest.TestCase):
                 else:
                     app.selectbox(key="lyrics_song").select("chants/existant.md").run()
                     self.click(app, "Modifier")
+                    app.radio(key="song_edit_mode").set_value("Source Markdown").run()
                     lyrics_key, code_key = "song_edit_markdown", "song_edit_password"
                 document = "<!-- titre: Nouveau -->\nNouvelles paroles" if not creation else "Nouvelles paroles"
                 app.text_area(key=lyrics_key).set_value(document)
@@ -74,6 +75,7 @@ class SongAuthorizationTests(unittest.TestCase):
             app, _, settings, create, save = self.scenario(stack)
             app.selectbox(key="lyrics_song").select("chants/existant.md").run()
             self.click(app, "Modifier")
+            app.radio(key="song_edit_mode").set_value("Source Markdown").run()
             app.text_area(key="song_edit_markdown").set_value("Nouvelles paroles")
             app.text_input(key="song_edit_password").set_value("Même code Pages")
             settings["publish_password"] = "Nouveau code"

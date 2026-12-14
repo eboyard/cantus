@@ -24,7 +24,8 @@ from scripts.github_pages import PagesExport, prepare_pages_export
 from scripts.document_downloads import download_script
 from scripts.github_publish import publish_sheet
 from scripts.song_editor import SongDraft, create_song, load_song, new_song_path, parse_song, save_song, serialize_song
-from scripts.song_editor import partition_links, set_song_partitions
+from scripts.song_editor import partition_links, set_song_partitions, set_song_details
+from scripts.visual_editor import visual_song_editor, merge_sections
 from scripts.song_types import MOMENTS, celebration_moments, moment_insertion_index, read_song_type, song_type, set_song_type
 from scripts.lyrics_format import lyrics_html
 from scripts.song_search import search_songs
@@ -214,6 +215,58 @@ def show_published_sheet_picker(catalog: dict[str, tuple[str, Path]]) -> None:
         st.caption("Les feuilles de cette copie du projet sont proposées. Actualisez depuis GitHub pour récupérer les dernières publications.")
 
 
+def _song_edit_fields(document: str, title: str = "") -> None:
+    draft = parse_song(document, title)
+    for field in ("title", "author", "composer", "chords", "key", "information"):
+        st.session_state["song_edit_" + field] = getattr(draft, field)
+    st.session_state.song_edit_partitions = "\n".join(partition_links(document))
+    st.session_state.song_edit_type = song_type(document)
+    st.session_state.song_edit_fields_base = document
+
+
+def _song_edit_document(document: str) -> str:
+    baseline = st.session_state.song_edit_fields_base
+    draft = parse_song(baseline)
+    changes = {field: st.session_state.get("song_edit_" + field, getattr(draft, field))
+               for field in ("title", "author", "composer", "chords", "key", "information")
+               if st.session_state.get("song_edit_" + field, getattr(draft, field)) != getattr(draft, field)}
+    document = set_song_details(document, changes)
+    partitions = st.session_state.song_edit_partitions
+    if partitions != "\n".join(partition_links(baseline)):
+        document = set_song_partitions(document, partitions)
+    if st.session_state.song_edit_type != song_type(baseline):
+        document = set_song_type(document, st.session_state.song_edit_type)
+    return document
+
+
+def _switch_song_edit_mode() -> None:
+    previous = st.session_state.song_edit_previous_mode
+    document = (st.session_state.song_edit_markdown if previous == "Source Markdown"
+                else st.session_state.song_edit_document)
+    try:
+        if previous == "Éditeur visuel":
+            # Le callback précède le prochain rendu : lire aussi la dernière
+            # valeur du composant, même si son rerun n'a pas encore abouti.
+            value = st.session_state.get(f"song_edit_visual_{st.session_state.song_edit_generation}")
+            if isinstance(value, dict):
+                document = merge_sections(st.session_state.song_edit_visual_base,
+                                          value.get("changes", {}), value.get("order"), value.get("additions"))
+        document = _song_edit_document(document)
+        if not any(part.strip() for part in build_slides(document)):
+            raise ValueError("Le chant ne peut pas être vide.")
+    except ValueError as error:
+        st.session_state.song_edit_mode = previous
+        st.session_state.song_edit_error = str(error)
+        return
+    st.session_state.song_edit_error = ""
+    st.session_state.song_edit_document = document
+    st.session_state.song_edit_visual_base = document
+    st.session_state.song_edit_markdown = document
+    st.session_state.song_edit_generation += 1
+    st.session_state.song_edit_previous_mode = st.session_state.song_edit_mode
+    _song_edit_fields(document)
+
+
 def show_song_editor(selected: str, path: Path, title: str) -> bool:
     """Charge la version distante, conserve le brouillon et protège les écritures."""
     token = github_setting("token")
@@ -244,6 +297,13 @@ def show_song_editor(selected: str, path: Path, title: str) -> bool:
                 for key in list(st.session_state):
                     if key.startswith("song_edit_"):
                         del st.session_state[key]
+                _song_edit_fields(document, title)
+                st.session_state.song_edit_partitions = "\n".join(partitions)
+                st.session_state.song_edit_document = document
+                st.session_state.song_edit_visual_base = document
+                st.session_state.song_edit_markdown = document
+                st.session_state.song_edit_generation = 0
+                st.session_state.song_edit_previous_mode = "Éditeur visuel"
                 st.rerun()
             except ValueError as error:
                 st.error(str(error))
@@ -251,34 +311,69 @@ def show_song_editor(selected: str, path: Path, title: str) -> bool:
             st.caption("L’édition sera disponible après configuration de l’accès GitHub et du code de publication.")
         return False
 
-    with st.form("song_editor_form"):
-        document = st.text_area("Contenu Markdown", value=editor[1], height=500, key="song_edit_markdown")
-        initial_partitions = "\n".join(partition_links(editor[1]))
-        displayed_partitions = editor[3] if len(editor) > 3 else initial_partitions
+    st.radio("Mode d’édition", ["Éditeur visuel", "Source Markdown"], horizontal=True,
+             key="song_edit_mode", on_change=_switch_song_edit_mode)
+    visual = st.session_state.song_edit_mode == "Éditeur visuel"
+    if st.session_state.get("song_edit_error"):
+        st.error(st.session_state.song_edit_error)
+    if not visual:
+        document = st.text_area("Contenu Markdown", height=500, key="song_edit_markdown")
+        st.session_state.song_edit_document = document
+    with st.expander("Informations du chant"):
+        if visual:
+            st.text_input("Titre du chant", key="song_edit_title")
+            st.text_input("Auteur", key="song_edit_author")
+            st.text_input("Compositeur", key="song_edit_composer")
+            st.text_input("Tonalité", key="song_edit_key")
+            st.text_area("Accords", key="song_edit_chords")
+            st.text_area("Sources et informations", key="song_edit_information")
         partitions = st.text_area(
-            "Partitions", value=displayed_partitions, key="song_edit_partitions",
+            "Partitions", key="song_edit_partitions",
             help="Un lien HTTP ou HTTPS par ligne. Videz ce champ pour retirer les partitions. Si ce champ est modifié, il remplace le tag partition du contenu Markdown.",
         )
-        initial_type = song_type(editor[1])
-        selected_type = st.selectbox(
+        st.selectbox(
             "Type du chant dans le carnet", options=["", *MOMENTS],
-            index=["", *MOMENTS].index(initial_type), key="song_edit_type",
+            key="song_edit_type",
             format_func=lambda value: value or "Non renseigné",
         )
-        publication_code = st.text_input("Code de publication", type="password", key="song_edit_password")
-        submitted = st.form_submit_button("Enregistrer", type="primary", disabled=not token or not password)
-        cancelled = st.form_submit_button("Annuler")
+    publication_code = st.text_input("Code de publication", type="password", key="song_edit_password")
+    submitted = cancelled = False
+    if visual:
+        try:
+            document, action = visual_song_editor(
+                st.session_state.song_edit_visual_base,
+                key=f"song_edit_visual_{st.session_state.song_edit_generation}",
+                disabled=not token or not password,
+            )
+            st.session_state.song_edit_document = document
+            submitted, cancelled = action == "save", action == "cancel"
+        except ValueError as error:
+            st.error(str(error))
+            document = st.session_state.song_edit_document
+    else:
+        submitted = st.button("Enregistrer", type="primary", disabled=not token or not password)
+        cancelled = st.button("Annuler")
+        with st.expander("Aperçu des paroles"):
+            try:
+                for index, slide in enumerate(build_slides(document), 1):
+                    st.caption(f"Diapositive {index}")
+                    st.markdown(lyrics_html(slide), unsafe_allow_html=True)
+            except ValueError as error:
+                st.error(str(error))
+    try:
+        dirty = (_song_edit_document(document) != editor[1]
+                 or st.session_state.song_edit_partitions != editor[3])
+    except ValueError:
+        dirty = True
+    st.caption("Modifications non enregistrées" if dirty else "Aucune modification à enregistrer")
     if cancelled:
         st.session_state.pop("song_editor", None)
         st.rerun()
     if submitted:
         try:
             check_song_publication_code(publication_code, password, token)
-            if partitions != initial_partitions:
-                document = set_song_partitions(document, partitions)
-            if selected_type != initial_type:
-                document = set_song_type(document, selected_type)
-            if document == editor[1] and partitions == displayed_partitions:
+            document = _song_edit_document(document)
+            if document == editor[1] and st.session_state.song_edit_partitions == editor[3]:
                 st.info("Aucune modification à enregistrer.")
                 return True
             if not document.strip() or not any(part.strip() for part in build_slides(document)):

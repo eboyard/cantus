@@ -189,6 +189,7 @@ class SongTypesTests(unittest.TestCase):
                 app = AppTest.from_string("from app import show_lyrics\nshow_lyrics()").run()
                 app.selectbox(key="lyrics_song").select("chants/chant.md").run()
                 next(b for b in app.button if b.label == "Modifier").click().run()
+                app.radio(key="song_edit_mode").set_value("Source Markdown").run()
                 app.text_input(key="song_edit_password").set_value("configured")
                 app.selectbox(key="song_edit_type").select('Communion')
                 next(b for b in app.button if b.label == "Enregistrer").click().run()
