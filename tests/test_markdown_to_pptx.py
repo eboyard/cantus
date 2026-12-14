@@ -74,7 +74,7 @@ class BoldPresentationTests(unittest.TestCase):
         )
         self.assertTrue(frame.paragraphs[1].runs[0].font.bold)
         self.assertTrue(frame.paragraphs[4].runs[0].font.bold)
-        self.assertEqual(frame.paragraphs[0].font.name, "Comic Sans MS")
+        self.assertEqual(frame.paragraphs[0].font.name, "Aptos")
         self.assertEqual(tuple(frame.paragraphs[0].font.color.rgb), (255, 255, 255))
 
     def test_multiline_bold_is_preserved_for_repeated_refrain(self):
@@ -202,6 +202,8 @@ class IndexTests(unittest.TestCase):
             self.assertEqual(convert(index, destination, from_index=True), 8)
             presentation = Presentation(destination)
             self.assertEqual(len(presentation.slides), 8)
+            for slide in presentation.slides:
+                self.assertEqual(tuple(slide.background.fill.fore_color.rgb), (0, 0, 0))
             for position in (4, 6):
                 slide = presentation.slides[position]
                 self.assertEqual(len(slide.shapes), 0)

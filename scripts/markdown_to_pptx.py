@@ -19,10 +19,10 @@ from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
 from pptx.util import Inches, Pt
 
 
-# Style relevé dans diaporamas/2026-rameaux.pptx : fond du masque
-# lt2 (#000080), avec une luminosité de 50 %, soit #000040.
-BACKGROUND_COLOR = RGBColor(0, 0, 64)
-FONT_NAME = "Comic Sans MS"
+# Style du modèle de Gilles « Troisième dimanche de l’Avent - B » :
+# fond noir (bg1 = dk1), paroles blanches en Aptos (police mineure du thème).
+BACKGROUND_COLOR = RGBColor(0, 0, 0)
+FONT_NAME = "Aptos"
 TITLE_TAG = re.compile(r"^[ \t]*<!--[ \t]*titre[ \t]*:(.*?)-->[ \t]*\r?$", re.MULTILINE | re.IGNORECASE | re.DOTALL)
 METADATA_TAG = re.compile(
     r"^[ \t]*<!--[ \t]*(auteur|compositeur|accords|tonalite|informations|partition|type|lecture_avant|lecture_apres|evangile_intro)[ \t]*:([^\r\n]*?)-->[ \t]*\r?$",

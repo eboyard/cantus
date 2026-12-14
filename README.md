@@ -1,8 +1,8 @@
 # Présentations de chants
 
 Le script crée un fichier PowerPoint (`.pptx`) au format paysage 16:9, avec
-des paroles blanches centrées sur fond bleu nuit (`#000040`), en police
-Comic Sans MS, comme dans `diaporamas/messe-2026-rameaux.pptx`.
+des paroles blanches centrées sur fond noir (`#000000`), en police
+Aptos, comme dans le modèle de Gilles « Troisième dimanche de l’Avent - B ».
 Chaque ligne contenant uniquement
 `---` (avec éventuellement des espaces) commence une nouvelle diapositive.
 Les parties vides sont ignorées et les retours à la ligne sont conservés.
@@ -559,7 +559,7 @@ droits d'accès de l'application selon les utilisateurs prévus.
 L'option `--index` lit les lignes du tableau dans leur ordre, puis assemble
 les chants liés dans la dernière colonne. Les chemins sont relatifs au fichier
 index. Les refrains marqués sont répétés à l'intérieur de chaque chant.
-Une diapositive vide sur fond bleu nuit sépare chaque entrée de la suivante,
+Une diapositive vide sur fond noir sépare chaque entrée de la suivante,
 sans diapositive vide au début ni à la fin du diaporama.
 Une entrée sans lien produit une diapositive contenant seulement son titre ;
 un lien vers un fichier absent provoque une erreur.
