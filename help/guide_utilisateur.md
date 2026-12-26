@@ -1,6 +1,6 @@
 Cantus permet de choisir les chants d’une célébration et de produire un
 PowerPoint pour la projection, une feuille pour téléphone ou un document Word à imprimer.
-Les trois formats se créent à partir de la même liste de chants et se téléchargent dans un seul ZIP.
+Les trois formats et la sauvegarde JSON de la préparation se téléchargent dans un seul ZIP.
 
 Choisissez une rubrique ci-dessus ou parcourez le guide complet. Vous pouvez
 revenir à l’onglet **Préparer la célébration** pour poursuivre votre préparation.
@@ -17,7 +17,7 @@ revenir à l’onglet **Préparer la célébration** pour poursuivre votre prép
 3. Dans **Ordre des chants et des textes**, utilisez **Monter**, **Descendre** et **Retirer**
    pour ajuster la liste.
 4. Ouvrez **Aperçu des paroles** pour vérifier le contenu et l’ordre des parties.
-5. Cliquez sur **Générer les documents**, puis sur **Télécharger les documents** à sa droite pour télécharger le ZIP contenant les trois formats.
+5. Cliquez sur **Générer les documents**, puis sur **Télécharger les documents** à sa droite pour télécharger le ZIP contenant les trois formats et la sauvegarde JSON.
 
 Pour partager une feuille par lien ou QR code, créez d’abord la feuille pour
 téléphone, puis suivez la rubrique **Publier une feuille et partager son QR code**.
@@ -54,8 +54,8 @@ après une actualisation ou la fermeture de l’onglet. Ce lien est personnel :
 toute personne qui le possède peut reprendre et modifier le brouillon.
 Ouvrir Cantus sans ce lien commence une autre préparation.
 
-Dans **Sauvegarder la préparation**, cliquez sur
-**Télécharger la préparation (.json)** pour garder une copie sur votre
+Dans **Générer les documents**, cliquez sur **Générer les documents**, puis
+**Télécharger les documents**. Le ZIP contient une sauvegarde JSON à garder sur votre
 ordinateur, indépendante du serveur. Le nom du fichier contient la date de la messe, par exemple `preparation_cantus_2026_11_29.json`. Pour la reprendre, ouvrez **Repartir d’une
 feuille existante**, choisissez **Un fichier JSON sauvegardé**, puis utilisez
 **Charger un fichier JSON sauvegardé**. L’import remplace la sélection
@@ -64,7 +64,7 @@ si vous souhaitez aussi la conserver. Un fichier invalide ou un chant manquant
 est signalé sans remplacer votre sélection.
 
 Si la sauvegarde automatique est indisponible, un avertissement apparaît :
-téléchargez le fichier de secours avant de quitter la page. Les brouillons
+téléchargez le ZIP contenant la préparation JSON avant de quitter la page. Les brouillons
 automatiques dépendent du stockage du serveur ; gardez une copie téléchargée
 pour retrouver votre travail même si ce stockage est réinitialisé.
 
@@ -328,7 +328,9 @@ Demandez au responsable du catalogue de vérifier les chants concernés.
 
 Dans **Générer les documents**, choisissez la paroisse et la taille du texte imprimé,
 puis cliquez sur **Générer les documents**, puis sur **Télécharger les documents** à sa droite.
-Extrayez le ZIP pour retrouver le PowerPoint, la feuille pour mobile et le document Word.
+Extrayez le ZIP pour retrouver le PowerPoint, la feuille pour mobile, le document Word
+et le fichier JSON de préparation. Pour reprendre votre travail, importez ce JSON dans
+**Repartir d’une feuille existante**, puis **Un fichier JSON sauvegardé**.
 Le nombre de diapositives est indiqué sous les boutons.
 
 Le diaporama est au format paysage 16:9, avec des paroles blanches centrées

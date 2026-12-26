@@ -4,6 +4,7 @@ from unittest.mock import patch
 from zipfile import ZipFile
 
 from streamlit.testing.v1 import AppTest
+from scripts.preparation_store import decode_preparation
 
 
 class DocumentExportsTests(unittest.TestCase):
@@ -28,10 +29,17 @@ show_document_exports("Messe", [("Kyrie", ROOT / "chants/kyrie_messe_de_st_augus
             self.assertEqual([button.label for button in app.get("download_button")], ["Télécharger les documents"])
             archive_data = archives.call_args.args[0].getvalue()
             with ZipFile(BytesIO(archive_data)) as archive:
-                self.assertEqual(archive.namelist(), ["messe.pptx", "feuille_messe.html", "feuille_messe.docx"])
+                self.assertEqual(archive.namelist(), ["messe.pptx", "feuille_messe.html", "feuille_messe.docx", "preparation_cantus_2026_12_06.json"])
                 self.assertEqual(archive.read("messe.pptx"), app.session_state["generated_presentation"][1])
                 self.assertEqual(archive.read("feuille_messe.html"), app.session_state["generated_song_sheet"][1])
                 self.assertEqual(archive.read("feuille_messe.docx"), app.session_state["generated_print_sheet"][1])
+                preparation = decode_preparation(archive.read("preparation_cantus_2026_12_06.json"))
+                self.assertEqual(preparation["celebration_title"], "Messe")
+                self.assertEqual(preparation["celebration_date"].isoformat(), "2026-12-06")
+                self.assertEqual(preparation["song_order"], ["kyrie"])
+                self.assertEqual(preparation["song_moments"], ["Préparation pénitentielle"])
+                self.assertEqual(preparation["song_verses"], [None])
+                self.assertEqual(preparation["pages_parish"], "Boussy-saint-Antoine")
             self.assertEqual(app.session_state["generated_song_sheet"][1],
                              app.session_state["pages_export"][1].document)
             app.checkbox[0].check().run()

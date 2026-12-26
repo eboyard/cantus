@@ -340,7 +340,9 @@ class PreparationRecoveryTests(unittest.TestCase):
                 self.assertFalse(app.exception)
                 self.assertTrue(app.warning)
                 self.assertEqual(preparation_value(app, "song_verses"), [["C1", "C3"]])
-                self.assertTrue(any(button.label == "Télécharger la préparation (.json)"
+                self.click(app, "Générer les documents")
+                self.assertFalse(app.exception)
+                self.assertTrue(any(button.label == "Télécharger les documents"
                                     for button in app.get("download_button")))
 
     def test_import_validates_before_replacing_current_selection(self):

@@ -1,7 +1,6 @@
 def export_downloads(app):
-    """Les exports générés sont distincts de la copie de secours du brouillon."""
-    return [button for button in app.get("download_button")
-            if button.label != "Télécharger la préparation (.json)"]
+    """Le téléchargement du ZIP contenant les documents et la préparation."""
+    return list(app.get("download_button"))
 
 
 def preparation_value(app, key):

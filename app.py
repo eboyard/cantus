@@ -719,7 +719,7 @@ def apply_preparation(data: dict) -> None:
     set_preparation_items(items)
     clear_moment_widgets()
     for key in ("aelf_loaded", "aelf_mass_choice", "aelf_import_error", "generated_presentation",
-                "generated_song_sheet", "generated_print_sheet", "pages_export", "pages_publication"):
+                "generated_song_sheet", "generated_print_sheet", "generated_preparation", "pages_export", "pages_publication"):
         st.session_state.pop(key, None)
 
 
@@ -778,18 +778,11 @@ def restore_preparation_backup() -> None:
         st.session_state.sheet_import_status = (False, str(error))
 
 
-def show_preparation_backup() -> None:
-    saved = checkpoint_preparation()
-    if saved:
-        st.caption("Préparation sauvegardée automatiquement. Conservez l’adresse de cette page pour la reprendre après fermeture ou actualisation.")
-    else:
-        st.warning("La sauvegarde automatique est indisponible. Téléchargez une copie de secours avant de quitter la page.")
-    with st.expander("Sauvegarder la préparation"):
-        if notice := st.session_state.get("preparation_notice"):
-            st.info(notice)
-        st.write("Le lien de reprise est personnel : toute personne qui le possède peut ouvrir et modifier ce brouillon. Pour une copie indépendante du serveur, téléchargez le fichier de secours.")
-        st.download_button("Télécharger la préparation (.json)", encode_preparation(st.session_state),
-                           file_name=f"preparation_cantus_{st.session_state.celebration_date:%Y_%m_%d}.json", mime="application/json")
+def show_preparation_save_status() -> None:
+    if not checkpoint_preparation():
+        st.warning("La sauvegarde automatique est indisponible. Générez les documents et téléchargez le ZIP contenant la préparation JSON avant de quitter la page.")
+        if st.session_state.get("preparation_save_blocked"):
+            st.error(st.session_state.preparation_notice)
 
 
 def show_preparation() -> None:
@@ -977,7 +970,7 @@ def _show_preparation() -> None:
                 except (OSError, ValueError) as error:
                     st.error(f"Impossible de lire {path.name} : {error}")
 
-    show_preparation_backup()
+    show_preparation_save_status()
 
     with st.container(border=True):
         show_document_exports(celebration, [catalog[key] for key in song_order], day, moments, verses,
@@ -989,7 +982,7 @@ def show_document_exports(
     verses: list[list[str] | None], *, song_order: list[str], aelf_context: str | None = None,
 ) -> None:
     st.subheader("Générer les documents")
-    st.caption("Générez le PowerPoint, la feuille pour mobile (HTML) et la feuille à imprimer (Word), puis téléchargez les trois fichiers dans un ZIP.")
+    st.caption("Générez le PowerPoint, les feuilles HTML et Word et la sauvegarde JSON de la préparation, puis téléchargez les quatre fichiers dans un ZIP.")
     parish_column, size_column = st.columns(2)
     parish = parish_column.selectbox(
         "Paroisse", options=["Boussy-saint-Antoine", "Quincy-sous-Sénart"], key="pages_parish",
@@ -1003,11 +996,18 @@ def show_document_exports(
     word_place = parish_places[parish]
     st.session_state.word_place = word_place
     base_url = os.environ.get("GITHUB_PAGES_URL", "https://eboyard.github.io/cantus/")
+    preparation = {key: st.session_state[key] for key in PREPARATION_FIELDS if key in st.session_state}
+    preparation.update(
+        celebration_title=celebration, celebration_date=day,
+        song_order=song_order, song_moments=moments, song_verses=verses,
+        selected_aelf_context=aelf_context, pages_parish=parish, word_place=word_place,
+    )
+    preparation_json = encode_preparation(preparation)
     signature = (celebration.strip(), tuple(song_order), day, tuple(moments),
                  tuple(None if selection is None else tuple(selection) for selection in verses),
-                 aelf_context, parish, print_size, word_place.strip(), base_url.strip())
+                 aelf_context, parish, print_size, word_place.strip(), base_url.strip(), preparation_json)
     # Tout changement rend les anciens fichiers et leur publication indisponibles.
-    export_keys = ("generated_presentation", "generated_song_sheet", "generated_print_sheet", "pages_export")
+    export_keys = ("generated_presentation", "generated_song_sheet", "generated_print_sheet", "generated_preparation", "pages_export")
     if any(st.session_state.get(key, (None,))[0] != signature for key in export_keys):
         for key in (*export_keys, "pages_publication"):
             st.session_state.pop(key, None)
@@ -1017,7 +1017,7 @@ def show_document_exports(
         for key in (*export_keys, "pages_publication"):
             st.session_state.pop(key, None)
         try:
-            with st.spinner("Création des trois documents…"):
+            with st.spinner("Création des documents et de la sauvegarde JSON…"):
                 presentation, slide_count = create_presentation(
                     songs, verses=verses, moments=moments, aelf_context=aelf_context,
                 )
@@ -1035,6 +1035,7 @@ def show_document_exports(
             st.session_state.generated_presentation = (signature, presentation, slide_count)
             st.session_state.generated_song_sheet = (signature, mobile)
             st.session_state.generated_print_sheet = (signature, printed)
+            st.session_state.generated_preparation = (signature, preparation_json)
             st.session_state.pages_export = (signature, export)
         except (OSError, ValueError) as error:
             st.error(f"La création des documents a échoué : {error}. Votre préparation est conservée.")
@@ -1050,13 +1051,14 @@ def show_document_exports(
         bundle.writestr(f"{stem}.pptx", presentation[1])
         bundle.writestr(f"feuille_{stem}.html", st.session_state.generated_song_sheet[1])
         bundle.writestr(f"feuille_{stem}.docx", st.session_state.generated_print_sheet[1])
+        bundle.writestr(f"preparation_cantus_{day:%Y_%m_%d}.json", st.session_state.generated_preparation[1])
     download_column.download_button(
         "Télécharger les documents", data=archive.getvalue(),
         file_name=f"documents_{stem}.zip", mime="application/zip",
     )
     if generate:
-        st.success("Les trois documents sont prêts à télécharger.")
-    st.caption(f"{presentation[2]} diapositives. Le ZIP contient les trois documents.")
+        st.success("Les documents et la sauvegarde JSON sont prêts à télécharger.")
+    st.caption(f"{presentation[2]} diapositives. Le ZIP contient les quatre fichiers, dont la préparation JSON à réimporter pour reprendre votre travail.")
     st.caption("Le fichier HTML se lit sur mobile sans connexion. Ouvrez le document Word pour vérifier l’aperçu avant impression.")
     show_github_pages(signature, st.session_state.pages_export[1])
 
