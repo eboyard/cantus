@@ -920,16 +920,19 @@ def _show_preparation() -> None:
                         title_col.caption("Versets à garder" if psalm else "Couplets à garder")
                         if psalm and not has_refrain:
                             title_col.caption("Gardez au moins une strophe, ou retirez le psaume de la célébration.")
-                        item.verses = [
-                            identifier for identifier, text in couplets.items()
-                            if title_col.checkbox(
-                                f"{'Verset' if psalm else 'Couplet'} {identifier[1:]} — {plain_text(text).splitlines()[0]}",
-                                value=identifier in selected_verses,
-                                key=f"sheet_verses_{item.uid}_{identifier}",
-                                disabled=psalm and not has_refrain and len(selected_verses) == 1 and identifier in selected_verses,
-                                help="Choix pour le PowerPoint et les feuilles téléphone, à publier et à imprimer. Les refrains et les ponts sont conservés.",
-                            )
-                        ]
+                        item.verses = []
+                        for identifier, text in couplets.items():
+                            with title_col.container(border=True):
+                                keep_verse = st.checkbox(
+                                    f"{'Verset' if psalm else 'Couplet'} {identifier[1:]}",
+                                    value=identifier in selected_verses,
+                                    key=f"sheet_verses_{item.uid}_{identifier}",
+                                    disabled=psalm and not has_refrain and len(selected_verses) == 1 and identifier in selected_verses,
+                                    help="Choix pour le PowerPoint et les feuilles téléphone, à publier et à imprimer. Les refrains et les ponts sont conservés.",
+                                )
+                                st.markdown(lyrics_html(text), unsafe_allow_html=True)
+                            if keep_verse:
+                                item.verses.append(identifier)
                         if psalm and not has_refrain and not item.verses:
                             # Plusieurs clics peuvent arriver avant le prochain rendu.
                             # Ne pas enregistrer [] (ancien sens : psaume entier).
