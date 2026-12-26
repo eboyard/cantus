@@ -906,9 +906,6 @@ def _show_preparation() -> None:
                 try:
                     document = catalog[key][1].read_text(encoding="utf-8-sig")
                     partitions = partition_links(document)
-                    for number, url in enumerate(partitions, start=1):
-                        label = "Voir la partition" if len(partitions) == 1 else f"Voir la partition {number}"
-                        title_col.link_button(label, url)
                     parts = selected_song_parts(catalog[key][1])
                     psalm = read_song_type(catalog[key][1]) in {"Psaume", "Cantique"}
                     has_refrain = any(part.kind == "refrain" for part in parts)
@@ -939,6 +936,11 @@ def _show_preparation() -> None:
                             item.verses = selected_verses[-1:] or list(couplets)[-1:]
                             clear_moment_widgets()
                             st.rerun()
+                    if partitions:
+                        with title_col.container(horizontal=True):
+                            for number, url in enumerate(partitions, start=1):
+                                label = "Voir la partition" if len(partitions) == 1 else f"Voir la partition {number}"
+                                st.link_button(label, url)
                 except (OSError, ValueError) as error:
                     title_col.error(f"Impossible de lire les couplets ou les versets : {error}")
                 if up_col.button("**↑**", key=f"up-{item.uid}", disabled=position == 0, help="Monter le chant ou le texte"):
