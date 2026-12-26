@@ -966,7 +966,6 @@ def _show_preparation() -> None:
     song_order = [item.path for item in items]
     verses = [item.verses for item in items]
     moments = [item.moment for item in items]
-    show_preparation_backup()
 
     if song_order:
         with st.expander("Aperçu des paroles"):
@@ -984,6 +983,8 @@ def _show_preparation() -> None:
                         st.markdown(lyrics_html(part.text), unsafe_allow_html=True)
                 except (OSError, ValueError) as error:
                     st.error(f"Impossible de lire {path.name} : {error}")
+
+    show_preparation_backup()
 
     with st.container(border=True):
         show_document_exports(celebration, [catalog[key] for key in song_order], day, moments, verses,
