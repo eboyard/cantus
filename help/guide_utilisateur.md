@@ -372,9 +372,9 @@ utilisez la publication décrite dans la rubrique suivante.
 2. Ouvrez les fichiers téléchargés et vérifiez le résultat.
 3. Dans **Enregistrer la feuille dans GitHub**, saisissez le **Code de publication**
    fourni par l’organisateur, puis cliquez sur **Enregistrer la feuille dans GitHub**.
-4. Attendez le déploiement du site, puis utilisez **Ouvrir la feuille après déploiement**
+4. Attendez le déploiement du site, puis utilisez **Toutes les feuilles de la paroisse**
    pour vérifier les paroles avant de diffuser le lien ou le QR code.
-5. Cliquez sur **Télécharger le QR code à imprimer (.svg)** pour l’insérer dans un document.
+5. Sur le site des feuilles publiées, utilisez l’icône QR code de la feuille pour le télécharger.
 
 La génération prépare le lien et le QR code sans envoyer la feuille sur GitHub.
 Seul le bouton **Enregistrer la feuille dans GitHub** effectue cet envoi.

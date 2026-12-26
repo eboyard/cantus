@@ -134,12 +134,13 @@ class GitHubPagesTests(unittest.TestCase):
                 self.assertIn("18/10/2026", export.document.decode("utf-8"))
                 self.assertIn("Quincy-sous-Sénart", export.document.decode("utf-8"))
                 self.assertEqual(export.url, "https://eboyard.github.io/cantus/quincy-sous-senart/2026-10-18/")
-                self.assertEqual(len(app.get("image")), 1)
+                self.assertFalse(app.get("image"))
+                self.assertFalse(app.code)
                 self.assertFalse(any(button.label == "Enregistrer dans docs/" for button in app.button))
                 self.assertFalse(any(expander.label == "Enregistrer les fichiers dans ce dépôt local" for expander in app.expander))
                 self.assertFalse(any(button.proto.label == "Télécharger les fichiers pour GitHub Pages (.zip)"
                                      for button in app.get("download_button")))
-                self.assertTrue(any(button.proto.label == "Télécharger le QR code à imprimer (.svg)"
+                self.assertFalse(any(button.proto.label == "Télécharger le QR code à imprimer (.svg)"
                                     for button in app.get("download_button")))
                 app.selectbox(key="pages_parish").select("Boussy-saint-Antoine").run()
                 self.assertFalse(any(button.label == "Enregistrer dans docs/" for button in app.button))

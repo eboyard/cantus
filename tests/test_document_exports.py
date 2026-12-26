@@ -23,7 +23,7 @@ show_document_exports("Messe", [("Kyrie", ROOT / "chants/kyrie_messe_de_st_augus
             self.generate(app)
             self.assertFalse(app.exception)
             self.assertFalse(app.error)
-            self.assertEqual(len(app.get("download_button")), 4)  # Trois documents et le QR code.
+            self.assertEqual(len(app.get("download_button")), 3)
             automatic.assert_called_once()
             script = automatic.call_args.args[0]
             for name in ("messe.pptx", "feuille_messe.html", "feuille_messe.docx"):

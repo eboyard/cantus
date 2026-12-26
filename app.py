@@ -123,15 +123,7 @@ def show_github_pages(export_signature: tuple, export: PagesExport) -> None:
     publication = st.session_state.get("pages_publication")
     if publication and publication[:3] == (export_signature, repository, branch):
         st.success("La feuille a été envoyée sur GitHub. Elle sera accessible après le déploiement GitHub Pages.")
-        st.link_button("Ouvrir la feuille après déploiement", export.url)
         st.link_button("Toutes les feuilles de la paroisse", export.parish_url)
-    st.caption("Lien prévu : il sera accessible après l'envoi des fichiers sur GitHub et le déploiement Pages.")
-    st.code(export.url, language=None)
-    st.image(export.qr.decode("utf-8"), caption="QR code à distribuer après publication", width=280)
-    st.download_button(
-        "Télécharger le QR code à imprimer (.svg)", export.qr,
-        file_name=f"qr_{export.path.replace('/', '_')}.svg", mime="image/svg+xml",
-    )
 
 
 def show_existing_sheets(catalog: dict[str, tuple[str, Path]]) -> None:

@@ -477,7 +477,7 @@ L'adresse est de la forme
 `https://eboyard.github.io/cantus/saint-pierre/2026-10-18/`.
 Le fichier publié est `docs/saint-pierre/2026-10-18/index.html`. Le dossier `docs` ne figure
 pas dans l'URL publique. Le QR code peut être téléchargé
-dans Streamlit pour impression ; il n'est pas nécessaire de le publier dans le dépôt.
+depuis la page des feuilles publiées de la paroisse pour impression.
 
 Chaque paroisse possède aussi une page regroupant ses feuilles, de la date la plus
 récente à la plus ancienne :
