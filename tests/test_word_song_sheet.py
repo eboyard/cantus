@@ -157,7 +157,7 @@ class WordSongSheetTests(unittest.TestCase):
         self.assertTrue(data.startswith(b"PK"))
         self.assertIn("generated_song_sheet", app.session_state)
         self.assertIn("generated_presentation", app.session_state)
-        self.assertTrue(any(b.proto.label == "Télécharger la version à imprimer (.docx)" for b in export_downloads(app)))
+        self.assertTrue(any(b.proto.label == "Télécharger les documents" for b in export_downloads(app)))
         app.selectbox(key="pages_parish").select("Quincy-sous-Sénart").run()
         self.assertFalse(export_downloads(app))
         next(button for button in app.button if button.label == "Générer les documents").click().run()

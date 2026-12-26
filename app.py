@@ -7,11 +7,13 @@ import hmac
 import logging
 import secrets
 from datetime import date, datetime
+from io import BytesIO
 from pathlib import Path
 import re
 import tempfile
 import unicodedata
 from zoneinfo import ZoneInfo
+from zipfile import ZIP_DEFLATED, ZipFile
 
 import streamlit as st
 import streamlit.components.v1 as components
@@ -19,9 +21,8 @@ import streamlit.components.v1 as components
 from scripts.markdown_to_pptx import build_slides, plain_text, read_slides, read_title, write_slides
 from scripts.song_sheet import create_song_sheet
 from scripts.song_selection import selected_song_parts, with_liturgical_introductions, reading_context
-from scripts.word_song_sheet import create_word_song_sheet, DEFAULT_PLACE, MIME as WORD_MIME
+from scripts.word_song_sheet import create_word_song_sheet, DEFAULT_PLACE
 from scripts.github_pages import PagesExport, prepare_pages_export
-from scripts.document_downloads import download_script
 from scripts.github_publish import publish_sheet
 from scripts.song_editor import SongDraft, create_song, load_song, new_song_path, parse_song, save_song, serialize_song
 from scripts.song_editor import partition_links, set_song_partitions, set_song_details
@@ -988,7 +989,7 @@ def show_document_exports(
     verses: list[list[str] | None], *, song_order: list[str], aelf_context: str | None = None,
 ) -> None:
     st.subheader("Générer les documents")
-    st.caption("Un clic prépare et télécharge le PowerPoint, la feuille pour mobile (HTML) et la feuille à imprimer (Word).")
+    st.caption("Générez le PowerPoint, la feuille pour mobile (HTML) et la feuille à imprimer (Word), puis téléchargez les trois fichiers dans un ZIP.")
     parish_column, size_column = st.columns(2)
     parish = parish_column.selectbox(
         "Paroisse", options=["Boussy-saint-Antoine", "Quincy-sous-Sénart"], key="pages_parish",
@@ -1010,7 +1011,8 @@ def show_document_exports(
     if any(st.session_state.get(key, (None,))[0] != signature for key in export_keys):
         for key in (*export_keys, "pages_publication"):
             st.session_state.pop(key, None)
-    generate = st.button("Générer les documents", type="primary", disabled=not songs)
+    generate_column, download_column = st.columns(2)
+    generate = generate_column.button("Générer les documents", type="primary", disabled=not songs)
     if generate:
         for key in (*export_keys, "pages_publication"):
             st.session_state.pop(key, None)
@@ -1043,19 +1045,18 @@ def show_document_exports(
         return
     presentation = st.session_state.generated_presentation
     stem = Path(download_name(celebration)).stem
-    files = [
-        (f"{stem}.pptx", presentation[1], "application/vnd.openxmlformats-officedocument.presentationml.presentation"),
-        (f"feuille_{stem}.html", st.session_state.generated_song_sheet[1], "text/html"),
-        (f"feuille_{stem}.docx", st.session_state.generated_print_sheet[1], WORD_MIME),
-    ]
+    archive = BytesIO()
+    with ZipFile(archive, "w", compression=ZIP_DEFLATED) as bundle:
+        bundle.writestr(f"{stem}.pptx", presentation[1])
+        bundle.writestr(f"feuille_{stem}.html", st.session_state.generated_song_sheet[1])
+        bundle.writestr(f"feuille_{stem}.docx", st.session_state.generated_print_sheet[1])
+    download_column.download_button(
+        "Télécharger les documents", data=archive.getvalue(),
+        file_name=f"documents_{stem}.zip", mime="application/zip",
+    )
     if generate:
-        components.html(download_script(files, secrets.token_hex(16)), height=0)
-        st.success("Les trois documents sont prêts. Leur téléchargement a été demandé au navigateur.")
-    st.caption(f"{presentation[2]} diapositives. Si nécessaire, autorisez les téléchargements multiples ou utilisez les boutons ci-dessous.")
-    labels = ["Télécharger le PowerPoint", "Télécharger la feuille de chants (.html)",
-              "Télécharger la version à imprimer (.docx)"]
-    for label, (name, data, mime) in zip(labels, files):
-        st.download_button(label, data=data, file_name=name, mime=mime)
+        st.success("Les trois documents sont prêts à télécharger.")
+    st.caption(f"{presentation[2]} diapositives. Le ZIP contient les trois documents.")
     st.caption("Le fichier HTML se lit sur mobile sans connexion. Ouvrez le document Word pour vérifier l’aperçu avant impression.")
     show_github_pages(signature, st.session_state.pages_export[1])
 

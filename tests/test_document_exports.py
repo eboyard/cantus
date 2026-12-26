@@ -1,5 +1,7 @@
 import unittest
+from io import BytesIO
 from unittest.mock import patch
+from zipfile import ZipFile
 
 from streamlit.testing.v1 import AppTest
 
@@ -16,26 +18,27 @@ show_document_exports("Messe", [("Kyrie", ROOT / "chants/kyrie_messe_de_st_augus
     def generate(self, app):
         return next(b for b in app.button if b.label == "Générer les documents").click().run()
 
-    def test_one_click_generates_all_downloads_and_never_publishes(self):
-        with patch("app.publish_sheet") as publish, patch("app.components.html") as automatic:
+    def test_generate_prepares_one_archive_and_never_publishes(self):
+        with patch("app.publish_sheet") as publish, patch("app.ZipFile", wraps=ZipFile) as archives:
             app = self.app()
             self.assertFalse(app.get("download_button"))
             self.generate(app)
             self.assertFalse(app.exception)
             self.assertFalse(app.error)
-            self.assertEqual(len(app.get("download_button")), 3)
-            automatic.assert_called_once()
-            script = automatic.call_args.args[0]
-            for name in ("messe.pptx", "feuille_messe.html", "feuille_messe.docx"):
-                self.assertIn(name, script)
+            self.assertEqual([button.label for button in app.get("download_button")], ["Télécharger les documents"])
+            archive_data = archives.call_args.args[0].getvalue()
+            with ZipFile(BytesIO(archive_data)) as archive:
+                self.assertEqual(archive.namelist(), ["messe.pptx", "feuille_messe.html", "feuille_messe.docx"])
+                self.assertEqual(archive.read("messe.pptx"), app.session_state["generated_presentation"][1])
+                self.assertEqual(archive.read("feuille_messe.html"), app.session_state["generated_song_sheet"][1])
+                self.assertEqual(archive.read("feuille_messe.docx"), app.session_state["generated_print_sheet"][1])
             self.assertEqual(app.session_state["generated_song_sheet"][1],
                              app.session_state["pages_export"][1].document)
             app.checkbox[0].check().run()
-            self.assertEqual(automatic.call_count, 1)
             publish.assert_not_called()
             self.generate(app)
-            self.assertEqual(automatic.call_count, 2)
-            self.assertNotEqual(script, automatic.call_args.args[0])
+            self.assertFalse(app.exception)
+            self.assertEqual(len(app.get("download_button")), 1)
 
     def test_failure_leaves_no_partial_or_previous_batch(self):
         with patch("app.components.html") as automatic:
@@ -46,7 +49,7 @@ show_document_exports("Messe", [("Kyrie", ROOT / "chants/kyrie_messe_de_st_augus
             self.assertFalse(app.exception)
             self.assertIn("Modèle absent", app.error[0].value)
             self.assertFalse(app.get("download_button"))
-            self.assertEqual(automatic.call_count, 1)
+            automatic.assert_not_called()
             self.assertNotIn("pages_export", app.session_state)
 
     def test_parish_change_invalidates_batch_and_updates_word_place(self):

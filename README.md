@@ -386,12 +386,11 @@ titre, un message les signale et la liste actuelle reste intacte.
 
 Après avoir choisi et ordonné les chants, utiliser le bloc **Générer les documents** :
 choisir la **Paroisse** et la **Taille du texte imprimé**, puis cliquer sur
-**Générer les documents**. Un clic crée et déclenche les téléchargements du
-PowerPoint, de la feuille HTML pour mobile et du document Word à imprimer.
+**Générer les documents**, puis **Télécharger les documents** à sa droite. Le ZIP
+contient le PowerPoint, la feuille HTML pour mobile et le document Word à imprimer.
 Le nom de l’église est déduit de la paroisse choisie. L’adresse du site est configurée
 par la variable d’environnement `GITHUB_PAGES_URL`.
-Les téléchargements individuels restent disponibles si le navigateur bloque
-les téléchargements multiples. Un autre réglage ou une autre sélection invalide
+Un autre réglage ou une autre sélection invalide
 l’ensemble des fichiers : les générer à nouveau avant de les enregistrer.
 
 Après vérification, **Enregistrer la feuille dans GitHub** publie uniquement
@@ -466,7 +465,8 @@ Pour chaque célébration :
 
 1. Préparer les chants dans Streamlit et choisir la **Date de la célébration**.
 2. Dans **Générer les documents**, choisir la paroisse et la taille du texte, puis
-   cliquer sur **Générer les documents**. Vérifier les trois fichiers téléchargés.
+   cliquer sur **Générer les documents**, puis **Télécharger les documents**.
+   Extraire le ZIP et vérifier les trois fichiers.
 3. Saisir le **Code de publication**, puis cliquer sur **Enregistrer la feuille dans GitHub**.
    L'application crée directement un commit contenant la feuille HTML et l'index
    de la paroisse sur `main`.

@@ -1,6 +1,6 @@
 Cantus permet de choisir les chants d’une célébration et de produire un
 PowerPoint pour la projection, une feuille pour téléphone ou un document Word à imprimer.
-Les trois formats se créent et se téléchargent en un clic, à partir de la même liste de chants.
+Les trois formats se créent à partir de la même liste de chants et se téléchargent dans un seul ZIP.
 
 Choisissez une rubrique ci-dessus ou parcourez le guide complet. Vous pouvez
 revenir à l’onglet **Préparer la célébration** pour poursuivre votre préparation.
@@ -17,7 +17,7 @@ revenir à l’onglet **Préparer la célébration** pour poursuivre votre prép
 3. Dans **Ordre des chants et des textes**, utilisez **Monter**, **Descendre** et **Retirer**
    pour ajuster la liste.
 4. Ouvrez **Aperçu des paroles** pour vérifier le contenu et l’ordre des parties.
-5. Cliquez sur **Générer les documents** pour télécharger les trois formats.
+5. Cliquez sur **Générer les documents**, puis sur **Télécharger les documents** à sa droite pour télécharger le ZIP contenant les trois formats.
 
 Pour partager une feuille par lien ou QR code, créez d’abord la feuille pour
 téléphone, puis suivez la rubrique **Publier une feuille et partager son QR code**.
@@ -327,10 +327,9 @@ Demandez au responsable du catalogue de vérifier les chants concernés.
 ## Créer le PowerPoint
 
 Dans **Générer les documents**, choisissez la paroisse et la taille du texte imprimé,
-puis cliquez sur **Générer les documents**. Le PowerPoint, la feuille pour mobile
-et le document Word se téléchargent automatiquement. Si le navigateur bloque
-les téléchargements multiples, autorisez-les ou utilisez les boutons individuels.
-Le nombre de diapositives est indiqué sous le bouton de téléchargement.
+puis cliquez sur **Générer les documents**, puis sur **Télécharger les documents** à sa droite.
+Extrayez le ZIP pour retrouver le PowerPoint, la feuille pour mobile et le document Word.
+Le nombre de diapositives est indiqué sous les boutons.
 
 Le diaporama est au format paysage 16:9, avec des paroles blanches centrées
 sur fond noir et la police Aptos. Une diapositive vide sépare
@@ -369,7 +368,7 @@ utilisez la publication décrite dans la rubrique suivante.
 ## Publier une feuille et partager son QR code
 
 1. Choisissez la date, la paroisse et la taille du texte, puis cliquez sur **Générer les documents**.
-2. Ouvrez les fichiers téléchargés et vérifiez le résultat.
+2. Cliquez sur **Télécharger les documents**, extrayez le ZIP et vérifiez les fichiers.
 3. Dans **Enregistrer la feuille dans GitHub**, saisissez le **Code de publication**
    fourni par l’organisateur, puis cliquez sur **Enregistrer la feuille dans GitHub**.
 4. Attendez le déploiement du site, puis utilisez **Toutes les feuilles de la paroisse**
@@ -419,7 +418,7 @@ de l’Évangile sont des éléments séparés, ajoutés manuellement.
 1. Dans **Générer les documents**, choisissez la paroisse et la **Taille du texte imprimé** :
    **12 points** reprend le modèle ; **9, 10 ou 11 points** donnent une feuille plus compacte.
 2. Le nom de l’église est automatiquement déduit de la paroisse choisie.
-3. Cliquez sur **Générer les documents** : le fichier Word est téléchargé avec les deux autres documents.
+3. Cliquez sur **Générer les documents**, puis sur **Télécharger les documents**. Extrayez le ZIP pour retrouver le fichier Word et les deux autres documents.
 4. Ouvrez le fichier dans Word. Vérifiez l’aperçu avant impression et ajustez la
    disposition si nécessaire. Imprimez en A4, à taille réelle, en recto verso
    avec retournement sur le bord long.
