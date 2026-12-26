@@ -154,7 +154,7 @@ class SongSelectionTests(unittest.TestCase):
                                          for shape in slide.shapes if shape.has_text_frame)
                 self.assertIn("Deuxième couplet", updated_text)
                 self.assertNotIn("Troisième couplet", updated_text)
-                self.assertTrue(any(b.label == "Enregistrer la feuille dans GitHub" for b in app.button))
+                self.assertFalse(any(b.label == "Publier la feuille" for b in app.button))
                 app.button(key=item_widget_key(app, "remove-0")).click().run()
                 self.assertEqual(preparation_value(app, "song_verses"), [["C1"]])
                 self.assertTrue(app.checkbox(key=item_widget_key(app, "sheet_verses_0_C1")).value)

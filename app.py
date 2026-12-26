@@ -22,7 +22,7 @@ from scripts.markdown_to_pptx import build_slides, plain_text, read_slides, read
 from scripts.song_sheet import create_song_sheet
 from scripts.song_selection import selected_song_parts, with_liturgical_introductions, reading_context
 from scripts.word_song_sheet import create_word_song_sheet, DEFAULT_PLACE
-from scripts.github_pages import PagesExport, prepare_pages_export
+from scripts.github_pages import PagesExport, prepare_pages_export, publication_url
 from scripts.github_publish import publish_sheet
 from scripts.song_editor import SongDraft, create_song, load_song, new_song_path, parse_song, save_song, serialize_song
 from scripts.song_editor import partition_links, set_song_partitions, set_song_details
@@ -96,31 +96,29 @@ def github_setting(name: str, default: str = "") -> str:
         return default
 
 
-def show_github_pages(export_signature: tuple, export: PagesExport) -> None:
-    st.markdown("**Enregistrer la feuille dans GitHub**")
-    st.caption("Après vérification des documents, enregistrez la feuille pour la rendre accessible sur GitHub Pages.")
+def show_github_pages(export_signature: tuple, export: PagesExport, *, publish: bool = False) -> None:
     token = github_setting("token")
-    password = github_setting("publish_password")
     repository = github_setting("repository", "eboyard/cantus")
     branch = github_setting("branch", "main")
-    replace = st.checkbox("Remplacer la feuille existante pour cette paroisse et cette date")
-    if not token or not password:
-        st.info("Pour activer la publication directe, configurez le jeton GitHub et le code de publication dans les secrets Streamlit (voir README).")
-    publication_code = st.text_input("Code de publication", type="password", key="pages_publish_password")
-    if st.button("Enregistrer la feuille dans GitHub", disabled=not token or not password):
+    if not token:
+        st.info("Les documents sont prêts. Pour activer leur publication automatique, configurez le jeton GitHub dans les secrets Streamlit (voir README).")
+        return
+    if publish:
         st.session_state.pop("pages_publication", None)
+        st.session_state.pop("pages_publication_error", None)
         try:
-            if not hmac.compare_digest(publication_code.encode("utf-8"), password.encode("utf-8")):
-                raise ValueError("Le code de publication est incorrect.")
             with st.spinner("Envoi de la feuille sur GitHub…"):
-                commit_url = publish_sheet(export, token, repository=repository, branch=branch, replace=replace)
+                commit_url = publish_sheet(export, token, repository=repository, branch=branch, replace=True)
             st.session_state.pages_publication = (export_signature, repository, branch, commit_url)
         except (ValueError, OSError) as error:
             message = str(error) if isinstance(error, ValueError) else "GitHub est injoignable. Vérifiez la version en ligne avant de réessayer."
-            st.error(message + " Votre préparation est conservée ; vous pouvez réessayer sans refaire la sélection.")
+            st.session_state.pages_publication_error = (export_signature, repository, branch, message)
         except Exception:
             logging.getLogger(__name__).exception("Échec inattendu de la publication")
-            st.error("La publication a échoué. Votre préparation est conservée. Vérifiez la version en ligne avant de réessayer.")
+            st.session_state.pages_publication_error = (export_signature, repository, branch, "La publication a échoué. Vérifiez la version en ligne avant de réessayer.")
+    failure = st.session_state.get("pages_publication_error")
+    if failure and failure[:3] == (export_signature, repository, branch):
+        st.error(failure[3] + " Votre préparation est conservée et les documents restent téléchargeables. Cliquez sur « Générer les documents » pour réessayer.")
     publication = st.session_state.get("pages_publication")
     if publication and publication[:3] == (export_signature, repository, branch):
         st.success("La feuille a été envoyée sur GitHub. Elle sera accessible après le déploiement GitHub Pages.")
@@ -719,7 +717,7 @@ def apply_preparation(data: dict) -> None:
     set_preparation_items(items)
     clear_moment_widgets()
     for key in ("aelf_loaded", "aelf_mass_choice", "aelf_import_error", "generated_presentation",
-                "generated_song_sheet", "generated_print_sheet", "generated_preparation", "pages_export", "pages_publication"):
+                "generated_song_sheet", "generated_print_sheet", "generated_preparation", "pages_export", "pages_publication", "pages_publication_error"):
         st.session_state.pop(key, None)
 
 
@@ -982,7 +980,7 @@ def show_document_exports(
     verses: list[list[str] | None], *, song_order: list[str], aelf_context: str | None = None,
 ) -> None:
     st.subheader("Générer les documents")
-    st.caption("Générez le PowerPoint, les feuilles HTML et Word et la sauvegarde JSON de la préparation, puis téléchargez les quatre fichiers dans un ZIP.")
+    st.caption("Générez les documents pour publier la feuille sur GitHub Pages et préparer le ZIP contenant le PowerPoint, les feuilles HTML et Word et la sauvegarde JSON.")
     parish_column, size_column = st.columns(2)
     parish = parish_column.selectbox(
         "Paroisse", options=["Boussy-saint-Antoine", "Quincy-sous-Sénart"], key="pages_parish",
@@ -1009,12 +1007,18 @@ def show_document_exports(
     # Tout changement rend les anciens fichiers et leur publication indisponibles.
     export_keys = ("generated_presentation", "generated_song_sheet", "generated_print_sheet", "generated_preparation", "pages_export")
     if any(st.session_state.get(key, (None,))[0] != signature for key in export_keys):
-        for key in (*export_keys, "pages_publication"):
+        for key in (*export_keys, "pages_publication", "pages_publication_error"):
             st.session_state.pop(key, None)
+    try:
+        sheet_url = publication_url(parish, day, base_url)
+    except ValueError as error:
+        st.error(str(error))
+        return
+    st.markdown(f"Lien de publication : [{sheet_url}]({sheet_url})")
     generate_column, download_column = st.columns(2)
     generate = generate_column.button("Générer les documents", type="primary", disabled=not songs)
     if generate:
-        for key in (*export_keys, "pages_publication"):
+        for key in (*export_keys, "pages_publication", "pages_publication_error"):
             st.session_state.pop(key, None)
         try:
             with st.spinner("Création des documents et de la sauvegarde JSON…"):
@@ -1060,7 +1064,7 @@ def show_document_exports(
         st.success("Les documents et la sauvegarde JSON sont prêts à télécharger.")
     st.caption(f"{presentation[2]} diapositives. Le ZIP contient les quatre fichiers, dont la préparation JSON à réimporter pour reprendre votre travail.")
     st.caption("Le fichier HTML se lit sur mobile sans connexion. Ouvrez le document Word pour vérifier l’aperçu avant impression.")
-    show_github_pages(signature, st.session_state.pages_export[1])
+    show_github_pages(signature, st.session_state.pages_export[1], publish=generate)
 
 
 

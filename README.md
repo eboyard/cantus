@@ -395,9 +395,10 @@ par la variable d’environnement `GITHUB_PAGES_URL`.
 Un autre réglage ou une autre sélection invalide
 l’ensemble des fichiers : les générer à nouveau avant de les enregistrer.
 
-Après vérification, **Enregistrer la feuille dans GitHub** publie uniquement
-la feuille HTML téléchargée, avec le code de publication et les protections
-contre le remplacement existantes. La génération n’effectue aucune publication.
+**Générer les documents** publie automatiquement la feuille HTML sur GitHub Pages,
+sans code de publication à saisir. Une feuille de la même paroisse et de la même
+date est mise à jour. Le ZIP reste téléchargeable si la publication échoue ;
+cliquer à nouveau sur **Générer les documents** permet de réessayer.
 
 Le modèle `templates/feuille_chants.dotx` reprend la feuille de Saint Pierre–Boussy
 du 14 novembre 2026 : A4 portrait, police Calibri 12 points par défaut, photo de
@@ -467,11 +468,12 @@ Pour chaque célébration :
 
 1. Préparer les chants dans Streamlit et choisir la **Date de la célébration**.
 2. Dans **Générer les documents**, choisir la paroisse et la taille du texte, puis
-   cliquer sur **Générer les documents**, puis **Télécharger les documents**.
+   cliquer sur **Générer les documents** pour créer les fichiers et publier la feuille,
+   puis **Télécharger les documents**.
    Extraire le ZIP et vérifier les documents. Conserver le JSON pour reprendre la préparation.
-3. Saisir le **Code de publication**, puis cliquer sur **Enregistrer la feuille dans GitHub**.
-   L'application crée directement un commit contenant la feuille HTML et l'index
-   de la paroisse sur `main`.
+3. La génération crée automatiquement un commit contenant la feuille HTML et l'index
+   de la paroisse sur `main`, sans code à saisir. Une nouvelle génération remplace
+   la feuille de la même paroisse et de la même date.
 4. Attendre la fin du déploiement **pages build and deployment** dans l'onglet **Actions**,
    puis ouvrir le lien pour vérifier la feuille avant de distribuer le QR code.
 
@@ -500,12 +502,12 @@ Le bouton **Toutes les feuilles de la paroisse** permet d'ouvrir cet index aprè
 L'enregistrement local met également l'index à jour à partir des feuilles locales.
 Le ZIP contient uniquement la nouvelle feuille et son QR code : après un envoi manuel,
 l'index distant sera actualisé lors de la prochaine publication directe pour cette paroisse.
-Le lien affiché après préparation est une adresse prévue : seul le bouton **Publier**
-envoie la feuille à GitHub. Le succès de l'envoi confirme le commit, pas la fin du déploiement Pages.
+Le bouton **Générer les documents** envoie automatiquement la feuille à GitHub.
+Le succès de l'envoi confirme le commit, pas la fin du déploiement Pages.
 
 Une même paroisse et une même date donnent toujours la même adresse. Pour remplacer
-une feuille, cocher le remplacement, puis cliquer à nouveau sur **Enregistrer la feuille dans GitHub**.
-Sans cette case, une feuille existante n'est pas écrasée. Si le fichier change pendant
+une feuille, cliquer à nouveau sur **Générer les documents**.
+La feuille correspondante est automatiquement mise à jour. Si le fichier change pendant
 l'envoi, GitHub refuse la mise à jour concurrente et l'application affiche une erreur.
 Conserver les dossiers des anciennes célébrations pour maintenir leurs liens actifs.
 Les feuilles sont des copies HTML : modifier ensuite le catalogue des chants ne les change pas.
@@ -538,12 +540,13 @@ publish_password = "UN_CODE_LONG_RESERVE_AUX_ORGANISATEURS"
 ```
 
 Le jeton reste côté serveur et n'est jamais inclus dans la feuille, le ZIP ou le QR code.
-Le code de publication protège le bouton si l'application est publique ; il n'est pas
-demandé aux paroissiens. Ne pas versionner `.streamlit/secrets.toml` (il est ignoré par Git).
-Sans jeton et sans code configurés, la publication directe est désactivée.
+La génération publie automatiquement, sans code à saisir. `publish_password` reste
+utilisé pour créer ou modifier les chants du carnet, mais n’est pas requis pour publier une feuille.
+Ne pas versionner `.streamlit/secrets.toml` (il est ignoré par Git).
+Sans jeton configuré, les documents restent téléchargeables et la publication est désactivée.
 Les variables `GITHUB_TOKEN`, `GITHUB_REPOSITORY`, `GITHUB_BRANCH` et `SHEET_PUBLISH_PASSWORD`
 peuvent remplacer ces réglages. Pour un autre dépôt ou un domaine personnalisé,
-adapter également l'adresse du site dans l'application ou définir `GITHUB_PAGES_URL`.
+définir également `GITHUB_PAGES_URL`.
 La branche configurée doit être celle publiée par Pages et autoriser les commits du jeton.
 L'application ne modifie pas les réglages Pages et ne contourne pas les protections de branche.
 

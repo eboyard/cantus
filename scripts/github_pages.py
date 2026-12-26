@@ -195,7 +195,8 @@ def _create_qr(url: str) -> bytes:
     return output.getvalue()
 
 
-def prepare_pages_export(document: bytes, parish: str, day: date, base_url: str) -> PagesExport:
+def publication_url(parish: str, day: date, base_url: str) -> str:
+    """Calcule l’adresse publique sans générer les documents."""
     slug = parish_slug(parish)
     parsed = urlsplit(base_url.strip())
     if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password or parsed.query or parsed.fragment:
@@ -205,6 +206,12 @@ def prepare_pages_export(document: bytes, parish: str, day: date, base_url: str)
     url = f"{base}/{relative}/"
     if len(url.encode("utf-8")) > 1000:
         raise ValueError("L'adresse du site est trop longue pour créer un QR code lisible.")
+    return url
+
+
+def prepare_pages_export(document: bytes, parish: str, day: date, base_url: str) -> PagesExport:
+    url = publication_url(parish, day, base_url)
+    relative = f"{parish_slug(parish)}/{day.isoformat()}"
     qr = _create_qr(url)
     output = BytesIO()
     with ZipFile(output, "w", compression=ZIP_DEFLATED) as archive:
