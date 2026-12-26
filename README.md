@@ -388,7 +388,8 @@ Après avoir choisi et ordonné les chants, utiliser le bloc **Générer les doc
 choisir la **Paroisse** et la **Taille du texte imprimé**, puis cliquer sur
 **Générer les documents**. Un clic crée et déclenche les téléchargements du
 PowerPoint, de la feuille HTML pour mobile et du document Word à imprimer.
-Le lieu et l’adresse du site restent modifiables dans **Options des documents**.
+Le nom de l’église est déduit de la paroisse choisie. L’adresse du site est configurée
+par la variable d’environnement `GITHUB_PAGES_URL`.
 Les téléchargements individuels restent disponibles si le navigateur bloque
 les téléchargements multiples. Un autre réglage ou une autre sélection invalide
 l’ensemble des fichiers : les générer à nouveau avant de les enregistrer.

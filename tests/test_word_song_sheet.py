@@ -146,7 +146,7 @@ class WordSongSheetTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "aucune parole"):
                 create_word_song_sheet("Messe", [("Vide", path)])
 
-    def test_word_download_changes_with_date_and_place(self):
+    def test_word_download_changes_with_date_and_parish(self):
         app = AppTest.from_string("from app import show_preparation\nshow_preparation()", default_timeout=20)
         set_preparation_value(app, "song_order", ["chants/kyrie_messe_de_st_augustin.md"])
         app.run()
@@ -158,10 +158,10 @@ class WordSongSheetTests(unittest.TestCase):
         self.assertIn("generated_song_sheet", app.session_state)
         self.assertIn("generated_presentation", app.session_state)
         self.assertTrue(any(b.proto.label == "Télécharger la version à imprimer (.docx)" for b in export_downloads(app)))
-        app.text_input(key="word_place").set_value("Autre église").run()
+        app.selectbox(key="pages_parish").select("Quincy-sous-Sénart").run()
         self.assertFalse(export_downloads(app))
         next(button for button in app.button if button.label == "Générer les documents").click().run()
-        self.assertIn("Autre église", " ".join(document(app.session_state["generated_print_sheet"][1]).xpath("//w:t/text()", namespaces=NS)))
+        self.assertIn("Église Sainte-Croix – Quincy-sous-Sénart", " ".join(document(app.session_state["generated_print_sheet"][1]).xpath("//w:t/text()", namespaces=NS)))
         with patch("app.load_aelf_masses", side_effect=ValueError("AELF indisponible")):
             app.date_input(key="celebration_date").set_value(date(2026, 11, 29)).run()
         self.assertFalse(app.exception)

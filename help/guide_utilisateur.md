@@ -380,7 +380,7 @@ La génération prépare le lien et le QR code sans envoyer la feuille sur GitHu
 Seul le bouton **Enregistrer la feuille dans GitHub** effectue cet envoi.
 La feuille publiée est exactement la feuille HTML téléchargée. Le message de succès
 confirme l’envoi, mais le site peut encore être en cours de déploiement.
-L’**Adresse du site GitHub Pages** reste accessible dans **Options des documents**.
+L’adresse du site GitHub Pages est configurée par le responsable de l’application.
 Le responsable peut suivre **pages build and deployment** dans l’onglet
 **Actions** du dépôt GitHub.
 
@@ -418,7 +418,7 @@ de l’Évangile sont des éléments séparés, ajoutés manuellement.
 
 1. Dans **Générer les documents**, choisissez la paroisse et la **Taille du texte imprimé** :
    **12 points** reprend le modèle ; **9, 10 ou 11 points** donnent une feuille plus compacte.
-2. Si nécessaire, ajustez le **Lieu de la célébration** dans **Options des documents**.
+2. Le nom de l’église est automatiquement déduit de la paroisse choisie.
 3. Cliquez sur **Générer les documents** : le fichier Word est téléchargé avec les deux autres documents.
 4. Ouvrez le fichier dans Word. Vérifiez l’aperçu avant impression et ajustez la
    disposition si nécessaire. Imprimez en A4, à taille réelle, en recto verso

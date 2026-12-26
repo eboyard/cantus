@@ -57,7 +57,7 @@ show_document_exports("Messe", [("Kyrie", ROOT / "chants/kyrie_messe_de_st_augus
         self.assertFalse(any(b.label == "Enregistrer la feuille dans GitHub" for b in app.button))
         self.generate(app)
         self.assertFalse(app.exception)
-        self.assertEqual(app.session_state["word_place"], "Quincy-sous-Sénart")
+        self.assertEqual(app.session_state["word_place"], "Église Sainte-Croix – Quincy-sous-Sénart")
         self.assertIn("Quincy-sous-Sénart", app.session_state["generated_song_sheet"][1].decode())
         self.assertIn("quincy-sous-senart", app.session_state["pages_export"][1].url)
 

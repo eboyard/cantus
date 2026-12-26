@@ -1003,15 +1003,13 @@ def show_document_exports(
     )
     print_size = size_column.selectbox("Taille du texte imprimé", options=[9, 10, 11, 12], index=3,
                                       format_func=lambda size: f"{size} points", key="document_font_size")
-    default_places = {"Boussy-saint-Antoine": DEFAULT_PLACE, "Quincy-sous-Sénart": "Quincy-sous-Sénart"}
-    if st.session_state.get("word_place", DEFAULT_PLACE) in default_places.values():
-        st.session_state.word_place = default_places[parish]
-    with st.expander("Options des documents"):
-        word_place = st.text_input("Lieu de la célébration", key="word_place")
-        base_url = st.text_input(
-            "Adresse du site GitHub Pages",
-            value=os.environ.get("GITHUB_PAGES_URL", "https://eboyard.github.io/cantus/"),
-        )
+    parish_places = {
+        "Boussy-saint-Antoine": DEFAULT_PLACE,
+        "Quincy-sous-Sénart": "Église Sainte-Croix – Quincy-sous-Sénart",
+    }
+    word_place = parish_places[parish]
+    st.session_state.word_place = word_place
+    base_url = os.environ.get("GITHUB_PAGES_URL", "https://eboyard.github.io/cantus/")
     signature = (celebration.strip(), tuple(song_order), day, tuple(moments),
                  tuple(None if selection is None else tuple(selection) for selection in verses),
                  aelf_context, parish, print_size, word_place.strip(), base_url.strip())
