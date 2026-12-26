@@ -1,6 +1,6 @@
 Cantus permet de choisir les chants d’une célébration et de produire un
 PowerPoint pour la projection, une feuille pour téléphone ou un document Word à imprimer.
-Les trois formats se créent et se téléchargent en un clic, à partir de la même liste de chants.
+Les trois formats et la sauvegarde JSON de la préparation se téléchargent dans un seul ZIP.
 
 Choisissez une rubrique ci-dessus ou parcourez le guide complet. Vous pouvez
 revenir à l’onglet **Préparer la célébration** pour poursuivre votre préparation.
@@ -17,7 +17,7 @@ revenir à l’onglet **Préparer la célébration** pour poursuivre votre prép
 3. Dans **Ordre des chants et des textes**, utilisez **Monter**, **Descendre** et **Retirer**
    pour ajuster la liste.
 4. Ouvrez **Aperçu des paroles** pour vérifier le contenu et l’ordre des parties.
-5. Cliquez sur **Générer les documents** pour télécharger les trois formats.
+5. Cliquez sur **Générer les documents** pour publier la feuille et préparer les fichiers, puis sur **Télécharger les documents** à sa droite pour télécharger le ZIP contenant les trois formats et la sauvegarde JSON.
 
 Pour partager une feuille par lien ou QR code, créez d’abord la feuille pour
 téléphone, puis suivez la rubrique **Publier une feuille et partager son QR code**.
@@ -54,8 +54,8 @@ après une actualisation ou la fermeture de l’onglet. Ce lien est personnel :
 toute personne qui le possède peut reprendre et modifier le brouillon.
 Ouvrir Cantus sans ce lien commence une autre préparation.
 
-Dans **Sauvegarder la préparation**, cliquez sur
-**Télécharger la préparation (.json)** pour garder une copie sur votre
+Dans **Générer les documents**, cliquez sur **Générer les documents**, puis
+**Télécharger les documents**. Le ZIP contient une sauvegarde JSON à garder sur votre
 ordinateur, indépendante du serveur. Le nom du fichier contient la date de la messe, par exemple `preparation_cantus_2026_11_29.json`. Pour la reprendre, ouvrez **Repartir d’une
 feuille existante**, choisissez **Un fichier JSON sauvegardé**, puis utilisez
 **Charger un fichier JSON sauvegardé**. L’import remplace la sélection
@@ -64,7 +64,7 @@ si vous souhaitez aussi la conserver. Un fichier invalide ou un chant manquant
 est signalé sans remplacer votre sélection.
 
 Si la sauvegarde automatique est indisponible, un avertissement apparaît :
-téléchargez le fichier de secours avant de quitter la page. Les brouillons
+téléchargez le ZIP contenant la préparation JSON avant de quitter la page. Les brouillons
 automatiques dépendent du stockage du serveur ; gardez une copie téléchargée
 pour retrouver votre travail même si ce stockage est réinitialisé.
 
@@ -327,10 +327,12 @@ Demandez au responsable du catalogue de vérifier les chants concernés.
 ## Créer le PowerPoint
 
 Dans **Générer les documents**, choisissez la paroisse et la taille du texte imprimé,
-puis cliquez sur **Générer les documents**. Le PowerPoint, la feuille pour mobile
-et le document Word se téléchargent automatiquement. Si le navigateur bloque
-les téléchargements multiples, autorisez-les ou utilisez les boutons individuels.
-Le nombre de diapositives est indiqué sous le bouton de téléchargement.
+puis cliquez sur **Générer les documents** : la feuille est publiée automatiquement.
+Cliquez ensuite sur **Télécharger les documents** à sa droite.
+Extrayez le ZIP pour retrouver le PowerPoint, la feuille pour mobile, le document Word
+et le fichier JSON de préparation. Pour reprendre votre travail, importez ce JSON dans
+**Repartir d’une feuille existante**, puis **Un fichier JSON sauvegardé**.
+Le nombre de diapositives est indiqué sous les boutons.
 
 Le diaporama est au format paysage 16:9, avec des paroles blanches centrées
 sur fond noir et la police Aptos. Une diapositive vide sépare
@@ -369,18 +371,19 @@ utilisez la publication décrite dans la rubrique suivante.
 ## Publier une feuille et partager son QR code
 
 1. Choisissez la date, la paroisse et la taille du texte, puis cliquez sur **Générer les documents**.
-2. Ouvrez les fichiers téléchargés et vérifiez le résultat.
-3. Dans **Enregistrer la feuille dans GitHub**, saisissez le **Code de publication**
-   fourni par l’organisateur, puis cliquez sur **Enregistrer la feuille dans GitHub**.
-4. Attendez le déploiement du site, puis utilisez **Ouvrir la feuille après déploiement**
+2. Cliquez sur **Télécharger les documents**, extrayez le ZIP et vérifiez les fichiers.
+3. La génération publie automatiquement la feuille, sans code à saisir.
+   Le message de succès confirme son envoi sur GitHub.
+4. Attendez le déploiement du site, puis utilisez **Toutes les feuilles de la paroisse**
    pour vérifier les paroles avant de diffuser le lien ou le QR code.
-5. Cliquez sur **Télécharger le QR code à imprimer (.svg)** pour l’insérer dans un document.
+5. Sur le site des feuilles publiées, utilisez l’icône QR code de la feuille pour le télécharger.
 
-La génération prépare le lien et le QR code sans envoyer la feuille sur GitHub.
-Seul le bouton **Enregistrer la feuille dans GitHub** effectue cet envoi.
+La génération envoie la feuille sur GitHub et prépare les fichiers à télécharger.
+Si la publication échoue, le ZIP reste disponible. Après vérification de la version
+en ligne, cliquez à nouveau sur **Générer les documents** pour réessayer.
 La feuille publiée est exactement la feuille HTML téléchargée. Le message de succès
 confirme l’envoi, mais le site peut encore être en cours de déploiement.
-L’**Adresse du site GitHub Pages** reste accessible dans **Options des documents**.
+L’adresse du site GitHub Pages est configurée par le responsable de l’application.
 Le responsable peut suivre **pages build and deployment** dans l’onglet
 **Actions** du dépôt GitHub.
 
@@ -395,12 +398,11 @@ ou à la prochaine feuille publiée (à la dernière publiée si toutes sont pas
 Si toutes les célébrations sont passées, la dernière feuille est affichée avec
 un message précisant qu’aucune feuille à venir n’est publiée.
 Sans JavaScript, la liste des feuilles et leurs QR codes reste accessible.
-Les participants n’ont pas besoin du code de publication pour lire les feuilles.
 
 Une même paroisse et une même date correspondent à la même adresse.
-Pour corriger une feuille déjà publiée, préparez sa nouvelle version, cochez
-**Remplacer la feuille existante pour cette paroisse et cette date**, puis
-publiez à nouveau. Le lien et le QR code restent les mêmes.
+Pour corriger une feuille déjà publiée, préparez sa nouvelle version, puis cliquez
+sur **Générer les documents**. La feuille de la même paroisse et de la même date
+est automatiquement remplacée. Le lien et le QR code restent les mêmes.
 
 Les feuilles publiées sont des copies : modifier ensuite le catalogue ne
 met pas leurs paroles à jour. Conservez les anciennes publications pour que
@@ -418,8 +420,8 @@ de l’Évangile sont des éléments séparés, ajoutés manuellement.
 
 1. Dans **Générer les documents**, choisissez la paroisse et la **Taille du texte imprimé** :
    **12 points** reprend le modèle ; **9, 10 ou 11 points** donnent une feuille plus compacte.
-2. Si nécessaire, ajustez le **Lieu de la célébration** dans **Options des documents**.
-3. Cliquez sur **Générer les documents** : le fichier Word est téléchargé avec les deux autres documents.
+2. Le nom de l’église est automatiquement déduit de la paroisse choisie.
+3. Cliquez sur **Générer les documents**, puis sur **Télécharger les documents**. Extrayez le ZIP pour retrouver le fichier Word et les deux autres documents.
 4. Ouvrez le fichier dans Word. Vérifiez l’aperçu avant impression et ajustez la
    disposition si nécessaire. Imprimez en A4, à taille réelle, en recto verso
    avec retournement sur le bord long.
@@ -472,21 +474,21 @@ la sélection et les réglages qui ont servi à les générer.
 Cliquez sur **↻** dans **Repartir d’une feuille existante**. Si l’actualisation
 échoue, transmettez le message affiché au responsable de l’application.
 
-### La publication est désactivée ou le code est refusé
+### La publication est désactivée
 
-Demandez le code à l’organisateur. Si la publication est désactivée, le
-responsable doit configurer l’accès GitHub et le code côté serveur.
+Le responsable doit configurer l’accès GitHub côté serveur.
+Les documents restent téléchargeables même si la publication est désactivée.
 
 ### La feuille existe déjà ou une publication concurrente est signalée
 
-Vérifiez la paroisse et la date. Pour une correction volontaire, cochez le
-remplacement avant de publier. Si une autre publication a modifié le dépôt
+Vérifiez la paroisse et la date. La génération met à jour la feuille correspondante.
+Si une autre publication a modifié le dépôt
 pendant l’envoi, vérifiez la version en ligne avant de réessayer.
 
 ### Le lien ou le QR code n’ouvre pas encore la feuille
 
-Vérifiez que vous avez cliqué sur **Enregistrer la feuille dans GitHub** après la
-préparation. Attendez la fin du déploiement et testez le lien avant de distribuer
+Vérifiez que la génération a confirmé l’envoi de la feuille sur GitHub.
+Attendez la fin du déploiement et testez le lien avant de distribuer
 le QR code. Si le problème persiste, contactez le responsable du site.
 
 ### Le texte est trop petit ou déborde

@@ -7,11 +7,13 @@ import hmac
 import logging
 import secrets
 from datetime import date, datetime
+from io import BytesIO
 from pathlib import Path
 import re
 import tempfile
 import unicodedata
 from zoneinfo import ZoneInfo
+from zipfile import ZIP_DEFLATED, ZipFile
 
 import streamlit as st
 import streamlit.components.v1 as components
@@ -19,9 +21,8 @@ import streamlit.components.v1 as components
 from scripts.markdown_to_pptx import build_slides, plain_text, read_slides, read_title, write_slides
 from scripts.song_sheet import create_song_sheet
 from scripts.song_selection import selected_song_parts, with_liturgical_introductions, reading_context
-from scripts.word_song_sheet import create_word_song_sheet, DEFAULT_PLACE, MIME as WORD_MIME
-from scripts.github_pages import PagesExport, prepare_pages_export
-from scripts.document_downloads import download_script
+from scripts.word_song_sheet import create_word_song_sheet, DEFAULT_PLACE
+from scripts.github_pages import PagesExport, prepare_pages_export, publication_url
 from scripts.github_publish import publish_sheet
 from scripts.song_editor import SongDraft, create_song, load_song, new_song_path, parse_song, save_song, serialize_song
 from scripts.song_editor import partition_links, set_song_partitions, set_song_details
@@ -95,43 +96,33 @@ def github_setting(name: str, default: str = "") -> str:
         return default
 
 
-def show_github_pages(export_signature: tuple, export: PagesExport) -> None:
-    st.markdown("**Enregistrer la feuille dans GitHub**")
-    st.caption("Après vérification des documents, enregistrez la feuille pour la rendre accessible sur GitHub Pages.")
+def show_github_pages(export_signature: tuple, export: PagesExport, *, publish: bool = False) -> None:
     token = github_setting("token")
-    password = github_setting("publish_password")
     repository = github_setting("repository", "eboyard/cantus")
     branch = github_setting("branch", "main")
-    replace = st.checkbox("Remplacer la feuille existante pour cette paroisse et cette date")
-    if not token or not password:
-        st.info("Pour activer la publication directe, configurez le jeton GitHub et le code de publication dans les secrets Streamlit (voir README).")
-    publication_code = st.text_input("Code de publication", type="password", key="pages_publish_password")
-    if st.button("Enregistrer la feuille dans GitHub", disabled=not token or not password):
+    if not token:
+        st.info("Les documents sont prêts. Pour activer leur publication automatique, configurez le jeton GitHub dans les secrets Streamlit (voir README).")
+        return
+    if publish:
         st.session_state.pop("pages_publication", None)
+        st.session_state.pop("pages_publication_error", None)
         try:
-            if not hmac.compare_digest(publication_code.encode("utf-8"), password.encode("utf-8")):
-                raise ValueError("Le code de publication est incorrect.")
             with st.spinner("Envoi de la feuille sur GitHub…"):
-                commit_url = publish_sheet(export, token, repository=repository, branch=branch, replace=replace)
+                commit_url = publish_sheet(export, token, repository=repository, branch=branch, replace=True)
             st.session_state.pages_publication = (export_signature, repository, branch, commit_url)
         except (ValueError, OSError) as error:
             message = str(error) if isinstance(error, ValueError) else "GitHub est injoignable. Vérifiez la version en ligne avant de réessayer."
-            st.error(message + " Votre préparation est conservée ; vous pouvez réessayer sans refaire la sélection.")
+            st.session_state.pages_publication_error = (export_signature, repository, branch, message)
         except Exception:
             logging.getLogger(__name__).exception("Échec inattendu de la publication")
-            st.error("La publication a échoué. Votre préparation est conservée. Vérifiez la version en ligne avant de réessayer.")
+            st.session_state.pages_publication_error = (export_signature, repository, branch, "La publication a échoué. Vérifiez la version en ligne avant de réessayer.")
+    failure = st.session_state.get("pages_publication_error")
+    if failure and failure[:3] == (export_signature, repository, branch):
+        st.error(failure[3] + " Votre préparation est conservée et les documents restent téléchargeables. Cliquez sur « Générer les documents » pour réessayer.")
     publication = st.session_state.get("pages_publication")
     if publication and publication[:3] == (export_signature, repository, branch):
         st.success("La feuille a été envoyée sur GitHub. Elle sera accessible après le déploiement GitHub Pages.")
-        st.link_button("Ouvrir la feuille après déploiement", export.url)
         st.link_button("Toutes les feuilles de la paroisse", export.parish_url)
-    st.caption("Lien prévu : il sera accessible après l'envoi des fichiers sur GitHub et le déploiement Pages.")
-    st.code(export.url, language=None)
-    st.image(export.qr.decode("utf-8"), caption="QR code à distribuer après publication", width=280)
-    st.download_button(
-        "Télécharger le QR code à imprimer (.svg)", export.qr,
-        file_name=f"qr_{export.path.replace('/', '_')}.svg", mime="image/svg+xml",
-    )
 
 
 def show_existing_sheets(catalog: dict[str, tuple[str, Path]]) -> None:
@@ -726,7 +717,7 @@ def apply_preparation(data: dict) -> None:
     set_preparation_items(items)
     clear_moment_widgets()
     for key in ("aelf_loaded", "aelf_mass_choice", "aelf_import_error", "generated_presentation",
-                "generated_song_sheet", "generated_print_sheet", "pages_export", "pages_publication"):
+                "generated_song_sheet", "generated_print_sheet", "generated_preparation", "pages_export", "pages_publication", "pages_publication_error"):
         st.session_state.pop(key, None)
 
 
@@ -785,18 +776,11 @@ def restore_preparation_backup() -> None:
         st.session_state.sheet_import_status = (False, str(error))
 
 
-def show_preparation_backup() -> None:
-    saved = checkpoint_preparation()
-    if saved:
-        st.caption("Préparation sauvegardée automatiquement. Conservez l’adresse de cette page pour la reprendre après fermeture ou actualisation.")
-    else:
-        st.warning("La sauvegarde automatique est indisponible. Téléchargez une copie de secours avant de quitter la page.")
-    with st.expander("Sauvegarder la préparation"):
-        if notice := st.session_state.get("preparation_notice"):
-            st.info(notice)
-        st.write("Le lien de reprise est personnel : toute personne qui le possède peut ouvrir et modifier ce brouillon. Pour une copie indépendante du serveur, téléchargez le fichier de secours.")
-        st.download_button("Télécharger la préparation (.json)", encode_preparation(st.session_state),
-                           file_name=f"preparation_cantus_{st.session_state.celebration_date:%Y_%m_%d}.json", mime="application/json")
+def show_preparation_save_status() -> None:
+    if not checkpoint_preparation():
+        st.warning("La sauvegarde automatique est indisponible. Générez les documents et téléchargez le ZIP contenant la préparation JSON avant de quitter la page.")
+        if st.session_state.get("preparation_save_blocked"):
+            st.error(st.session_state.preparation_notice)
 
 
 def show_preparation() -> None:
@@ -906,9 +890,6 @@ def _show_preparation() -> None:
                 try:
                     document = catalog[key][1].read_text(encoding="utf-8-sig")
                     partitions = partition_links(document)
-                    for number, url in enumerate(partitions, start=1):
-                        label = "Voir la partition" if len(partitions) == 1 else f"Voir la partition {number}"
-                        title_col.link_button(label, url)
                     parts = selected_song_parts(catalog[key][1])
                     psalm = read_song_type(catalog[key][1]) in {"Psaume", "Cantique"}
                     has_refrain = any(part.kind == "refrain" for part in parts)
@@ -923,22 +904,30 @@ def _show_preparation() -> None:
                         title_col.caption("Versets à garder" if psalm else "Couplets à garder")
                         if psalm and not has_refrain:
                             title_col.caption("Gardez au moins une strophe, ou retirez le psaume de la célébration.")
-                        item.verses = [
-                            identifier for identifier, text in couplets.items()
-                            if title_col.checkbox(
-                                f"{'Verset' if psalm else 'Couplet'} {identifier[1:]} — {plain_text(text).splitlines()[0]}",
-                                value=identifier in selected_verses,
-                                key=f"sheet_verses_{item.uid}_{identifier}",
-                                disabled=psalm and not has_refrain and len(selected_verses) == 1 and identifier in selected_verses,
-                                help="Choix pour le PowerPoint et les feuilles téléphone, à publier et à imprimer. Les refrains et les ponts sont conservés.",
-                            )
-                        ]
+                        item.verses = []
+                        for identifier, text in couplets.items():
+                            with title_col.container(border=True):
+                                keep_verse = st.checkbox(
+                                    f"{'Verset' if psalm else 'Couplet'} {identifier[1:]}",
+                                    value=identifier in selected_verses,
+                                    key=f"sheet_verses_{item.uid}_{identifier}",
+                                    disabled=psalm and not has_refrain and len(selected_verses) == 1 and identifier in selected_verses,
+                                    help="Choix pour le PowerPoint et les feuilles téléphone, à publier et à imprimer. Les refrains et les ponts sont conservés.",
+                                )
+                                st.markdown(lyrics_html(text), unsafe_allow_html=True)
+                            if keep_verse:
+                                item.verses.append(identifier)
                         if psalm and not has_refrain and not item.verses:
                             # Plusieurs clics peuvent arriver avant le prochain rendu.
                             # Ne pas enregistrer [] (ancien sens : psaume entier).
                             item.verses = selected_verses[-1:] or list(couplets)[-1:]
                             clear_moment_widgets()
                             st.rerun()
+                    if partitions:
+                        with title_col.container(horizontal=True):
+                            for number, url in enumerate(partitions, start=1):
+                                label = "Voir la partition" if len(partitions) == 1 else f"Voir la partition {number}"
+                                st.link_button(label, url)
                 except (OSError, ValueError) as error:
                     title_col.error(f"Impossible de lire les couplets ou les versets : {error}")
                 if up_col.button("**↑**", key=f"up-{item.uid}", disabled=position == 0, help="Monter le chant ou le texte"):
@@ -961,7 +950,6 @@ def _show_preparation() -> None:
     song_order = [item.path for item in items]
     verses = [item.verses for item in items]
     moments = [item.moment for item in items]
-    show_preparation_backup()
 
     if song_order:
         with st.expander("Aperçu des paroles"):
@@ -980,6 +968,8 @@ def _show_preparation() -> None:
                 except (OSError, ValueError) as error:
                     st.error(f"Impossible de lire {path.name} : {error}")
 
+    show_preparation_save_status()
+
     with st.container(border=True):
         show_document_exports(celebration, [catalog[key] for key in song_order], day, moments, verses,
                               song_order=song_order, aelf_context=aelf_context)
@@ -990,36 +980,48 @@ def show_document_exports(
     verses: list[list[str] | None], *, song_order: list[str], aelf_context: str | None = None,
 ) -> None:
     st.subheader("Générer les documents")
-    st.caption("Un clic prépare et télécharge le PowerPoint, la feuille pour mobile (HTML) et la feuille à imprimer (Word).")
+    st.caption("Générez les documents pour publier la feuille sur GitHub Pages et préparer le ZIP contenant le PowerPoint, les feuilles HTML et Word et la sauvegarde JSON.")
     parish_column, size_column = st.columns(2)
     parish = parish_column.selectbox(
         "Paroisse", options=["Boussy-saint-Antoine", "Quincy-sous-Sénart"], key="pages_parish",
     )
     print_size = size_column.selectbox("Taille du texte imprimé", options=[9, 10, 11, 12], index=3,
                                       format_func=lambda size: f"{size} points", key="document_font_size")
-    default_places = {"Boussy-saint-Antoine": DEFAULT_PLACE, "Quincy-sous-Sénart": "Quincy-sous-Sénart"}
-    if st.session_state.get("word_place", DEFAULT_PLACE) in default_places.values():
-        st.session_state.word_place = default_places[parish]
-    with st.expander("Options des documents"):
-        word_place = st.text_input("Lieu de la célébration", key="word_place")
-        base_url = st.text_input(
-            "Adresse du site GitHub Pages",
-            value=os.environ.get("GITHUB_PAGES_URL", "https://eboyard.github.io/cantus/"),
-        )
+    parish_places = {
+        "Boussy-saint-Antoine": DEFAULT_PLACE,
+        "Quincy-sous-Sénart": "Église Sainte-Croix – Quincy-sous-Sénart",
+    }
+    word_place = parish_places[parish]
+    st.session_state.word_place = word_place
+    base_url = os.environ.get("GITHUB_PAGES_URL", "https://eboyard.github.io/cantus/")
+    preparation = {key: st.session_state[key] for key in PREPARATION_FIELDS if key in st.session_state}
+    preparation.update(
+        celebration_title=celebration, celebration_date=day,
+        song_order=song_order, song_moments=moments, song_verses=verses,
+        selected_aelf_context=aelf_context, pages_parish=parish, word_place=word_place,
+    )
+    preparation_json = encode_preparation(preparation)
     signature = (celebration.strip(), tuple(song_order), day, tuple(moments),
                  tuple(None if selection is None else tuple(selection) for selection in verses),
-                 aelf_context, parish, print_size, word_place.strip(), base_url.strip())
+                 aelf_context, parish, print_size, word_place.strip(), base_url.strip(), preparation_json)
     # Tout changement rend les anciens fichiers et leur publication indisponibles.
-    export_keys = ("generated_presentation", "generated_song_sheet", "generated_print_sheet", "pages_export")
+    export_keys = ("generated_presentation", "generated_song_sheet", "generated_print_sheet", "generated_preparation", "pages_export")
     if any(st.session_state.get(key, (None,))[0] != signature for key in export_keys):
-        for key in (*export_keys, "pages_publication"):
+        for key in (*export_keys, "pages_publication", "pages_publication_error"):
             st.session_state.pop(key, None)
-    generate = st.button("Générer les documents", type="primary", disabled=not songs)
+    try:
+        sheet_url = publication_url(parish, day, base_url)
+    except ValueError as error:
+        st.error(str(error))
+        return
+    st.markdown(f"Lien de publication : [{sheet_url}]({sheet_url})")
+    generate_column, download_column = st.columns(2)
+    generate = generate_column.button("Générer les documents", type="primary", disabled=not songs)
     if generate:
-        for key in (*export_keys, "pages_publication"):
+        for key in (*export_keys, "pages_publication", "pages_publication_error"):
             st.session_state.pop(key, None)
         try:
-            with st.spinner("Création des trois documents…"):
+            with st.spinner("Création des documents et de la sauvegarde JSON…"):
                 presentation, slide_count = create_presentation(
                     songs, verses=verses, moments=moments, aelf_context=aelf_context,
                 )
@@ -1037,6 +1039,7 @@ def show_document_exports(
             st.session_state.generated_presentation = (signature, presentation, slide_count)
             st.session_state.generated_song_sheet = (signature, mobile)
             st.session_state.generated_print_sheet = (signature, printed)
+            st.session_state.generated_preparation = (signature, preparation_json)
             st.session_state.pages_export = (signature, export)
         except (OSError, ValueError) as error:
             st.error(f"La création des documents a échoué : {error}. Votre préparation est conservée.")
@@ -1047,21 +1050,21 @@ def show_document_exports(
         return
     presentation = st.session_state.generated_presentation
     stem = Path(download_name(celebration)).stem
-    files = [
-        (f"{stem}.pptx", presentation[1], "application/vnd.openxmlformats-officedocument.presentationml.presentation"),
-        (f"feuille_{stem}.html", st.session_state.generated_song_sheet[1], "text/html"),
-        (f"feuille_{stem}.docx", st.session_state.generated_print_sheet[1], WORD_MIME),
-    ]
+    archive = BytesIO()
+    with ZipFile(archive, "w", compression=ZIP_DEFLATED) as bundle:
+        bundle.writestr(f"{stem}.pptx", presentation[1])
+        bundle.writestr(f"feuille_{stem}.html", st.session_state.generated_song_sheet[1])
+        bundle.writestr(f"feuille_{stem}.docx", st.session_state.generated_print_sheet[1])
+        bundle.writestr(f"preparation_cantus_{day:%Y_%m_%d}.json", st.session_state.generated_preparation[1])
+    download_column.download_button(
+        "Télécharger les documents", data=archive.getvalue(),
+        file_name=f"documents_{stem}.zip", mime="application/zip",
+    )
     if generate:
-        components.html(download_script(files, secrets.token_hex(16)), height=0)
-        st.success("Les trois documents sont prêts. Leur téléchargement a été demandé au navigateur.")
-    st.caption(f"{presentation[2]} diapositives. Si nécessaire, autorisez les téléchargements multiples ou utilisez les boutons ci-dessous.")
-    labels = ["Télécharger le PowerPoint", "Télécharger la feuille de chants (.html)",
-              "Télécharger la version à imprimer (.docx)"]
-    for label, (name, data, mime) in zip(labels, files):
-        st.download_button(label, data=data, file_name=name, mime=mime)
+        st.success("Les documents et la sauvegarde JSON sont prêts à télécharger.")
+    st.caption(f"{presentation[2]} diapositives. Le ZIP contient les quatre fichiers, dont la préparation JSON à réimporter pour reprendre votre travail.")
     st.caption("Le fichier HTML se lit sur mobile sans connexion. Ouvrez le document Word pour vérifier l’aperçu avant impression.")
-    show_github_pages(signature, st.session_state.pages_export[1])
+    show_github_pages(signature, st.session_state.pages_export[1], publish=generate)
 
 
 

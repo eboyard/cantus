@@ -173,7 +173,7 @@ class SongSheetTests(unittest.TestCase):
         app.selectbox(key=item_widget_key(app, "sheet_moment_1")).select("Communion").run()
         self.assertFalse(app.exception)
         self.assertEqual(len(export_downloads(app)), 0)
-        self.assertFalse(any(button.label == "Enregistrer la feuille dans GitHub" for button in app.button))
+        self.assertFalse(any(button.label == "Publier la feuille" for button in app.button))
         next(button for button in app.button if button.label == "Générer les documents").click().run()
         self.assertFalse(app.exception)
         for html in (app.session_state["generated_song_sheet"][1].decode(),
@@ -235,7 +235,7 @@ class SongSheetTests(unittest.TestCase):
         self.assertEqual(len(app.exception), 0)
         self.assertEqual(len(app.error), 0)
         self.assertIn(b"<!doctype html>", app.session_state["generated_song_sheet"][1])
-        self.assertTrue(any(b.proto.label == "Télécharger la feuille de chants (.html)" for b in export_downloads(app)))
+        self.assertTrue(any(b.proto.label == "Télécharger les documents" for b in export_downloads(app)))
         self.assertIn("generated_presentation", app.session_state)
         app.text_input[0].set_value("Autre célébration").run()
         self.assertEqual(len(export_downloads(app)), 0)

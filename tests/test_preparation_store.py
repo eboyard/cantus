@@ -246,13 +246,9 @@ class PreparationRecoveryTests(unittest.TestCase):
                 self.assertEqual(expected["song_order"], ["chants/b.md", "chants/a.md", "chants/a.md"])
                 self.assertEqual(expected["song_moments"], ["Communion", "Chant d’entrée", "Offertoire"])
                 self.assertEqual(expected["song_verses"], [[], ["C1", "C3"], ["C2", "C3"]])
-                self.click(app, "Générer les documents")
-                self.click(app, "Enregistrer la feuille dans GitHub")
-                publish.assert_not_called()  # Code absent : aucune tentative distante.
-                app.text_input(key="pages_publish_password").set_value("code")
                 for error in (GitHubPublishError("GitHub est injoignable"), TimeoutError("timeout"), RuntimeError("unexpected")):
                     publish.side_effect = error
-                    self.click(app, "Enregistrer la feuille dans GitHub")
+                    self.click(app, "Générer les documents")
                     self.assertTrue(any("préparation est conservée" in item.value for item in app.error))
                     for key, value in expected.items():
                         self.assertEqual(preparation_value(app, key), value)
@@ -268,8 +264,6 @@ class PreparationRecoveryTests(unittest.TestCase):
                 publish.side_effect = None
                 publish.return_value = "https://github.com/owner/repo/commit/test"
                 self.click(reopened, "Générer les documents")
-                reopened.text_input(key="pages_publish_password").set_value("code")
-                self.click(reopened, "Enregistrer la feuille dans GitHub")
                 self.assertTrue(reopened.success)
                 self.assertEqual(load_preparation(root / ".cantus-drafts", identifier)["song_order"], expected["song_order"])
                 # Un visiteur sans lien de reprise reçoit un brouillon distinct.
@@ -340,7 +334,9 @@ class PreparationRecoveryTests(unittest.TestCase):
                 self.assertFalse(app.exception)
                 self.assertTrue(app.warning)
                 self.assertEqual(preparation_value(app, "song_verses"), [["C1", "C3"]])
-                self.assertTrue(any(button.label == "Télécharger la préparation (.json)"
+                self.click(app, "Générer les documents")
+                self.assertFalse(app.exception)
+                self.assertTrue(any(button.label == "Télécharger les documents"
                                     for button in app.get("download_button")))
 
     def test_import_validates_before_replacing_current_selection(self):

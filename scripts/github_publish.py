@@ -77,7 +77,7 @@ def publish_sheet(export: PagesExport, token: str, *, repository: str = "eboyard
         entries = {entry["path"]: entry for entry in tree["tree"]}
         existing = entries.get(path)
         if existing is not None and not replace:
-            raise GitHubPublishError("Une feuille existe déjà pour cette paroisse et cette date. Cochez le remplacement pour la mettre à jour.")
+            raise GitHubPublishError("Une feuille existe déjà pour cette paroisse et cette date. Le remplacement doit être autorisé pour la mettre à jour.")
         if existing is not None and (existing.get("type") != "blob" or existing.get("mode") not in ("100644", "100755")):
             raise GitHubPublishError("Le chemin sur GitHub ne correspond pas à un fichier remplaçable.")
         dates = {day}

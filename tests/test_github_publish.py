@@ -66,8 +66,8 @@ class GitHubPublishTests(unittest.TestCase):
         self.assertIn("Saint-Pierre", index)
         self.assertIn(b64encode(self.export.qr).decode("ascii"), index)
         self.assertEqual(index.count("<details>"), 3)
-        self.assertLess(index.index('href="2026-10-25/"'), index.index('href="2026-10-18/"'))
-        self.assertLess(index.index('href="2026-10-18/"'), index.index('href="2026-10-11/"'))
+        self.assertLess(index.index('data-date="2026-10-25"'), index.index('data-date="2026-10-18"'))
+        self.assertLess(index.index('data-date="2026-10-18"'), index.index('data-date="2026-10-11"'))
         self.assertNotIn("2026-09-01", index)
         self.assertNotIn("2026-02-30", index)
         self.assertEqual(json.loads(requests[4].data)["parents"], [PARENT])
@@ -87,7 +87,7 @@ class GitHubPublishTests(unittest.TestCase):
         with patch("scripts.github_publish.urlopen", side_effect=snapshot(existing) + publication()) as send:
             publish_sheet(self.export, "token", replace=True)
             index = json.loads(send.call_args_list[3].args[0].data)["tree"][1]["content"]
-            self.assertEqual(index.count('href="2026-10-18/"'), 1)
+            self.assertEqual(index.count('data-date="2026-10-18"'), 1)
 
     def test_concurrent_publication_does_not_force_branch_or_claim_success(self):
         with patch("scripts.github_publish.urlopen", side_effect=snapshot() + publication()[:2] + [http_error(422)]) as send:
@@ -118,7 +118,7 @@ class GitHubPublishTests(unittest.TestCase):
                 with self.assertRaisesRegex(GitHubPublishError, "confirmé"):
                     publish_sheet(self.export, "private-token")
 
-    def test_ui_authorizes_publication_with_code_and_handles_success(self):
+    def test_ui_generation_publishes_without_code_and_handles_success(self):
         with TemporaryDirectory() as directory:
             song = Path(directory) / "chant.md"
             song.write_text("Paroles", encoding="utf-8")
@@ -127,23 +127,22 @@ class GitHubPublishTests(unittest.TestCase):
                 set_preparation_value(app, "song_order", ["chant"])
                 app.run()
                 next(button for button in app.button if button.label == "Générer les documents").click().run()
-                app.selectbox(key="pages_parish").select("Boussy-saint-Antoine").run()
-                next(button for button in app.button if button.label == "Générer les documents").click().run()
-                next(button for button in app.button if button.label == "Enregistrer la feuille dans GitHub").click().run()
-                publish.assert_not_called()
-                self.assertIn("code de publication", app.error[0].value)
-                app.text_input(key="pages_publish_password").set_value("organisateur").run()
-                next(button for button in app.button if button.label == "Enregistrer la feuille dans GitHub").click().run()
                 publish.assert_called_once()
+                self.assertTrue(publish.call_args.kwargs["replace"])
+                self.assertFalse(any(field.label == "Code de publication" for field in app.text_input))
                 self.assertEqual(len(app.exception), 0)
                 self.assertEqual(len(app.error), 0)
-                self.assertIn("envoyée sur GitHub", app.success[0].value)
+                self.assertTrue(any("envoyée sur GitHub" in message.value for message in app.success))
+                sheet_url = app.session_state["pages_export"][1].url
+                self.assertTrue(any(f"[{sheet_url}]({sheet_url})" in item.value for item in app.markdown))
                 self.assertFalse(any(button.proto.label == "Voir le commit publié" for button in app.get("link_button")))
                 index_button = next(button for button in app.get("link_button") if button.proto.label == "Toutes les feuilles de la paroisse")
                 self.assertEqual(index_button.proto.url, "https://eboyard.github.io/cantus/boussy-saint-antoine/")
                 app.selectbox(key="pages_parish").select("Quincy-sous-Sénart").run()
+                self.assertFalse(any(sheet_url in item.value for item in app.markdown))
                 self.assertFalse(any(button.proto.label in {"Voir le commit publié", "Toutes les feuilles de la paroisse"}
                                      for button in app.get("link_button")))
+                self.assertEqual(publish.call_count, 1)
 
 
 if __name__ == "__main__":

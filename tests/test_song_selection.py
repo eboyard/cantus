@@ -147,15 +147,14 @@ class SongSelectionTests(unittest.TestCase):
                 app.checkbox(key=item_widget_key(app, "sheet_verses_0_C3")).uncheck()
                 app.checkbox(key=item_widget_key(app, "sheet_verses_0_C1")).check()
                 app.checkbox(key=item_widget_key(app, "sheet_verses_0_C2")).check().run()
-                self.assertEqual([button.label for button in app.get("download_button")],
-                                 ["Télécharger la préparation (.json)"])
+                self.assertFalse(app.get("download_button"))
                 next(b for b in app.button if b.label == "Générer les documents").click().run()
                 updated = Presentation(BytesIO(app.session_state["generated_presentation"][1]))
                 updated_text = "\n".join(shape.text for slide in updated.slides
                                          for shape in slide.shapes if shape.has_text_frame)
                 self.assertIn("Deuxième couplet", updated_text)
                 self.assertNotIn("Troisième couplet", updated_text)
-                self.assertTrue(any(b.label == "Enregistrer la feuille dans GitHub" for b in app.button))
+                self.assertFalse(any(b.label == "Publier la feuille" for b in app.button))
                 app.button(key=item_widget_key(app, "remove-0")).click().run()
                 self.assertEqual(preparation_value(app, "song_verses"), [["C1"]])
                 self.assertTrue(app.checkbox(key=item_widget_key(app, "sheet_verses_0_C1")).value)
