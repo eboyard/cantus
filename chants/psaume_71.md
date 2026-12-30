@@ -39,9 +39,8 @@ Les rois de Tars<u>i</u>s et des Iles
 apporter<u>o</u>nt des présents.
 
 ---
-
-Les rois de Sab<u>a</u> et de Seba
-fer<u>o</u>nt leur offrande.
+Les rois de Tarsis et des Îles apporte<u>ront</u> des présents.
+Les rois de Saba et de Seba fer<u>o</u>nt leur offrande.
 Tous les rois se prosterner<u>o</u>nt devant lui,
 tous les pa<u>y</u>s le serviront.
 
